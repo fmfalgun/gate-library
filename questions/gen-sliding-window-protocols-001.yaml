@@ -1,0 +1,24 @@
+slug: gen-sliding-window-protocols-001
+kind: question
+origin: generated
+type: nat
+marks: 1
+difficulty: easy
+topics:
+- sliding-window-protocols
+stem: |
+  A stop-and-wait protocol sends frames of 1000 bits over a link of 1 Mbps with a one-way propagation delay of 4.5 ms.
+  Acknowledgements are negligibly small and there are no errors. What is the utilisation of the link in percent?
+answer:
+  min: 10
+  max: 10
+solution: |
+  `Tt = 1000 / 10⁶ = 1` ms and `a = 4.5 / 1 = 4.5`. The utilisation is `1/(1 + 2a) = 1/10 = 10%`.
+fastest_method: |
+  One cycle lasts 1 + 4.5 + 4.5 = 10 ms, and 1 ms of it carries data.
+trap: |
+  Forgetting the way back of the acknowledgement gives 1/5.5 = 18.2%.
+show_on:
+- portfolio
+created: 2026-12-27
+updated: 2026-12-27

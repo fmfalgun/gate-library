@@ -1,0 +1,29 @@
+slug: gen-network-layering-002
+kind: question
+origin: generated
+type: msq
+marks: 1
+difficulty: easy
+topics:
+- network-layering
+stem: |
+  A packet travels from host A to host B through two routers, without NAT. Which of these change on the way?
+options:
+  A: The source MAC address
+  B: The source IP address
+  C: The time to live (TTL) in the IP header
+  D: The TCP destination port
+answer:
+- A
+- C
+solution: |
+  Every link has its own frame, so the MAC addresses are replaced on each hop. Every router decreases the TTL by one.
+  IP addresses and ports stay the same, because no NAT is used.
+fastest_method: |
+  Layer 2 is rebuilt on each hop. From layer 3 upwards only fields for the journey, such as TTL and header checksum, change.
+trap: |
+  With NAT, IP addresses and ports could change as well. The question excludes it.
+show_on:
+- portfolio
+created: 2026-12-27
+updated: 2026-12-27

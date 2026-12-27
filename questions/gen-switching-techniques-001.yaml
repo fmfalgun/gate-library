@@ -1,0 +1,26 @@
+slug: gen-switching-techniques-001
+kind: question
+origin: generated
+type: nat
+marks: 2
+difficulty: medium
+topics:
+- switching-techniques
+stem: |
+  A file of 40,000 bits is split into 5 packets of equal size and sent over a path with two store-and-forward routers between
+  the sender and the receiver. Every link has a rate of 1 Mbps. Ignore headers, propagation, processing and queueing delays.
+  After how many milliseconds has the whole file arrived?
+answer:
+  min: 56
+  max: 56
+solution: |
+  Two routers mean `k = 3` links. One packet has 8000 bits and needs 8 ms per link.
+  `T = (N + k - 1) × 8 = (5 + 3 - 1) × 8 = 56` ms.
+fastest_method: |
+  The first packet needs 3 × 8 = 24 ms. The other four follow at intervals of 8 ms: 24 + 32 = 56 ms.
+trap: |
+  Using the 2 routers instead of the 3 links gives 48 ms.
+show_on:
+- portfolio
+created: 2026-12-27
+updated: 2026-12-27

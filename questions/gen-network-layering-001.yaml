@@ -1,0 +1,24 @@
+slug: gen-network-layering-001
+kind: question
+origin: generated
+type: nat
+marks: 1
+difficulty: easy
+topics:
+- network-layering
+stem: |
+  An application sends a message of 1000 bytes. TCP and IP each add a 20-byte header, and Ethernet adds 18 bytes in total.
+  What percentage of the transmitted frame is application data? (Round to one decimal place.)
+answer:
+  min: 94.4
+  max: 94.6
+solution: |
+  The frame has `1000 + 20 + 20 + 18 = 1058` bytes. The share is `1000/1058 = 0.945`, that is 94.5%.
+fastest_method: |
+  The overhead is 58 bytes of 1058, about 5.5%, so 94.5% remains.
+trap: |
+  Dividing 58 by 1000 gives the overhead relative to the data (5.8%), not to the frame.
+show_on:
+- portfolio
+created: 2026-12-27
+updated: 2026-12-27

@@ -1,0 +1,27 @@
+slug: gen-error-detection-001
+kind: question
+origin: generated
+type: mcq
+marks: 2
+difficulty: medium
+topics:
+- error-detection
+stem: |
+  The data 1101011011 is protected with a CRC that uses the generator polynomial `x⁴ + x + 1`. Which bits are appended to the data?
+options:
+  A: '1110'
+  B: '0111'
+  C: '1010'
+  D: '01110'
+answer: A
+solution: |
+  The generator is 10011 and has degree 4, so four zeros are appended: 11010110110000.
+  The division with XOR leaves the remainder 1110.
+fastest_method: |
+  The remainder must have exactly 4 bits, so D is impossible. Then divide with XOR and stop when all 10 data bits are used.
+trap: |
+  The number of check bits is the degree of the generator (4), not its length (5).
+show_on:
+- portfolio
+created: 2026-12-27
+updated: 2026-12-27

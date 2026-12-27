@@ -1,13 +1,89 @@
 {
-  "content_hash": "e45ed0ad185eb3edff74f007131a8c6ee2603ab740f9181f6d78058a46768367",
+  "content_hash": "ddf8fd62df7e48e26b75cf34ed79ef26539e8f51dee38e27c32cd01d016eaa82",
   "counts": {
-    "questions": 2,
-    "topics": 4
+    "questions": 9,
+    "topics": 10
   },
   "diagnostics": {
-    "warnings": []
+    "warnings": [
+      {
+        "message": "'cs:computer-networks/data-link-layer-error-detection-medium-access-control-ethernet' is also listed by 'error-detection': possible duplicate topic",
+        "rule": "G14",
+        "slugs": [
+          "error-detection",
+          "medium-access-control"
+        ]
+      },
+      {
+        "message": "'cs:computer-networks/basics-of-switching-circuit-packet-and-virtual-circuit-and-performance-metrics' is also listed by 'network-performance-metrics': possible duplicate topic",
+        "rule": "G14",
+        "slugs": [
+          "network-performance-metrics",
+          "switching-techniques"
+        ]
+      }
+    ]
   },
   "items": {
+    "error-detection": {
+      "confidence": 1,
+      "created": "2026-12-27",
+      "extra": {},
+      "kind": "topic",
+      "links": {
+        "prerequisites": [
+          "network-layering"
+        ],
+        "questions": [
+          "gen-error-detection-001"
+        ],
+        "related": [],
+        "required_by": [
+          "sliding-window-protocols"
+        ]
+      },
+      "papers": [
+        "cs"
+      ],
+      "path": "topics/error-detection.md",
+      "prerequisites": [
+        "network-layering"
+      ],
+      "pyq_years": [],
+      "question_stats": {
+        "accuracy": null,
+        "attempted": 0,
+        "generated": 1,
+        "pyq": 0,
+        "total": 1
+      },
+      "questions": [
+        "gen-error-detection-001"
+      ],
+      "related": [],
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "error-detection",
+      "sources": [
+        {
+          "label": "RFC 1071",
+          "url": "https://www.rfc-editor.org/rfc/rfc1071"
+        }
+      ],
+      "status": "learning",
+      "summary": "Extra bits let the receiver notice damaged data; CRC is the strongest of the common methods, but none of them stops an attacker.",
+      "syllabus": [
+        "cs:computer-networks/data-link-layer-error-detection-medium-access-control-ethernet"
+      ],
+      "tags": [
+        "networks"
+      ],
+      "title": "Error detection: parity, checksum and CRC",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/topics/error-detection.md",
+      "xrefs": []
+    },
     "gaussian-elimination": {
       "confidence": 2,
       "created": "2026-11-24",
@@ -72,6 +148,44 @@
       "updated": "2026-11-24",
       "url": "https://fmfalgun.github.io/gate-library/topics/gaussian-elimination.md",
       "xrefs": []
+    },
+    "gen-error-detection-001": {
+      "answer": "A",
+      "attempts": [],
+      "created": "2026-12-27",
+      "difficulty": "medium",
+      "exam": null,
+      "extra": {},
+      "fastest_method": "The remainder must have exactly 4 bits, so D is impossible. Then divide with XOR and stop when all 10 data bits are used.\n",
+      "kind": "question",
+      "links": {
+        "topics": [
+          "error-detection"
+        ]
+      },
+      "marks": 2,
+      "options": {
+        "A": "1110",
+        "B": "0111",
+        "C": "1010",
+        "D": "01110"
+      },
+      "origin": "generated",
+      "path": "questions/gen-error-detection-001.yaml",
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "gen-error-detection-001",
+      "solution": "The generator is 10011 and has degree 4, so four zeros are appended: 11010110110000.\nThe division with XOR leaves the remainder 1110.\n",
+      "source_url": null,
+      "stem": "The data 1101011011 is protected with a CRC that uses the generator polynomial `x⁴ + x + 1`. Which bits are appended to the data?\n",
+      "topics": [
+        "error-detection"
+      ],
+      "trap": "The number of check bits is the degree of the generator (4), not its length (5).\n",
+      "type": "mcq",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/questions/gen-error-detection-001.yaml"
     },
     "gen-gaussian-elimination-001": {
       "answer": "A",
@@ -148,6 +262,227 @@
       "type": "nat",
       "updated": "2026-11-24",
       "url": "https://fmfalgun.github.io/gate-library/questions/gen-gaussian-elimination-002.yaml"
+    },
+    "gen-medium-access-control-001": {
+      "answer": {
+        "max": 1000,
+        "min": 1000
+      },
+      "attempts": [],
+      "created": "2026-12-27",
+      "difficulty": "medium",
+      "exam": null,
+      "extra": {},
+      "fastest_method": "5 µs per kilometre, there and back 10 µs. At 100 Mbps, 100 bits are sent per microsecond, so 1000 bits.\n",
+      "kind": "question",
+      "links": {
+        "topics": [
+          "medium-access-control"
+        ]
+      },
+      "marks": 2,
+      "options": null,
+      "origin": "generated",
+      "path": "questions/gen-medium-access-control-001.yaml",
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "gen-medium-access-control-001",
+      "solution": "`Tp = 1000 / (2 × 10⁸) = 5` µs. The frame must last `2Tp = 10` µs, so `L = 10 × 10⁻⁶ × 100 × 10⁶ = 1000` bits.\n",
+      "source_url": null,
+      "stem": "A CSMA/CD network runs at 100 Mbps over a cable of 1 km. The signal travels at `2 × 10⁸` m/s. Other delays are negligible.\nWhat is the smallest frame size in bits that still allows every collision to be detected?\n",
+      "topics": [
+        "medium-access-control"
+      ],
+      "trap": "With only the one-way delay the answer would be 500 bits, and the sender could finish before it hears of a collision.\n",
+      "type": "nat",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/questions/gen-medium-access-control-001.yaml"
+    },
+    "gen-network-layering-001": {
+      "answer": {
+        "max": 94.6,
+        "min": 94.4
+      },
+      "attempts": [],
+      "created": "2026-12-27",
+      "difficulty": "easy",
+      "exam": null,
+      "extra": {},
+      "fastest_method": "The overhead is 58 bytes of 1058, about 5.5%, so 94.5% remains.\n",
+      "kind": "question",
+      "links": {
+        "topics": [
+          "network-layering"
+        ]
+      },
+      "marks": 1,
+      "options": null,
+      "origin": "generated",
+      "path": "questions/gen-network-layering-001.yaml",
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "gen-network-layering-001",
+      "solution": "The frame has `1000 + 20 + 20 + 18 = 1058` bytes. The share is `1000/1058 = 0.945`, that is 94.5%.\n",
+      "source_url": null,
+      "stem": "An application sends a message of 1000 bytes. TCP and IP each add a 20-byte header, and Ethernet adds 18 bytes in total.\nWhat percentage of the transmitted frame is application data? (Round to one decimal place.)\n",
+      "topics": [
+        "network-layering"
+      ],
+      "trap": "Dividing 58 by 1000 gives the overhead relative to the data (5.8%), not to the frame.\n",
+      "type": "nat",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/questions/gen-network-layering-001.yaml"
+    },
+    "gen-network-layering-002": {
+      "answer": [
+        "A",
+        "C"
+      ],
+      "attempts": [],
+      "created": "2026-12-27",
+      "difficulty": "easy",
+      "exam": null,
+      "extra": {},
+      "fastest_method": "Layer 2 is rebuilt on each hop. From layer 3 upwards only fields for the journey, such as TTL and header checksum, change.\n",
+      "kind": "question",
+      "links": {
+        "topics": [
+          "network-layering"
+        ]
+      },
+      "marks": 1,
+      "options": {
+        "A": "The source MAC address",
+        "B": "The source IP address",
+        "C": "The time to live (TTL) in the IP header",
+        "D": "The TCP destination port"
+      },
+      "origin": "generated",
+      "path": "questions/gen-network-layering-002.yaml",
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "gen-network-layering-002",
+      "solution": "Every link has its own frame, so the MAC addresses are replaced on each hop. Every router decreases the TTL by one.\nIP addresses and ports stay the same, because no NAT is used.\n",
+      "source_url": null,
+      "stem": "A packet travels from host A to host B through two routers, without NAT. Which of these change on the way?\n",
+      "topics": [
+        "network-layering"
+      ],
+      "trap": "With NAT, IP addresses and ports could change as well. The question excludes it.\n",
+      "type": "msq",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/questions/gen-network-layering-002.yaml"
+    },
+    "gen-sliding-window-protocols-001": {
+      "answer": {
+        "max": 10,
+        "min": 10
+      },
+      "attempts": [],
+      "created": "2026-12-27",
+      "difficulty": "easy",
+      "exam": null,
+      "extra": {},
+      "fastest_method": "One cycle lasts 1 + 4.5 + 4.5 = 10 ms, and 1 ms of it carries data.\n",
+      "kind": "question",
+      "links": {
+        "topics": [
+          "sliding-window-protocols"
+        ]
+      },
+      "marks": 1,
+      "options": null,
+      "origin": "generated",
+      "path": "questions/gen-sliding-window-protocols-001.yaml",
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "gen-sliding-window-protocols-001",
+      "solution": "`Tt = 1000 / 10⁶ = 1` ms and `a = 4.5 / 1 = 4.5`. The utilisation is `1/(1 + 2a) = 1/10 = 10%`.\n",
+      "source_url": null,
+      "stem": "A stop-and-wait protocol sends frames of 1000 bits over a link of 1 Mbps with a one-way propagation delay of 4.5 ms.\nAcknowledgements are negligibly small and there are no errors. What is the utilisation of the link in percent?\n",
+      "topics": [
+        "sliding-window-protocols"
+      ],
+      "trap": "Forgetting the way back of the acknowledgement gives 1/5.5 = 18.2%.\n",
+      "type": "nat",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/questions/gen-sliding-window-protocols-001.yaml"
+    },
+    "gen-sliding-window-protocols-002": {
+      "answer": {
+        "max": 8,
+        "min": 8
+      },
+      "attempts": [],
+      "created": "2026-12-27",
+      "difficulty": "medium",
+      "exam": null,
+      "extra": {},
+      "fastest_method": "The largest window with `m` bits is `2^(m-1)`. For `m = 7` that is 64, one less than needed.\n",
+      "kind": "question",
+      "links": {
+        "topics": [
+          "sliding-window-protocols"
+        ]
+      },
+      "marks": 1,
+      "options": null,
+      "origin": "generated",
+      "path": "questions/gen-sliding-window-protocols-002.yaml",
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "gen-sliding-window-protocols-002",
+      "solution": "Selective repeat needs at least `2 × 65 = 130` different numbers. `2⁷ = 128` is too small, so 8 bits are needed.\n",
+      "source_url": null,
+      "stem": "A selective repeat protocol uses a sender window and a receiver window of 65 frames each.\nWhat is the smallest number of bits needed for the sequence number?\n",
+      "topics": [
+        "sliding-window-protocols"
+      ],
+      "trap": "Go-Back-N with a sender window of 65 needs only 66 numbers, which fit into 7 bits.\n",
+      "type": "nat",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/questions/gen-sliding-window-protocols-002.yaml"
+    },
+    "gen-switching-techniques-001": {
+      "answer": {
+        "max": 56,
+        "min": 56
+      },
+      "attempts": [],
+      "created": "2026-12-27",
+      "difficulty": "medium",
+      "exam": null,
+      "extra": {},
+      "fastest_method": "The first packet needs 3 × 8 = 24 ms. The other four follow at intervals of 8 ms: 24 + 32 = 56 ms.\n",
+      "kind": "question",
+      "links": {
+        "topics": [
+          "switching-techniques"
+        ]
+      },
+      "marks": 2,
+      "options": null,
+      "origin": "generated",
+      "path": "questions/gen-switching-techniques-001.yaml",
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "gen-switching-techniques-001",
+      "solution": "Two routers mean `k = 3` links. One packet has 8000 bits and needs 8 ms per link.\n`T = (N + k - 1) × 8 = (5 + 3 - 1) × 8 = 56` ms.\n",
+      "source_url": null,
+      "stem": "A file of 40,000 bits is split into 5 packets of equal size and sent over a path with two store-and-forward routers between\nthe sender and the receiver. Every link has a rate of 1 Mbps. Ignore headers, propagation, processing and queueing delays.\nAfter how many milliseconds has the whole file arrived?\n",
+      "topics": [
+        "switching-techniques"
+      ],
+      "trap": "Using the 2 routers instead of the 3 links gives 48 ms.\n",
+      "type": "nat",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/questions/gen-switching-techniques-001.yaml"
     },
     "linear-algebra": {
       "confidence": 1,
@@ -276,6 +611,276 @@
       "url": "https://fmfalgun.github.io/gate-library/topics/matrix-rank.md",
       "xrefs": []
     },
+    "medium-access-control": {
+      "confidence": 1,
+      "created": "2026-12-27",
+      "extra": {},
+      "kind": "topic",
+      "links": {
+        "prerequisites": [
+          "network-performance-metrics"
+        ],
+        "questions": [
+          "gen-medium-access-control-001"
+        ],
+        "related": [],
+        "required_by": []
+      },
+      "papers": [
+        "cs"
+      ],
+      "path": "topics/medium-access-control.md",
+      "prerequisites": [
+        "network-performance-metrics"
+      ],
+      "pyq_years": [],
+      "question_stats": {
+        "accuracy": null,
+        "attempted": 0,
+        "generated": 1,
+        "pyq": 0,
+        "total": 1
+      },
+      "questions": [
+        "gen-medium-access-control-001"
+      ],
+      "related": [],
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "medium-access-control",
+      "sources": [],
+      "status": "learning",
+      "summary": "Rules that decide who may send on a shared medium: by chance (ALOHA, CSMA), by turns (polling, token) or by fixed shares (TDMA, FDMA).",
+      "syllabus": [
+        "cs:computer-networks/data-link-layer-error-detection-medium-access-control-ethernet"
+      ],
+      "tags": [
+        "networks"
+      ],
+      "title": "Medium access control: ALOHA, CSMA/CD and CSMA/CA",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/topics/medium-access-control.md",
+      "xrefs": []
+    },
+    "network-layering": {
+      "confidence": 1,
+      "created": "2026-12-27",
+      "extra": {},
+      "kind": "topic",
+      "links": {
+        "prerequisites": [],
+        "questions": [
+          "gen-network-layering-001",
+          "gen-network-layering-002"
+        ],
+        "related": [],
+        "required_by": [
+          "error-detection",
+          "network-performance-metrics",
+          "switching-techniques"
+        ]
+      },
+      "papers": [
+        "cs"
+      ],
+      "path": "topics/network-layering.md",
+      "prerequisites": [],
+      "pyq_years": [],
+      "question_stats": {
+        "accuracy": null,
+        "attempted": 0,
+        "generated": 2,
+        "pyq": 0,
+        "total": 2
+      },
+      "questions": [
+        "gen-network-layering-001",
+        "gen-network-layering-002"
+      ],
+      "related": [],
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "network-layering",
+      "sources": [
+        {
+          "label": "RFC 1122",
+          "url": "https://www.rfc-editor.org/rfc/rfc1122"
+        }
+      ],
+      "status": "learning",
+      "summary": "Layers split networking into small jobs with clear interfaces; each one adds its own header and talks to the same layer on the other side.",
+      "syllabus": [
+        "cs:computer-networks/principles-of-layering"
+      ],
+      "tags": [
+        "networks"
+      ],
+      "title": "Network layering: OSI and TCP/IP",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/topics/network-layering.md",
+      "xrefs": []
+    },
+    "network-performance-metrics": {
+      "confidence": 1,
+      "created": "2026-12-27",
+      "extra": {},
+      "kind": "topic",
+      "links": {
+        "prerequisites": [
+          "network-layering"
+        ],
+        "questions": [],
+        "related": [],
+        "required_by": [
+          "medium-access-control",
+          "sliding-window-protocols"
+        ]
+      },
+      "papers": [
+        "cs"
+      ],
+      "path": "topics/network-performance-metrics.md",
+      "prerequisites": [
+        "network-layering"
+      ],
+      "pyq_years": [],
+      "question_stats": {
+        "accuracy": null,
+        "attempted": 0,
+        "generated": 0,
+        "pyq": 0,
+        "total": 0
+      },
+      "questions": [],
+      "related": [],
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "network-performance-metrics",
+      "sources": [],
+      "status": "learning",
+      "summary": "Total delay is transmission, propagation, processing and queueing delay; throughput is limited by the slowest link and by the window.",
+      "syllabus": [
+        "cs:computer-networks/basics-of-switching-circuit-packet-and-virtual-circuit-and-performance-metrics"
+      ],
+      "tags": [
+        "networks"
+      ],
+      "title": "Delay, throughput and bandwidth-delay product",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/topics/network-performance-metrics.md",
+      "xrefs": []
+    },
+    "sliding-window-protocols": {
+      "confidence": 1,
+      "created": "2026-12-27",
+      "extra": {},
+      "kind": "topic",
+      "links": {
+        "prerequisites": [
+          "error-detection",
+          "network-performance-metrics"
+        ],
+        "questions": [
+          "gen-sliding-window-protocols-001",
+          "gen-sliding-window-protocols-002"
+        ],
+        "related": [],
+        "required_by": []
+      },
+      "papers": [
+        "cs"
+      ],
+      "path": "topics/sliding-window-protocols.md",
+      "prerequisites": [
+        "error-detection",
+        "network-performance-metrics"
+      ],
+      "pyq_years": [],
+      "question_stats": {
+        "accuracy": null,
+        "attempted": 0,
+        "generated": 2,
+        "pyq": 0,
+        "total": 2
+      },
+      "questions": [
+        "gen-sliding-window-protocols-001",
+        "gen-sliding-window-protocols-002"
+      ],
+      "related": [],
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "sliding-window-protocols",
+      "sources": [],
+      "status": "learning",
+      "summary": "A sender may have up to a window of unacknowledged frames on the way; the window size decides both the efficiency and the sequence numbers needed.",
+      "syllabus": [
+        "cs:computer-networks/tcp-flow-control-and-congestion-control-socket-api"
+      ],
+      "tags": [
+        "networks"
+      ],
+      "title": "Stop-and-wait, Go-Back-N and selective repeat",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/topics/sliding-window-protocols.md",
+      "xrefs": []
+    },
+    "switching-techniques": {
+      "confidence": 1,
+      "created": "2026-12-27",
+      "extra": {},
+      "kind": "topic",
+      "links": {
+        "prerequisites": [
+          "network-layering"
+        ],
+        "questions": [
+          "gen-switching-techniques-001"
+        ],
+        "related": [],
+        "required_by": []
+      },
+      "papers": [
+        "cs"
+      ],
+      "path": "topics/switching-techniques.md",
+      "prerequisites": [
+        "network-layering"
+      ],
+      "pyq_years": [],
+      "question_stats": {
+        "accuracy": null,
+        "attempted": 0,
+        "generated": 1,
+        "pyq": 0,
+        "total": 1
+      },
+      "questions": [
+        "gen-switching-techniques-001"
+      ],
+      "related": [],
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "switching-techniques",
+      "sources": [],
+      "status": "learning",
+      "summary": "Circuit switching reserves a path, packet switching shares links packet by packet, and virtual circuits fix the path but usually share the links.",
+      "syllabus": [
+        "cs:computer-networks/basics-of-switching-circuit-packet-and-virtual-circuit-and-performance-metrics"
+      ],
+      "tags": [
+        "networks"
+      ],
+      "title": "Circuit, packet and virtual-circuit switching",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/topics/switching-techniques.md",
+      "xrefs": []
+    },
     "system-of-linear-equations": {
       "confidence": 1,
       "created": "2026-11-24",
@@ -341,6 +946,14 @@
       "linear-algebra",
       "matrix-rank",
       "system-of-linear-equations"
+    ],
+    "networks": [
+      "error-detection",
+      "medium-access-control",
+      "network-layering",
+      "network-performance-metrics",
+      "sliding-window-protocols",
+      "switching-techniques"
     ]
   }
 }

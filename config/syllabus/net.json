@@ -1,0 +1,33 @@
+{
+  "paper": "net",
+  "name": "Networking beyond the GATE syllabus (industry and security)",
+  "exam_year": 2027,
+  "source_url": "https://www.rfc-editor.org/",
+  "retrieved": "2026-12-27",
+  "subjects": [
+    {
+      "id": "network-engineering",
+      "name": "Network engineering",
+      "items": [
+        {"id": "physical-media-and-devices", "text": "Physical media, encoding and network devices"},
+        {"id": "packet-capture", "text": "Packet capture and troubleshooting"},
+        {"id": "switching-and-wireless", "text": "Switches, VLANs, spanning tree, ARP and Wi-Fi"},
+        {"id": "ip-services", "text": "ICMP, DHCP and IPv6"},
+        {"id": "internet-routing", "text": "Routing between networks: BGP"},
+        {"id": "modern-transport", "text": "QUIC and serving many connections"},
+        {"id": "application-protocols", "text": "HTTP/2, HTTP/3, WebSocket, REST, gRPC, email, SSH and FTP"},
+        {"id": "delivery-infrastructure", "text": "Proxies, load balancers and content delivery networks"}
+      ]
+    },
+    {
+      "id": "network-security",
+      "name": "Network security",
+      "items": [
+        {"id": "cryptography-and-tls", "text": "Cryptography basics, TLS and certificates"},
+        {"id": "filtering-and-detection", "text": "Firewalls and intrusion detection"},
+        {"id": "secure-access", "text": "VPNs, network authentication and zero trust"},
+        {"id": "attacks-and-defences", "text": "Scanning, spoofing, man-in-the-middle and denial of service"}
+      ]
+    }
+  ]
+}

@@ -2,18 +2,18 @@
   "papers": {
     "cs": {
       "all": {
-        "covered": 5,
+        "covered": 9,
         "exam_ready": 0,
         "items": 79,
-        "percent_covered": 6.3,
+        "percent_covered": 11.4,
         "percent_exam_ready": 0.0
       },
-      "covered": 5,
+      "covered": 9,
       "exam_ready": 0,
       "exam_year": 2027,
       "items": 79,
       "name": "Computer Science and Information Technology",
-      "percent_covered": 6.3,
+      "percent_covered": 11.4,
       "percent_exam_ready": 0.0,
       "retrieved": "2026-11-24",
       "source_url": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/CS_GATE2027_Syllabus.pdf",
@@ -922,47 +922,63 @@
         },
         {
           "all": {
-            "covered": 0,
+            "covered": 4,
             "exam_ready": 0,
             "items": 7,
-            "percent_covered": 0.0,
+            "percent_covered": 57.1,
             "percent_exam_ready": 0.0
           },
-          "covered": 0,
+          "covered": 4,
           "exam_ready": 0,
           "id": "computer-networks",
           "items": 7,
           "name": "Computer Networks",
-          "percent_covered": 0.0,
+          "percent_covered": 57.1,
           "percent_exam_ready": 0.0,
           "syllabus_items": [
             {
               "all": {
-                "best_status": "none",
-                "covered_by": []
+                "best_status": "learning",
+                "covered_by": [
+                  "network-layering"
+                ]
               },
-              "best_status": "none",
-              "covered_by": [],
+              "best_status": "learning",
+              "covered_by": [
+                "network-layering"
+              ],
               "id": "principles-of-layering",
               "text": "Principles of Layering"
             },
             {
               "all": {
-                "best_status": "none",
-                "covered_by": []
+                "best_status": "learning",
+                "covered_by": [
+                  "network-performance-metrics",
+                  "switching-techniques"
+                ]
               },
-              "best_status": "none",
-              "covered_by": [],
+              "best_status": "learning",
+              "covered_by": [
+                "network-performance-metrics",
+                "switching-techniques"
+              ],
               "id": "basics-of-switching-circuit-packet-and-virtual-circuit-and-performance-metrics",
               "text": "Basics of switching (circuit, packet and virtual circuit) and performance metrics"
             },
             {
               "all": {
-                "best_status": "none",
-                "covered_by": []
+                "best_status": "learning",
+                "covered_by": [
+                  "error-detection",
+                  "medium-access-control"
+                ]
               },
-              "best_status": "none",
-              "covered_by": [],
+              "best_status": "learning",
+              "covered_by": [
+                "error-detection",
+                "medium-access-control"
+              ],
               "id": "data-link-layer-error-detection-medium-access-control-ethernet",
               "text": "Data link layer: error detection, Medium Access Control, Ethernet"
             },
@@ -988,11 +1004,15 @@
             },
             {
               "all": {
-                "best_status": "none",
-                "covered_by": []
+                "best_status": "learning",
+                "covered_by": [
+                  "sliding-window-protocols"
+                ]
               },
-              "best_status": "none",
-              "covered_by": [],
+              "best_status": "learning",
+              "covered_by": [
+                "sliding-window-protocols"
+              ],
               "id": "tcp-flow-control-and-congestion-control-socket-api",
               "text": "TCP: flow control and congestion control, socket API"
             },
@@ -2327,6 +2347,182 @@
               "covered_by": [],
               "id": "paper-folding-cutting-and-patterns-in-2-and-3-dimensions",
               "text": "Paper folding, cutting, and patterns in 2 and 3 dimensions"
+            }
+          ]
+        }
+      ]
+    },
+    "net": {
+      "all": {
+        "covered": 0,
+        "exam_ready": 0,
+        "items": 12,
+        "percent_covered": 0.0,
+        "percent_exam_ready": 0.0
+      },
+      "covered": 0,
+      "exam_ready": 0,
+      "exam_year": 2027,
+      "items": 12,
+      "name": "Networking beyond the GATE syllabus (industry and security)",
+      "percent_covered": 0.0,
+      "percent_exam_ready": 0.0,
+      "retrieved": "2026-12-27",
+      "source_url": "https://www.rfc-editor.org/",
+      "subjects": [
+        {
+          "all": {
+            "covered": 0,
+            "exam_ready": 0,
+            "items": 8,
+            "percent_covered": 0.0,
+            "percent_exam_ready": 0.0
+          },
+          "covered": 0,
+          "exam_ready": 0,
+          "id": "network-engineering",
+          "items": 8,
+          "name": "Network engineering",
+          "percent_covered": 0.0,
+          "percent_exam_ready": 0.0,
+          "syllabus_items": [
+            {
+              "all": {
+                "best_status": "none",
+                "covered_by": []
+              },
+              "best_status": "none",
+              "covered_by": [],
+              "id": "physical-media-and-devices",
+              "text": "Physical media, encoding and network devices"
+            },
+            {
+              "all": {
+                "best_status": "none",
+                "covered_by": []
+              },
+              "best_status": "none",
+              "covered_by": [],
+              "id": "packet-capture",
+              "text": "Packet capture and troubleshooting"
+            },
+            {
+              "all": {
+                "best_status": "none",
+                "covered_by": []
+              },
+              "best_status": "none",
+              "covered_by": [],
+              "id": "switching-and-wireless",
+              "text": "Switches, VLANs, spanning tree, ARP and Wi-Fi"
+            },
+            {
+              "all": {
+                "best_status": "none",
+                "covered_by": []
+              },
+              "best_status": "none",
+              "covered_by": [],
+              "id": "ip-services",
+              "text": "ICMP, DHCP and IPv6"
+            },
+            {
+              "all": {
+                "best_status": "none",
+                "covered_by": []
+              },
+              "best_status": "none",
+              "covered_by": [],
+              "id": "internet-routing",
+              "text": "Routing between networks: BGP"
+            },
+            {
+              "all": {
+                "best_status": "none",
+                "covered_by": []
+              },
+              "best_status": "none",
+              "covered_by": [],
+              "id": "modern-transport",
+              "text": "QUIC and serving many connections"
+            },
+            {
+              "all": {
+                "best_status": "none",
+                "covered_by": []
+              },
+              "best_status": "none",
+              "covered_by": [],
+              "id": "application-protocols",
+              "text": "HTTP/2, HTTP/3, WebSocket, REST, gRPC, email, SSH and FTP"
+            },
+            {
+              "all": {
+                "best_status": "none",
+                "covered_by": []
+              },
+              "best_status": "none",
+              "covered_by": [],
+              "id": "delivery-infrastructure",
+              "text": "Proxies, load balancers and content delivery networks"
+            }
+          ]
+        },
+        {
+          "all": {
+            "covered": 0,
+            "exam_ready": 0,
+            "items": 4,
+            "percent_covered": 0.0,
+            "percent_exam_ready": 0.0
+          },
+          "covered": 0,
+          "exam_ready": 0,
+          "id": "network-security",
+          "items": 4,
+          "name": "Network security",
+          "percent_covered": 0.0,
+          "percent_exam_ready": 0.0,
+          "syllabus_items": [
+            {
+              "all": {
+                "best_status": "none",
+                "covered_by": []
+              },
+              "best_status": "none",
+              "covered_by": [],
+              "id": "cryptography-and-tls",
+              "text": "Cryptography basics, TLS and certificates"
+            },
+            {
+              "all": {
+                "best_status": "none",
+                "covered_by": []
+              },
+              "best_status": "none",
+              "covered_by": [],
+              "id": "filtering-and-detection",
+              "text": "Firewalls and intrusion detection"
+            },
+            {
+              "all": {
+                "best_status": "none",
+                "covered_by": []
+              },
+              "best_status": "none",
+              "covered_by": [],
+              "id": "secure-access",
+              "text": "VPNs, network authentication and zero trust"
+            },
+            {
+              "all": {
+                "best_status": "none",
+                "covered_by": []
+              },
+              "best_status": "none",
+              "covered_by": [],
+              "id": "attacks-and-defences",
+              "text": "Scanning, spoofing, man-in-the-middle and denial of service"
             }
           ]
         }

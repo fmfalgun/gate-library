@@ -1,0 +1,24 @@
+slug: gen-medium-access-control-001
+kind: question
+origin: generated
+type: nat
+marks: 2
+difficulty: medium
+topics:
+- medium-access-control
+stem: |
+  A CSMA/CD network runs at 100 Mbps over a cable of 1 km. The signal travels at `2 × 10⁸` m/s. Other delays are negligible.
+  What is the smallest frame size in bits that still allows every collision to be detected?
+answer:
+  min: 1000
+  max: 1000
+solution: |
+  `Tp = 1000 / (2 × 10⁸) = 5` µs. The frame must last `2Tp = 10` µs, so `L = 10 × 10⁻⁶ × 100 × 10⁶ = 1000` bits.
+fastest_method: |
+  5 µs per kilometre, there and back 10 µs. At 100 Mbps, 100 bits are sent per microsecond, so 1000 bits.
+trap: |
+  With only the one-way delay the answer would be 500 bits, and the sender could finish before it hears of a collision.
+show_on:
+- portfolio
+created: 2026-12-27
+updated: 2026-12-27

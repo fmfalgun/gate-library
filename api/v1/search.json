@@ -2,6 +2,19 @@
   {
     "kind": "topic",
     "papers": [
+      "cs"
+    ],
+    "slug": "error-detection",
+    "status": "learning",
+    "summary": "Extra bits let the receiver notice damaged data; CRC is the strongest of the common methods, but none of them stops an attacker.",
+    "tags": [
+      "networks"
+    ],
+    "title": "Error detection: parity, checksum and CRC"
+  },
+  {
+    "kind": "topic",
+    "papers": [
       "cs",
       "da"
     ],
@@ -12,6 +25,17 @@
       "linear-algebra"
     ],
     "title": "Gaussian elimination"
+  },
+  {
+    "kind": "question",
+    "papers": [
+      "cs"
+    ],
+    "slug": "gen-error-detection-001",
+    "status": null,
+    "summary": "The data 1101011011 is protected with a CRC that uses the generator polynomial `x⁴ + x + 1`. Which bits are appended to the data?",
+    "tags": [],
+    "title": "gen-error-detection-001"
   },
   {
     "kind": "question",
@@ -36,6 +60,72 @@
     "summary": "Solve the system $x + y + z = 6$, $2x + 3y + z = 11$, $2x + y + 2z = 10$ by Gaussian elimination. What is the value of $z$?",
     "tags": [],
     "title": "gen-gaussian-elimination-002"
+  },
+  {
+    "kind": "question",
+    "papers": [
+      "cs"
+    ],
+    "slug": "gen-medium-access-control-001",
+    "status": null,
+    "summary": "A CSMA/CD network runs at 100 Mbps over a cable of 1 km. The signal travels at `2 × 10⁸` m/s. Other delays are negligible. What is the smallest frame size in bi",
+    "tags": [],
+    "title": "gen-medium-access-control-001"
+  },
+  {
+    "kind": "question",
+    "papers": [
+      "cs"
+    ],
+    "slug": "gen-network-layering-001",
+    "status": null,
+    "summary": "An application sends a message of 1000 bytes. TCP and IP each add a 20-byte header, and Ethernet adds 18 bytes in total. What percentage of the transmitted fram",
+    "tags": [],
+    "title": "gen-network-layering-001"
+  },
+  {
+    "kind": "question",
+    "papers": [
+      "cs"
+    ],
+    "slug": "gen-network-layering-002",
+    "status": null,
+    "summary": "A packet travels from host A to host B through two routers, without NAT. Which of these change on the way?",
+    "tags": [],
+    "title": "gen-network-layering-002"
+  },
+  {
+    "kind": "question",
+    "papers": [
+      "cs"
+    ],
+    "slug": "gen-sliding-window-protocols-001",
+    "status": null,
+    "summary": "A stop-and-wait protocol sends frames of 1000 bits over a link of 1 Mbps with a one-way propagation delay of 4.5 ms. Acknowledgements are negligibly small and t",
+    "tags": [],
+    "title": "gen-sliding-window-protocols-001"
+  },
+  {
+    "kind": "question",
+    "papers": [
+      "cs"
+    ],
+    "slug": "gen-sliding-window-protocols-002",
+    "status": null,
+    "summary": "A selective repeat protocol uses a sender window and a receiver window of 65 frames each. What is the smallest number of bits needed for the sequence number?",
+    "tags": [],
+    "title": "gen-sliding-window-protocols-002"
+  },
+  {
+    "kind": "question",
+    "papers": [
+      "cs"
+    ],
+    "slug": "gen-switching-techniques-001",
+    "status": null,
+    "summary": "A file of 40,000 bits is split into 5 packets of equal size and sent over a path with two store-and-forward routers between the sender and the receiver. Every l",
+    "tags": [],
+    "title": "gen-switching-techniques-001"
   },
   {
     "kind": "topic",
@@ -63,6 +153,71 @@
       "linear-algebra"
     ],
     "title": "Matrix rank"
+  },
+  {
+    "kind": "topic",
+    "papers": [
+      "cs"
+    ],
+    "slug": "medium-access-control",
+    "status": "learning",
+    "summary": "Rules that decide who may send on a shared medium: by chance (ALOHA, CSMA), by turns (polling, token) or by fixed shares (TDMA, FDMA).",
+    "tags": [
+      "networks"
+    ],
+    "title": "Medium access control: ALOHA, CSMA/CD and CSMA/CA"
+  },
+  {
+    "kind": "topic",
+    "papers": [
+      "cs"
+    ],
+    "slug": "network-layering",
+    "status": "learning",
+    "summary": "Layers split networking into small jobs with clear interfaces; each one adds its own header and talks to the same layer on the other side.",
+    "tags": [
+      "networks"
+    ],
+    "title": "Network layering: OSI and TCP/IP"
+  },
+  {
+    "kind": "topic",
+    "papers": [
+      "cs"
+    ],
+    "slug": "network-performance-metrics",
+    "status": "learning",
+    "summary": "Total delay is transmission, propagation, processing and queueing delay; throughput is limited by the slowest link and by the window.",
+    "tags": [
+      "networks"
+    ],
+    "title": "Delay, throughput and bandwidth-delay product"
+  },
+  {
+    "kind": "topic",
+    "papers": [
+      "cs"
+    ],
+    "slug": "sliding-window-protocols",
+    "status": "learning",
+    "summary": "A sender may have up to a window of unacknowledged frames on the way; the window size decides both the efficiency and the sequence numbers needed.",
+    "tags": [
+      "networks"
+    ],
+    "title": "Stop-and-wait, Go-Back-N and selective repeat"
+  },
+  {
+    "kind": "topic",
+    "papers": [
+      "cs"
+    ],
+    "slug": "switching-techniques",
+    "status": "learning",
+    "summary": "Circuit switching reserves a path, packet switching shares links packet by packet, and virtual circuits fix the path but usually share the links.",
+    "tags": [
+      "networks"
+    ],
+    "title": "Circuit, packet and virtual-circuit switching"
   },
   {
     "kind": "topic",

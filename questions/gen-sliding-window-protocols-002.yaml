@@ -1,0 +1,24 @@
+slug: gen-sliding-window-protocols-002
+kind: question
+origin: generated
+type: nat
+marks: 1
+difficulty: medium
+topics:
+- sliding-window-protocols
+stem: |
+  A selective repeat protocol uses a sender window and a receiver window of 65 frames each.
+  What is the smallest number of bits needed for the sequence number?
+answer:
+  min: 8
+  max: 8
+solution: |
+  Selective repeat needs at least `2 × 65 = 130` different numbers. `2⁷ = 128` is too small, so 8 bits are needed.
+fastest_method: |
+  The largest window with `m` bits is `2^(m-1)`. For `m = 7` that is 64, one less than needed.
+trap: |
+  Go-Back-N with a sender window of 65 needs only 66 numbers, which fit into 7 bits.
+show_on:
+- portfolio
+created: 2026-12-27
+updated: 2026-12-27
