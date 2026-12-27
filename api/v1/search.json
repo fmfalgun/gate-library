@@ -4,6 +4,32 @@
     "papers": [
       "net"
     ],
+    "slug": "arp",
+    "status": "learning",
+    "summary": "ARP asks everybody in the local network \"who has this IP address?\" and stores the answer in a table.",
+    "tags": [
+      "networks"
+    ],
+    "title": "ARP: finding the MAC address for an IP address"
+  },
+  {
+    "kind": "topic",
+    "papers": [
+      "net"
+    ],
+    "slug": "bgp",
+    "status": "learning",
+    "summary": "BGP connects independent networks; it announces whole paths and chooses by policy first and by path length second.",
+    "tags": [
+      "networks"
+    ],
+    "title": "BGP: routing between networks of the Internet"
+  },
+  {
+    "kind": "topic",
+    "papers": [
+      "net"
+    ],
     "slug": "cryptography-basics",
     "status": "learning",
     "summary": "Symmetric encryption hides data, message codes protect it from changes, and public-key methods solve the exchange of keys and prove identity.",
@@ -24,6 +50,19 @@
       "networks"
     ],
     "title": "Denial of service and how to survive it"
+  },
+  {
+    "kind": "topic",
+    "papers": [
+      "net"
+    ],
+    "slug": "dhcp",
+    "status": "learning",
+    "summary": "DHCP gives a new host its address, mask, gateway and DNS server in four messages, for a limited time.",
+    "tags": [
+      "networks"
+    ],
+    "title": "DHCP: automatic addresses"
   },
   {
     "kind": "topic",
@@ -50,6 +89,19 @@
       "networks"
     ],
     "title": "DNS: from names to addresses"
+  },
+  {
+    "kind": "topic",
+    "papers": [
+      "net"
+    ],
+    "slug": "email-protocols",
+    "status": "learning",
+    "summary": "SMTP carries mail between servers, IMAP lets you read it, and three DNS records make faked senders visible.",
+    "tags": [
+      "networks"
+    ],
+    "title": "Email: SMTP, IMAP, SPF, DKIM and DMARC"
   },
   {
     "kind": "topic",
@@ -296,6 +348,17 @@
   {
     "kind": "question",
     "papers": [
+      "net"
+    ],
+    "slug": "gen-ipv6-001",
+    "status": null,
+    "summary": "A company gets the IPv6 prefix 2001:db8:40::/56. How many subnets of the size /64 can it create?",
+    "tags": [],
+    "title": "gen-ipv6-001"
+  },
+  {
+    "kind": "question",
+    "papers": [
       "cs"
     ],
     "slug": "gen-link-state-routing-001",
@@ -318,6 +381,17 @@
   {
     "kind": "question",
     "papers": [
+      "net"
+    ],
+    "slug": "gen-network-devices-001",
+    "status": null,
+    "summary": "A router with two interfaces connects two networks. The first has a switch with 6 hosts, the second a switch with 8 hosts. No VLANs are used. How many collision",
+    "tags": [],
+    "title": "gen-network-devices-001"
+  },
+  {
+    "kind": "question",
+    "papers": [
       "cs"
     ],
     "slug": "gen-network-layering-001",
@@ -336,6 +410,28 @@
     "summary": "A packet travels from host A to host B through two routers, without NAT. Which of these change on the way?",
     "tags": [],
     "title": "gen-network-layering-002"
+  },
+  {
+    "kind": "question",
+    "papers": [
+      "net"
+    ],
+    "slug": "gen-physical-layer-001",
+    "status": null,
+    "summary": "A channel has a bandwidth of 4 kHz and a signal-to-noise ratio of 255 (as a factor, not in dB). What is its Shannon capacity in kbps?",
+    "tags": [],
+    "title": "gen-physical-layer-001"
+  },
+  {
+    "kind": "question",
+    "papers": [
+      "net"
+    ],
+    "slug": "gen-proxies-and-load-balancing-001",
+    "status": null,
+    "summary": "A service runs on three independent servers. Each is available 90% of the time, and one working server is enough. The load balancer never fails. What is the ava",
+    "tags": [],
+    "title": "gen-proxies-and-load-balancing-001"
   },
   {
     "kind": "question",
@@ -380,6 +476,17 @@
     "summary": "A file of 40,000 bits is split into 5 packets of equal size and sent over a path with two store-and-forward routers between the sender and the receiver. Every l",
     "tags": [],
     "title": "gen-switching-techniques-001"
+  },
+  {
+    "kind": "question",
+    "papers": [
+      "net"
+    ],
+    "slug": "gen-switching-vlan-stp-001",
+    "status": null,
+    "summary": "Five switches are connected by eight links, and all switches can reach each other. How many links does the spanning tree protocol block?",
+    "tags": [],
+    "title": "gen-switching-vlan-stp-001"
   },
   {
     "kind": "question",
@@ -456,6 +563,32 @@
     "papers": [
       "net"
     ],
+    "slug": "http2-and-http3",
+    "status": "learning",
+    "summary": "Both keep the meaning of HTTP but send many requests over one connection at the same time; HTTP/3 uses QUIC instead of TCP.",
+    "tags": [
+      "networks"
+    ],
+    "title": "HTTP/2 and HTTP/3"
+  },
+  {
+    "kind": "topic",
+    "papers": [
+      "net"
+    ],
+    "slug": "icmp",
+    "status": "learning",
+    "summary": "ICMP carries error messages and tests for IP; ping measures reachability, and traceroute finds the path with rising TTL values.",
+    "tags": [
+      "networks"
+    ],
+    "title": "ICMP, ping and traceroute"
+  },
+  {
+    "kind": "topic",
+    "papers": [
+      "net"
+    ],
     "slug": "intrusion-detection",
     "status": "learning",
     "summary": "Detection systems search traffic and logs for known attack patterns and for unusual behaviour; the main problem is false alarms.",
@@ -463,6 +596,19 @@
       "networks"
     ],
     "title": "Intrusion detection and network monitoring"
+  },
+  {
+    "kind": "topic",
+    "papers": [
+      "net"
+    ],
+    "slug": "io-multiplexing",
+    "status": "learning",
+    "summary": "A server can use one thread per client or one thread for all with an event loop; the second needs far less memory.",
+    "tags": [
+      "networks"
+    ],
+    "title": "Serving many connections at once"
   },
   {
     "kind": "topic",
@@ -502,6 +648,19 @@
       "networks"
     ],
     "title": "IPv4 addresses, subnetting and CIDR"
+  },
+  {
+    "kind": "topic",
+    "papers": [
+      "net"
+    ],
+    "slug": "ipv6",
+    "status": "learning",
+    "summary": "IPv6 has 128-bit addresses and a simple fixed header; hosts can configure themselves, and routers never fragment.",
+    "tags": [
+      "networks"
+    ],
+    "title": "IPv6: addresses, header and transition"
   },
   {
     "kind": "topic",
@@ -585,6 +744,19 @@
   {
     "kind": "topic",
     "papers": [
+      "net"
+    ],
+    "slug": "network-devices",
+    "status": "learning",
+    "summary": "Devices differ by the highest layer they understand, and so by which domains they separate.",
+    "tags": [
+      "networks"
+    ],
+    "title": "Hubs, switches, routers and other devices"
+  },
+  {
+    "kind": "topic",
+    "papers": [
       "cs"
     ],
     "slug": "network-layering",
@@ -620,6 +792,71 @@
       "networks"
     ],
     "title": "Network scanning and how to defend against it"
+  },
+  {
+    "kind": "topic",
+    "papers": [
+      "net"
+    ],
+    "slug": "packet-capture",
+    "status": "learning",
+    "summary": "Capture tools show what is really on the wire; a fixed order from the lowest layer upwards finds most faults quickly.",
+    "tags": [
+      "networks"
+    ],
+    "title": "Packet capture and troubleshooting"
+  },
+  {
+    "kind": "topic",
+    "papers": [
+      "net"
+    ],
+    "slug": "physical-layer",
+    "status": "learning",
+    "summary": "The physical layer turns bits into signals; bandwidth and noise set an upper limit to the data rate.",
+    "tags": [
+      "networks"
+    ],
+    "title": "Physical layer: media, encoding and channel capacity"
+  },
+  {
+    "kind": "topic",
+    "papers": [
+      "net"
+    ],
+    "slug": "proxies-and-load-balancing",
+    "status": "learning",
+    "summary": "Machines between client and server spread the load, hide failures, store copies near the users and end TLS connections.",
+    "tags": [
+      "networks"
+    ],
+    "title": "Proxies, load balancers and CDNs"
+  },
+  {
+    "kind": "topic",
+    "papers": [
+      "net"
+    ],
+    "slug": "quic",
+    "status": "learning",
+    "summary": "QUIC puts reliability, encryption and independent streams on top of UDP and saves round trips.",
+    "tags": [
+      "networks"
+    ],
+    "title": "QUIC: a modern transport over UDP"
+  },
+  {
+    "kind": "topic",
+    "papers": [
+      "net"
+    ],
+    "slug": "rest-and-grpc",
+    "status": "learning",
+    "summary": "REST uses plain HTTP and resources and suits public interfaces; gRPC uses binary messages over HTTP/2 and suits services among themselves.",
+    "tags": [
+      "networks"
+    ],
+    "title": "REST and gRPC: designing network interfaces"
   },
   {
     "kind": "topic",
@@ -663,6 +900,19 @@
   {
     "kind": "topic",
     "papers": [
+      "net"
+    ],
+    "slug": "ssh-and-ftp",
+    "status": "learning",
+    "summary": "SSH gives an encrypted command line, file transfer and tunnels; FTP is old, sends passwords in plain text and should be replaced.",
+    "tags": [
+      "networks"
+    ],
+    "title": "SSH, SFTP and FTP"
+  },
+  {
+    "kind": "topic",
+    "papers": [
       "cs"
     ],
     "slug": "switching-techniques",
@@ -672,6 +922,19 @@
       "networks"
     ],
     "title": "Circuit, packet and virtual-circuit switching"
+  },
+  {
+    "kind": "topic",
+    "papers": [
+      "net"
+    ],
+    "slug": "switching-vlan-stp",
+    "status": "learning",
+    "summary": "A switch learns addresses by watching senders; VLANs split it into separate networks, and spanning tree removes loops.",
+    "tags": [
+      "networks"
+    ],
+    "title": "Switches, VLANs and spanning tree"
   },
   {
     "kind": "topic",
@@ -750,6 +1013,32 @@
       "networks"
     ],
     "title": "VPNs: IPsec, WireGuard and TLS tunnels"
+  },
+  {
+    "kind": "topic",
+    "papers": [
+      "net"
+    ],
+    "slug": "websocket",
+    "status": "learning",
+    "summary": "WebSocket turns an HTTP connection into a lasting two-way channel, so that the server can send without being asked.",
+    "tags": [
+      "networks"
+    ],
+    "title": "WebSocket and other ways to push data"
+  },
+  {
+    "kind": "topic",
+    "papers": [
+      "net"
+    ],
+    "slug": "wifi",
+    "status": "learning",
+    "summary": "Wi-Fi shares a radio channel between all stations; the band, the channel width and the encryption decide speed and safety.",
+    "tags": [
+      "networks"
+    ],
+    "title": "Wi-Fi: standards, connection and security"
   },
   {
     "kind": "topic",

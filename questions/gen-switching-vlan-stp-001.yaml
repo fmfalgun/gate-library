@@ -1,0 +1,23 @@
+slug: gen-switching-vlan-stp-001
+kind: question
+origin: generated
+type: nat
+marks: 1
+difficulty: easy
+topics:
+- switching-vlan-stp
+stem: |
+  Five switches are connected by eight links, and all switches can reach each other. How many links does the spanning tree protocol block?
+answer:
+  min: 4
+  max: 4
+solution: |
+  A tree with 5 nodes has 4 links. 8 - 4 = 4 links are blocked.
+fastest_method: |
+  Links - (switches - 1).
+trap: |
+  The answer does not depend on which switch becomes the root.
+show_on:
+- portfolio
+created: 2026-12-27
+updated: 2026-12-27

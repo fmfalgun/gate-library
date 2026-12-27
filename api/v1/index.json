@@ -1,11 +1,27 @@
 {
-  "content_hash": "a15ff53d4ecf357739372b93db7d6ade0a21c0d923bbc1588e3adac18ffd480e",
+  "content_hash": "f5de69fe8bb26f472c0d3f558b4c55e07a2ece37b2fdaf1bfda396d4f0336eb0",
   "counts": {
-    "questions": 29,
-    "topics": 34
+    "questions": 34,
+    "topics": 52
   },
   "diagnostics": {
     "warnings": [
+      {
+        "message": "'net:network-engineering/switching-and-wireless' is also listed by 'arp': possible duplicate topic",
+        "rule": "G14",
+        "slugs": [
+          "arp",
+          "switching-vlan-stp"
+        ]
+      },
+      {
+        "message": "'net:network-engineering/switching-and-wireless' is also listed by 'arp': possible duplicate topic",
+        "rule": "G14",
+        "slugs": [
+          "arp",
+          "wifi"
+        ]
+      },
       {
         "message": "'net:network-security/cryptography-and-tls' is also listed by 'cryptography-basics': possible duplicate topic",
         "rule": "G14",
@@ -31,6 +47,22 @@
         ]
       },
       {
+        "message": "'net:network-engineering/ip-services' is also listed by 'dhcp': possible duplicate topic",
+        "rule": "G14",
+        "slugs": [
+          "dhcp",
+          "icmp"
+        ]
+      },
+      {
+        "message": "'net:network-engineering/ip-services' is also listed by 'dhcp': possible duplicate topic",
+        "rule": "G14",
+        "slugs": [
+          "dhcp",
+          "ipv6"
+        ]
+      },
+      {
         "message": "'cs:computer-networks/distance-vector-and-link-state-routing' is also listed by 'distance-vector-routing': possible duplicate topic",
         "rule": "G14",
         "slugs": [
@@ -44,6 +76,38 @@
         "slugs": [
           "dns",
           "http"
+        ]
+      },
+      {
+        "message": "'net:network-engineering/application-protocols' is also listed by 'email-protocols': possible duplicate topic",
+        "rule": "G14",
+        "slugs": [
+          "email-protocols",
+          "http2-and-http3"
+        ]
+      },
+      {
+        "message": "'net:network-engineering/application-protocols' is also listed by 'email-protocols': possible duplicate topic",
+        "rule": "G14",
+        "slugs": [
+          "email-protocols",
+          "rest-and-grpc"
+        ]
+      },
+      {
+        "message": "'net:network-engineering/application-protocols' is also listed by 'email-protocols': possible duplicate topic",
+        "rule": "G14",
+        "slugs": [
+          "email-protocols",
+          "ssh-and-ftp"
+        ]
+      },
+      {
+        "message": "'net:network-engineering/application-protocols' is also listed by 'email-protocols': possible duplicate topic",
+        "rule": "G14",
+        "slugs": [
+          "email-protocols",
+          "websocket"
         ]
       },
       {
@@ -100,6 +164,46 @@
         "slugs": [
           "hamming-code",
           "medium-access-control"
+        ]
+      },
+      {
+        "message": "'net:network-engineering/application-protocols' is also listed by 'http2-and-http3': possible duplicate topic",
+        "rule": "G14",
+        "slugs": [
+          "http2-and-http3",
+          "rest-and-grpc"
+        ]
+      },
+      {
+        "message": "'net:network-engineering/application-protocols' is also listed by 'http2-and-http3': possible duplicate topic",
+        "rule": "G14",
+        "slugs": [
+          "http2-and-http3",
+          "ssh-and-ftp"
+        ]
+      },
+      {
+        "message": "'net:network-engineering/application-protocols' is also listed by 'http2-and-http3': possible duplicate topic",
+        "rule": "G14",
+        "slugs": [
+          "http2-and-http3",
+          "websocket"
+        ]
+      },
+      {
+        "message": "'net:network-engineering/ip-services' is also listed by 'icmp': possible duplicate topic",
+        "rule": "G14",
+        "slugs": [
+          "icmp",
+          "ipv6"
+        ]
+      },
+      {
+        "message": "'net:network-engineering/modern-transport' is also listed by 'io-multiplexing': possible duplicate topic",
+        "rule": "G14",
+        "slugs": [
+          "io-multiplexing",
+          "quic"
         ]
       },
       {
@@ -167,6 +271,14 @@
         ]
       },
       {
+        "message": "'net:network-engineering/physical-media-and-devices' is also listed by 'network-devices': possible duplicate topic",
+        "rule": "G14",
+        "slugs": [
+          "network-devices",
+          "physical-layer"
+        ]
+      },
+      {
         "message": "'cs:computer-networks/basics-of-switching-circuit-packet-and-virtual-circuit-and-performance-metrics' is also listed by 'network-performance-metrics': possible duplicate topic",
         "rule": "G14",
         "slugs": [
@@ -180,6 +292,22 @@
         "slugs": [
           "network-scanning",
           "spoofing-and-mitm"
+        ]
+      },
+      {
+        "message": "'net:network-engineering/application-protocols' is also listed by 'rest-and-grpc': possible duplicate topic",
+        "rule": "G14",
+        "slugs": [
+          "rest-and-grpc",
+          "ssh-and-ftp"
+        ]
+      },
+      {
+        "message": "'net:network-engineering/application-protocols' is also listed by 'rest-and-grpc': possible duplicate topic",
+        "rule": "G14",
+        "slugs": [
+          "rest-and-grpc",
+          "websocket"
         ]
       },
       {
@@ -239,6 +367,22 @@
         ]
       },
       {
+        "message": "'net:network-engineering/application-protocols' is also listed by 'ssh-and-ftp': possible duplicate topic",
+        "rule": "G14",
+        "slugs": [
+          "ssh-and-ftp",
+          "websocket"
+        ]
+      },
+      {
+        "message": "'net:network-engineering/switching-and-wireless' is also listed by 'switching-vlan-stp': possible duplicate topic",
+        "rule": "G14",
+        "slugs": [
+          "switching-vlan-stp",
+          "wifi"
+        ]
+      },
+      {
         "message": "'cs:computer-networks/tcp-flow-control-and-congestion-control-socket-api' is also listed by 'tcp-congestion-control': possible duplicate topic",
         "rule": "G14",
         "slugs": [
@@ -273,6 +417,124 @@
     ]
   },
   "items": {
+    "arp": {
+      "confidence": 1,
+      "created": "2026-12-27",
+      "extra": {},
+      "kind": "topic",
+      "links": {
+        "prerequisites": [
+          "ethernet",
+          "ipv4-subnetting"
+        ],
+        "questions": [],
+        "related": [],
+        "required_by": []
+      },
+      "papers": [
+        "net"
+      ],
+      "path": "topics/arp.md",
+      "prerequisites": [
+        "ethernet",
+        "ipv4-subnetting"
+      ],
+      "pyq_years": [],
+      "question_stats": {
+        "accuracy": null,
+        "attempted": 0,
+        "generated": 0,
+        "pyq": 0,
+        "total": 0
+      },
+      "questions": [],
+      "related": [],
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "arp",
+      "sources": [
+        {
+          "label": "RFC 826",
+          "url": "https://www.rfc-editor.org/rfc/rfc826"
+        },
+        {
+          "label": "RFC 5227",
+          "url": "https://www.rfc-editor.org/rfc/rfc5227"
+        }
+      ],
+      "status": "learning",
+      "summary": "ARP asks everybody in the local network \"who has this IP address?\" and stores the answer in a table.",
+      "syllabus": [
+        "net:network-engineering/switching-and-wireless"
+      ],
+      "tags": [
+        "networks"
+      ],
+      "title": "ARP: finding the MAC address for an IP address",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/topics/arp.md",
+      "xrefs": []
+    },
+    "bgp": {
+      "confidence": 1,
+      "created": "2026-12-27",
+      "extra": {},
+      "kind": "topic",
+      "links": {
+        "prerequisites": [
+          "distance-vector-routing",
+          "tcp-connections"
+        ],
+        "questions": [],
+        "related": [],
+        "required_by": []
+      },
+      "papers": [
+        "net"
+      ],
+      "path": "topics/bgp.md",
+      "prerequisites": [
+        "distance-vector-routing",
+        "tcp-connections"
+      ],
+      "pyq_years": [],
+      "question_stats": {
+        "accuracy": null,
+        "attempted": 0,
+        "generated": 0,
+        "pyq": 0,
+        "total": 0
+      },
+      "questions": [],
+      "related": [],
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "bgp",
+      "sources": [
+        {
+          "label": "RFC 4271",
+          "url": "https://www.rfc-editor.org/rfc/rfc4271"
+        },
+        {
+          "label": "RFC 6811",
+          "url": "https://www.rfc-editor.org/rfc/rfc6811"
+        }
+      ],
+      "status": "learning",
+      "summary": "BGP connects independent networks; it announces whole paths and chooses by policy first and by path length second.",
+      "syllabus": [
+        "net:network-engineering/internet-routing"
+      ],
+      "tags": [
+        "networks"
+      ],
+      "title": "BGP: routing between networks of the Internet",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/topics/bgp.md",
+      "xrefs": []
+    },
     "cryptography-basics": {
       "confidence": 1,
       "created": "2026-12-27",
@@ -289,6 +551,7 @@
         "related": [],
         "required_by": [
           "network-authentication",
+          "ssh-and-ftp",
           "tls-and-certificates",
           "vpn"
         ]
@@ -399,6 +662,61 @@
       "url": "https://fmfalgun.github.io/gate-library/topics/denial-of-service.md",
       "xrefs": []
     },
+    "dhcp": {
+      "confidence": 1,
+      "created": "2026-12-27",
+      "extra": {},
+      "kind": "topic",
+      "links": {
+        "prerequisites": [
+          "ipv4-subnetting",
+          "udp"
+        ],
+        "questions": [],
+        "related": [],
+        "required_by": []
+      },
+      "papers": [
+        "net"
+      ],
+      "path": "topics/dhcp.md",
+      "prerequisites": [
+        "ipv4-subnetting",
+        "udp"
+      ],
+      "pyq_years": [],
+      "question_stats": {
+        "accuracy": null,
+        "attempted": 0,
+        "generated": 0,
+        "pyq": 0,
+        "total": 0
+      },
+      "questions": [],
+      "related": [],
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "dhcp",
+      "sources": [
+        {
+          "label": "RFC 2131",
+          "url": "https://www.rfc-editor.org/rfc/rfc2131"
+        }
+      ],
+      "status": "learning",
+      "summary": "DHCP gives a new host its address, mask, gateway and DNS server in four messages, for a limited time.",
+      "syllabus": [
+        "net:network-engineering/ip-services"
+      ],
+      "tags": [
+        "networks"
+      ],
+      "title": "DHCP: automatic addresses",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/topics/dhcp.md",
+      "xrefs": []
+    },
     "distance-vector-routing": {
       "confidence": 1,
       "created": "2026-12-27",
@@ -412,7 +730,9 @@
           "gen-distance-vector-routing-001"
         ],
         "related": [],
-        "required_by": []
+        "required_by": [
+          "bgp"
+        ]
       },
       "papers": [
         "cs"
@@ -470,7 +790,9 @@
         ],
         "related": [],
         "required_by": [
-          "http"
+          "email-protocols",
+          "http",
+          "proxies-and-load-balancing"
         ]
       },
       "papers": [
@@ -521,6 +843,73 @@
       "title": "DNS: from names to addresses",
       "updated": "2026-12-27",
       "url": "https://fmfalgun.github.io/gate-library/topics/dns.md",
+      "xrefs": []
+    },
+    "email-protocols": {
+      "confidence": 1,
+      "created": "2026-12-27",
+      "extra": {},
+      "kind": "topic",
+      "links": {
+        "prerequisites": [
+          "dns",
+          "tcp-connections"
+        ],
+        "questions": [],
+        "related": [],
+        "required_by": []
+      },
+      "papers": [
+        "net"
+      ],
+      "path": "topics/email-protocols.md",
+      "prerequisites": [
+        "dns",
+        "tcp-connections"
+      ],
+      "pyq_years": [],
+      "question_stats": {
+        "accuracy": null,
+        "attempted": 0,
+        "generated": 0,
+        "pyq": 0,
+        "total": 0
+      },
+      "questions": [],
+      "related": [],
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "email-protocols",
+      "sources": [
+        {
+          "label": "RFC 5321",
+          "url": "https://www.rfc-editor.org/rfc/rfc5321"
+        },
+        {
+          "label": "RFC 9051",
+          "url": "https://www.rfc-editor.org/rfc/rfc9051"
+        },
+        {
+          "label": "RFC 7208",
+          "url": "https://www.rfc-editor.org/rfc/rfc7208"
+        },
+        {
+          "label": "RFC 6376",
+          "url": "https://www.rfc-editor.org/rfc/rfc6376"
+        }
+      ],
+      "status": "learning",
+      "summary": "SMTP carries mail between servers, IMAP lets you read it, and three DNS records make faked senders visible.",
+      "syllabus": [
+        "net:network-engineering/application-protocols"
+      ],
+      "tags": [
+        "networks"
+      ],
+      "title": "Email: SMTP, IMAP, SPF, DKIM and DMARC",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/topics/email-protocols.md",
       "xrefs": []
     },
     "error-detection": {
@@ -599,7 +988,9 @@
         ],
         "related": [],
         "required_by": [
-          "spoofing-and-mitm"
+          "arp",
+          "spoofing-and-mitm",
+          "switching-vlan-stp"
         ]
       },
       "papers": [
@@ -1388,6 +1779,42 @@
       "updated": "2026-12-27",
       "url": "https://fmfalgun.github.io/gate-library/questions/gen-ipv4-subnetting-002.yaml"
     },
+    "gen-ipv6-001": {
+      "answer": {
+        "max": 256,
+        "min": 256
+      },
+      "attempts": [],
+      "created": "2026-12-27",
+      "difficulty": "easy",
+      "exam": null,
+      "extra": {},
+      "fastest_method": "Two hexadecimal digits = 256 values.\n",
+      "kind": "question",
+      "links": {
+        "topics": [
+          "ipv6"
+        ]
+      },
+      "marks": 1,
+      "options": null,
+      "origin": "generated",
+      "path": "questions/gen-ipv6-001.yaml",
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "gen-ipv6-001",
+      "solution": "64 - 56 = 8 bits are free for subnets, so 2^8 = 256.\n",
+      "source_url": null,
+      "stem": "A company gets the IPv6 prefix 2001:db8:40::/56. How many subnets of the size /64 can it create?\n",
+      "topics": [
+        "ipv6"
+      ],
+      "trap": "Nothing is subtracted, unlike with IPv4 host addresses.\n",
+      "type": "nat",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/questions/gen-ipv6-001.yaml"
+    },
     "gen-link-state-routing-001": {
       "answer": [
         "A",
@@ -1465,6 +1892,42 @@
       "updated": "2026-12-27",
       "url": "https://fmfalgun.github.io/gate-library/questions/gen-medium-access-control-001.yaml"
     },
+    "gen-network-devices-001": {
+      "answer": {
+        "max": 16,
+        "min": 16
+      },
+      "attempts": [],
+      "created": "2026-12-27",
+      "difficulty": "easy",
+      "exam": null,
+      "extra": {},
+      "fastest_method": "Count the cables: 14 hosts + 2 links to the router.\n",
+      "kind": "question",
+      "links": {
+        "topics": [
+          "network-devices"
+        ]
+      },
+      "marks": 1,
+      "options": null,
+      "origin": "generated",
+      "path": "questions/gen-network-devices-001.yaml",
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "gen-network-devices-001",
+      "solution": "First side: 6 hosts + 1 link to the router = 7. Second side: 8 + 1 = 9. Together 16.\n",
+      "source_url": null,
+      "stem": "A router with two interfaces connects two networks. The first has a switch with 6 hosts, the second a switch with 8 hosts.\nNo VLANs are used. How many collision domains are there in total, counting every cable as its own segment?\n",
+      "topics": [
+        "network-devices"
+      ],
+      "trap": "The number of broadcast domains is 2.\n",
+      "type": "nat",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/questions/gen-network-devices-001.yaml"
+    },
     "gen-network-layering-001": {
       "answer": {
         "max": 94.6,
@@ -1541,6 +2004,78 @@
       "type": "msq",
       "updated": "2026-12-27",
       "url": "https://fmfalgun.github.io/gate-library/questions/gen-network-layering-002.yaml"
+    },
+    "gen-physical-layer-001": {
+      "answer": {
+        "max": 32,
+        "min": 32
+      },
+      "attempts": [],
+      "created": "2026-12-27",
+      "difficulty": "medium",
+      "exam": null,
+      "extra": {},
+      "fastest_method": "256 = 2^8, so each hertz carries 8 bits.\n",
+      "kind": "question",
+      "links": {
+        "topics": [
+          "physical-layer"
+        ]
+      },
+      "marks": 1,
+      "options": null,
+      "origin": "generated",
+      "path": "questions/gen-physical-layer-001.yaml",
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "gen-physical-layer-001",
+      "solution": "C = 4000 × log2(1 + 255) = 4000 × 8 = 32,000 bit/s = 32 kbps.\n",
+      "source_url": null,
+      "stem": "A channel has a bandwidth of 4 kHz and a signal-to-noise ratio of 255 (as a factor, not in dB). What is its Shannon capacity in kbps?\n",
+      "topics": [
+        "physical-layer"
+      ],
+      "trap": "If the value were given in dB, it would have to be converted first.\n",
+      "type": "nat",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/questions/gen-physical-layer-001.yaml"
+    },
+    "gen-proxies-and-load-balancing-001": {
+      "answer": {
+        "max": 99.9,
+        "min": 99.9
+      },
+      "attempts": [],
+      "created": "2026-12-27",
+      "difficulty": "medium",
+      "exam": null,
+      "extra": {},
+      "fastest_method": "Each further server adds one more nine here.\n",
+      "kind": "question",
+      "links": {
+        "topics": [
+          "proxies-and-load-balancing"
+        ]
+      },
+      "marks": 1,
+      "options": null,
+      "origin": "generated",
+      "path": "questions/gen-proxies-and-load-balancing-001.yaml",
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "gen-proxies-and-load-balancing-001",
+      "solution": "All three fail together with probability 0.1^3 = 0.001. The availability is 1 - 0.001 = 99.9%.\n",
+      "source_url": null,
+      "stem": "A service runs on three independent servers. Each is available 90% of the time, and one working server is enough.\nThe load balancer never fails. What is the availability of the service in percent?\n",
+      "topics": [
+        "proxies-and-load-balancing"
+      ],
+      "trap": "Multiplying 0.9 × 0.9 × 0.9 = 72.9% is right only if all three are needed.\n",
+      "type": "nat",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/questions/gen-proxies-and-load-balancing-001.yaml"
     },
     "gen-sliding-window-protocols-001": {
       "answer": {
@@ -1687,6 +2222,42 @@
       "type": "nat",
       "updated": "2026-12-27",
       "url": "https://fmfalgun.github.io/gate-library/questions/gen-switching-techniques-001.yaml"
+    },
+    "gen-switching-vlan-stp-001": {
+      "answer": {
+        "max": 4,
+        "min": 4
+      },
+      "attempts": [],
+      "created": "2026-12-27",
+      "difficulty": "easy",
+      "exam": null,
+      "extra": {},
+      "fastest_method": "Links - (switches - 1).\n",
+      "kind": "question",
+      "links": {
+        "topics": [
+          "switching-vlan-stp"
+        ]
+      },
+      "marks": 1,
+      "options": null,
+      "origin": "generated",
+      "path": "questions/gen-switching-vlan-stp-001.yaml",
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "gen-switching-vlan-stp-001",
+      "solution": "A tree with 5 nodes has 4 links. 8 - 4 = 4 links are blocked.\n",
+      "source_url": null,
+      "stem": "Five switches are connected by eight links, and all switches can reach each other. How many links does the spanning tree protocol block?\n",
+      "topics": [
+        "switching-vlan-stp"
+      ],
+      "trap": "The answer does not depend on which switch becomes the root.\n",
+      "type": "nat",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/questions/gen-switching-vlan-stp-001.yaml"
     },
     "gen-tcp-congestion-control-001": {
       "answer": {
@@ -1898,7 +2469,12 @@
           "gen-http-001"
         ],
         "related": [],
-        "required_by": []
+        "required_by": [
+          "http2-and-http3",
+          "proxies-and-load-balancing",
+          "rest-and-grpc",
+          "websocket"
+        ]
       },
       "papers": [
         "cs"
@@ -1949,6 +2525,124 @@
       "title": "HTTP: requests, responses and connections",
       "updated": "2026-12-27",
       "url": "https://fmfalgun.github.io/gate-library/topics/http.md",
+      "xrefs": []
+    },
+    "http2-and-http3": {
+      "confidence": 1,
+      "created": "2026-12-27",
+      "extra": {},
+      "kind": "topic",
+      "links": {
+        "prerequisites": [
+          "http",
+          "quic"
+        ],
+        "questions": [],
+        "related": [],
+        "required_by": [
+          "rest-and-grpc"
+        ]
+      },
+      "papers": [
+        "net"
+      ],
+      "path": "topics/http2-and-http3.md",
+      "prerequisites": [
+        "http",
+        "quic"
+      ],
+      "pyq_years": [],
+      "question_stats": {
+        "accuracy": null,
+        "attempted": 0,
+        "generated": 0,
+        "pyq": 0,
+        "total": 0
+      },
+      "questions": [],
+      "related": [],
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "http2-and-http3",
+      "sources": [
+        {
+          "label": "RFC 9113",
+          "url": "https://www.rfc-editor.org/rfc/rfc9113"
+        },
+        {
+          "label": "RFC 9114",
+          "url": "https://www.rfc-editor.org/rfc/rfc9114"
+        }
+      ],
+      "status": "learning",
+      "summary": "Both keep the meaning of HTTP but send many requests over one connection at the same time; HTTP/3 uses QUIC instead of TCP.",
+      "syllabus": [
+        "net:network-engineering/application-protocols"
+      ],
+      "tags": [
+        "networks"
+      ],
+      "title": "HTTP/2 and HTTP/3",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/topics/http2-and-http3.md",
+      "xrefs": []
+    },
+    "icmp": {
+      "confidence": 1,
+      "created": "2026-12-27",
+      "extra": {},
+      "kind": "topic",
+      "links": {
+        "prerequisites": [
+          "ip-forwarding",
+          "ip-fragmentation"
+        ],
+        "questions": [],
+        "related": [],
+        "required_by": [
+          "ipv6"
+        ]
+      },
+      "papers": [
+        "net"
+      ],
+      "path": "topics/icmp.md",
+      "prerequisites": [
+        "ip-forwarding",
+        "ip-fragmentation"
+      ],
+      "pyq_years": [],
+      "question_stats": {
+        "accuracy": null,
+        "attempted": 0,
+        "generated": 0,
+        "pyq": 0,
+        "total": 0
+      },
+      "questions": [],
+      "related": [],
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "icmp",
+      "sources": [
+        {
+          "label": "RFC 792",
+          "url": "https://www.rfc-editor.org/rfc/rfc792"
+        }
+      ],
+      "status": "learning",
+      "summary": "ICMP carries error messages and tests for IP; ping measures reachability, and traceroute finds the path with rising TTL values.",
+      "syllabus": [
+        "net:network-engineering/ip-services"
+      ],
+      "tags": [
+        "networks"
+      ],
+      "title": "ICMP, ping and traceroute",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/topics/icmp.md",
       "xrefs": []
     },
     "intrusion-detection": {
@@ -2003,6 +2697,54 @@
       "url": "https://fmfalgun.github.io/gate-library/topics/intrusion-detection.md",
       "xrefs": []
     },
+    "io-multiplexing": {
+      "confidence": 1,
+      "created": "2026-12-27",
+      "extra": {},
+      "kind": "topic",
+      "links": {
+        "prerequisites": [
+          "socket-programming"
+        ],
+        "questions": [],
+        "related": [],
+        "required_by": []
+      },
+      "papers": [
+        "net"
+      ],
+      "path": "topics/io-multiplexing.md",
+      "prerequisites": [
+        "socket-programming"
+      ],
+      "pyq_years": [],
+      "question_stats": {
+        "accuracy": null,
+        "attempted": 0,
+        "generated": 0,
+        "pyq": 0,
+        "total": 0
+      },
+      "questions": [],
+      "related": [],
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "io-multiplexing",
+      "sources": [],
+      "status": "learning",
+      "summary": "A server can use one thread per client or one thread for all with an event loop; the second needs far less memory.",
+      "syllabus": [
+        "net:network-engineering/modern-transport"
+      ],
+      "tags": [
+        "networks"
+      ],
+      "title": "Serving many connections at once",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/topics/io-multiplexing.md",
+      "xrefs": []
+    },
     "ip-forwarding": {
       "confidence": 1,
       "created": "2026-12-27",
@@ -2019,6 +2761,7 @@
         "required_by": [
           "distance-vector-routing",
           "firewalls",
+          "icmp",
           "link-state-routing",
           "vpn"
         ]
@@ -2078,7 +2821,9 @@
           "gen-ip-fragmentation-001"
         ],
         "related": [],
-        "required_by": []
+        "required_by": [
+          "icmp"
+        ]
       },
       "papers": [
         "cs"
@@ -2141,7 +2886,10 @@
         ],
         "related": [],
         "required_by": [
+          "arp",
+          "dhcp",
           "ip-forwarding",
+          "ipv6",
           "network-address-translation"
         ]
       },
@@ -2194,6 +2942,73 @@
       "title": "IPv4 addresses, subnetting and CIDR",
       "updated": "2026-12-27",
       "url": "https://fmfalgun.github.io/gate-library/topics/ipv4-subnetting.md",
+      "xrefs": []
+    },
+    "ipv6": {
+      "confidence": 1,
+      "created": "2026-12-27",
+      "extra": {},
+      "kind": "topic",
+      "links": {
+        "prerequisites": [
+          "icmp",
+          "ipv4-subnetting"
+        ],
+        "questions": [
+          "gen-ipv6-001"
+        ],
+        "related": [],
+        "required_by": []
+      },
+      "papers": [
+        "net"
+      ],
+      "path": "topics/ipv6.md",
+      "prerequisites": [
+        "icmp",
+        "ipv4-subnetting"
+      ],
+      "pyq_years": [],
+      "question_stats": {
+        "accuracy": null,
+        "attempted": 0,
+        "generated": 1,
+        "pyq": 0,
+        "total": 1
+      },
+      "questions": [
+        "gen-ipv6-001"
+      ],
+      "related": [],
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "ipv6",
+      "sources": [
+        {
+          "label": "RFC 8200",
+          "url": "https://www.rfc-editor.org/rfc/rfc8200"
+        },
+        {
+          "label": "RFC 4291",
+          "url": "https://www.rfc-editor.org/rfc/rfc4291"
+        },
+        {
+          "label": "RFC 4862",
+          "url": "https://www.rfc-editor.org/rfc/rfc4862"
+        }
+      ],
+      "status": "learning",
+      "summary": "IPv6 has 128-bit addresses and a simple fixed header; hosts can configure themselves, and routers never fragment.",
+      "syllabus": [
+        "net:network-engineering/ip-services"
+      ],
+      "tags": [
+        "networks"
+      ],
+      "title": "IPv6: addresses, header and transition",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/topics/ipv6.md",
       "xrefs": []
     },
     "linear-algebra": {
@@ -2394,7 +3209,8 @@
         ],
         "related": [],
         "required_by": [
-          "ethernet"
+          "ethernet",
+          "wifi"
         ]
       },
       "papers": [
@@ -2554,6 +3370,60 @@
       "url": "https://fmfalgun.github.io/gate-library/topics/network-authentication.md",
       "xrefs": []
     },
+    "network-devices": {
+      "confidence": 1,
+      "created": "2026-12-27",
+      "extra": {},
+      "kind": "topic",
+      "links": {
+        "prerequisites": [
+          "network-layering"
+        ],
+        "questions": [
+          "gen-network-devices-001"
+        ],
+        "related": [],
+        "required_by": [
+          "switching-vlan-stp"
+        ]
+      },
+      "papers": [
+        "net"
+      ],
+      "path": "topics/network-devices.md",
+      "prerequisites": [
+        "network-layering"
+      ],
+      "pyq_years": [],
+      "question_stats": {
+        "accuracy": null,
+        "attempted": 0,
+        "generated": 1,
+        "pyq": 0,
+        "total": 1
+      },
+      "questions": [
+        "gen-network-devices-001"
+      ],
+      "related": [],
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "network-devices",
+      "sources": [],
+      "status": "learning",
+      "summary": "Devices differ by the highest layer they understand, and so by which domains they separate.",
+      "syllabus": [
+        "net:network-engineering/physical-media-and-devices"
+      ],
+      "tags": [
+        "networks"
+      ],
+      "title": "Hubs, switches, routers and other devices",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/topics/network-devices.md",
+      "xrefs": []
+    },
     "network-layering": {
       "confidence": 1,
       "created": "2026-12-27",
@@ -2571,7 +3441,10 @@
           "error-detection",
           "ip-fragmentation",
           "ipv4-subnetting",
+          "network-devices",
           "network-performance-metrics",
+          "packet-capture",
+          "physical-layer",
           "switching-techniques",
           "udp"
         ]
@@ -2723,6 +3596,271 @@
       "url": "https://fmfalgun.github.io/gate-library/topics/network-scanning.md",
       "xrefs": []
     },
+    "packet-capture": {
+      "confidence": 1,
+      "created": "2026-12-27",
+      "extra": {},
+      "kind": "topic",
+      "links": {
+        "prerequisites": [
+          "network-layering"
+        ],
+        "questions": [],
+        "related": [],
+        "required_by": []
+      },
+      "papers": [
+        "net"
+      ],
+      "path": "topics/packet-capture.md",
+      "prerequisites": [
+        "network-layering"
+      ],
+      "pyq_years": [],
+      "question_stats": {
+        "accuracy": null,
+        "attempted": 0,
+        "generated": 0,
+        "pyq": 0,
+        "total": 0
+      },
+      "questions": [],
+      "related": [],
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "packet-capture",
+      "sources": [],
+      "status": "learning",
+      "summary": "Capture tools show what is really on the wire; a fixed order from the lowest layer upwards finds most faults quickly.",
+      "syllabus": [
+        "net:network-engineering/packet-capture"
+      ],
+      "tags": [
+        "networks"
+      ],
+      "title": "Packet capture and troubleshooting",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/topics/packet-capture.md",
+      "xrefs": []
+    },
+    "physical-layer": {
+      "confidence": 1,
+      "created": "2026-12-27",
+      "extra": {},
+      "kind": "topic",
+      "links": {
+        "prerequisites": [
+          "network-layering"
+        ],
+        "questions": [
+          "gen-physical-layer-001"
+        ],
+        "related": [],
+        "required_by": []
+      },
+      "papers": [
+        "net"
+      ],
+      "path": "topics/physical-layer.md",
+      "prerequisites": [
+        "network-layering"
+      ],
+      "pyq_years": [],
+      "question_stats": {
+        "accuracy": null,
+        "attempted": 0,
+        "generated": 1,
+        "pyq": 0,
+        "total": 1
+      },
+      "questions": [
+        "gen-physical-layer-001"
+      ],
+      "related": [],
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "physical-layer",
+      "sources": [],
+      "status": "learning",
+      "summary": "The physical layer turns bits into signals; bandwidth and noise set an upper limit to the data rate.",
+      "syllabus": [
+        "net:network-engineering/physical-media-and-devices"
+      ],
+      "tags": [
+        "networks"
+      ],
+      "title": "Physical layer: media, encoding and channel capacity",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/topics/physical-layer.md",
+      "xrefs": []
+    },
+    "proxies-and-load-balancing": {
+      "confidence": 1,
+      "created": "2026-12-27",
+      "extra": {},
+      "kind": "topic",
+      "links": {
+        "prerequisites": [
+          "dns",
+          "http",
+          "tls-and-certificates"
+        ],
+        "questions": [
+          "gen-proxies-and-load-balancing-001"
+        ],
+        "related": [],
+        "required_by": []
+      },
+      "papers": [
+        "net"
+      ],
+      "path": "topics/proxies-and-load-balancing.md",
+      "prerequisites": [
+        "dns",
+        "http",
+        "tls-and-certificates"
+      ],
+      "pyq_years": [],
+      "question_stats": {
+        "accuracy": null,
+        "attempted": 0,
+        "generated": 1,
+        "pyq": 0,
+        "total": 1
+      },
+      "questions": [
+        "gen-proxies-and-load-balancing-001"
+      ],
+      "related": [],
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "proxies-and-load-balancing",
+      "sources": [],
+      "status": "learning",
+      "summary": "Machines between client and server spread the load, hide failures, store copies near the users and end TLS connections.",
+      "syllabus": [
+        "net:network-engineering/delivery-infrastructure"
+      ],
+      "tags": [
+        "networks"
+      ],
+      "title": "Proxies, load balancers and CDNs",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/topics/proxies-and-load-balancing.md",
+      "xrefs": []
+    },
+    "quic": {
+      "confidence": 1,
+      "created": "2026-12-27",
+      "extra": {},
+      "kind": "topic",
+      "links": {
+        "prerequisites": [
+          "tcp-connections",
+          "tls-and-certificates",
+          "udp"
+        ],
+        "questions": [],
+        "related": [],
+        "required_by": [
+          "http2-and-http3"
+        ]
+      },
+      "papers": [
+        "net"
+      ],
+      "path": "topics/quic.md",
+      "prerequisites": [
+        "tcp-connections",
+        "tls-and-certificates",
+        "udp"
+      ],
+      "pyq_years": [],
+      "question_stats": {
+        "accuracy": null,
+        "attempted": 0,
+        "generated": 0,
+        "pyq": 0,
+        "total": 0
+      },
+      "questions": [],
+      "related": [],
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "quic",
+      "sources": [
+        {
+          "label": "RFC 9000",
+          "url": "https://www.rfc-editor.org/rfc/rfc9000"
+        }
+      ],
+      "status": "learning",
+      "summary": "QUIC puts reliability, encryption and independent streams on top of UDP and saves round trips.",
+      "syllabus": [
+        "net:network-engineering/modern-transport"
+      ],
+      "tags": [
+        "networks"
+      ],
+      "title": "QUIC: a modern transport over UDP",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/topics/quic.md",
+      "xrefs": []
+    },
+    "rest-and-grpc": {
+      "confidence": 1,
+      "created": "2026-12-27",
+      "extra": {},
+      "kind": "topic",
+      "links": {
+        "prerequisites": [
+          "http",
+          "http2-and-http3"
+        ],
+        "questions": [],
+        "related": [],
+        "required_by": []
+      },
+      "papers": [
+        "net"
+      ],
+      "path": "topics/rest-and-grpc.md",
+      "prerequisites": [
+        "http",
+        "http2-and-http3"
+      ],
+      "pyq_years": [],
+      "question_stats": {
+        "accuracy": null,
+        "attempted": 0,
+        "generated": 0,
+        "pyq": 0,
+        "total": 0
+      },
+      "questions": [],
+      "related": [],
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "rest-and-grpc",
+      "sources": [],
+      "status": "learning",
+      "summary": "REST uses plain HTTP and resources and suits public interfaces; gRPC uses binary messages over HTTP/2 and suits services among themselves.",
+      "syllabus": [
+        "net:network-engineering/application-protocols"
+      ],
+      "tags": [
+        "networks"
+      ],
+      "title": "REST and gRPC: designing network interfaces",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/topics/rest-and-grpc.md",
+      "xrefs": []
+    },
     "sliding-window-protocols": {
       "confidence": 1,
       "created": "2026-12-27",
@@ -2795,7 +3933,9 @@
           "gen-socket-programming-001"
         ],
         "related": [],
-        "required_by": []
+        "required_by": [
+          "io-multiplexing"
+        ]
       },
       "papers": [
         "cs"
@@ -2894,6 +4034,65 @@
       "url": "https://fmfalgun.github.io/gate-library/topics/spoofing-and-mitm.md",
       "xrefs": []
     },
+    "ssh-and-ftp": {
+      "confidence": 1,
+      "created": "2026-12-27",
+      "extra": {},
+      "kind": "topic",
+      "links": {
+        "prerequisites": [
+          "cryptography-basics",
+          "tcp-connections"
+        ],
+        "questions": [],
+        "related": [],
+        "required_by": []
+      },
+      "papers": [
+        "net"
+      ],
+      "path": "topics/ssh-and-ftp.md",
+      "prerequisites": [
+        "cryptography-basics",
+        "tcp-connections"
+      ],
+      "pyq_years": [],
+      "question_stats": {
+        "accuracy": null,
+        "attempted": 0,
+        "generated": 0,
+        "pyq": 0,
+        "total": 0
+      },
+      "questions": [],
+      "related": [],
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "ssh-and-ftp",
+      "sources": [
+        {
+          "label": "RFC 4253",
+          "url": "https://www.rfc-editor.org/rfc/rfc4253"
+        },
+        {
+          "label": "RFC 959",
+          "url": "https://www.rfc-editor.org/rfc/rfc959"
+        }
+      ],
+      "status": "learning",
+      "summary": "SSH gives an encrypted command line, file transfer and tunnels; FTP is old, sends passwords in plain text and should be replaced.",
+      "syllabus": [
+        "net:network-engineering/application-protocols"
+      ],
+      "tags": [
+        "networks"
+      ],
+      "title": "SSH, SFTP and FTP",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/topics/ssh-and-ftp.md",
+      "xrefs": []
+    },
     "switching-techniques": {
       "confidence": 1,
       "created": "2026-12-27",
@@ -2944,6 +4143,60 @@
       "title": "Circuit, packet and virtual-circuit switching",
       "updated": "2026-12-27",
       "url": "https://fmfalgun.github.io/gate-library/topics/switching-techniques.md",
+      "xrefs": []
+    },
+    "switching-vlan-stp": {
+      "confidence": 1,
+      "created": "2026-12-27",
+      "extra": {},
+      "kind": "topic",
+      "links": {
+        "prerequisites": [
+          "ethernet",
+          "network-devices"
+        ],
+        "questions": [
+          "gen-switching-vlan-stp-001"
+        ],
+        "related": [],
+        "required_by": []
+      },
+      "papers": [
+        "net"
+      ],
+      "path": "topics/switching-vlan-stp.md",
+      "prerequisites": [
+        "ethernet",
+        "network-devices"
+      ],
+      "pyq_years": [],
+      "question_stats": {
+        "accuracy": null,
+        "attempted": 0,
+        "generated": 1,
+        "pyq": 0,
+        "total": 1
+      },
+      "questions": [
+        "gen-switching-vlan-stp-001"
+      ],
+      "related": [],
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "switching-vlan-stp",
+      "sources": [],
+      "status": "learning",
+      "summary": "A switch learns addresses by watching senders; VLANs split it into separate networks, and spanning tree removes loops.",
+      "syllabus": [
+        "net:network-engineering/switching-and-wireless"
+      ],
+      "tags": [
+        "networks"
+      ],
+      "title": "Switches, VLANs and spanning tree",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/topics/switching-vlan-stp.md",
       "xrefs": []
     },
     "system-of-linear-equations": {
@@ -3081,10 +4334,14 @@
         ],
         "related": [],
         "required_by": [
+          "bgp",
+          "email-protocols",
           "firewalls",
           "http",
           "network-scanning",
+          "quic",
           "socket-programming",
+          "ssh-and-ftp",
           "tcp-congestion-control",
           "tls-and-certificates"
         ]
@@ -3150,6 +4407,8 @@
         "questions": [],
         "related": [],
         "required_by": [
+          "proxies-and-load-balancing",
+          "quic",
           "spoofing-and-mitm"
         ]
       },
@@ -3213,8 +4472,10 @@
         "related": [],
         "required_by": [
           "denial-of-service",
+          "dhcp",
           "dns",
           "network-scanning",
+          "quic",
           "socket-programming",
           "tcp-connections"
         ]
@@ -3324,6 +4585,107 @@
       "url": "https://fmfalgun.github.io/gate-library/topics/vpn.md",
       "xrefs": []
     },
+    "websocket": {
+      "confidence": 1,
+      "created": "2026-12-27",
+      "extra": {},
+      "kind": "topic",
+      "links": {
+        "prerequisites": [
+          "http"
+        ],
+        "questions": [],
+        "related": [],
+        "required_by": []
+      },
+      "papers": [
+        "net"
+      ],
+      "path": "topics/websocket.md",
+      "prerequisites": [
+        "http"
+      ],
+      "pyq_years": [],
+      "question_stats": {
+        "accuracy": null,
+        "attempted": 0,
+        "generated": 0,
+        "pyq": 0,
+        "total": 0
+      },
+      "questions": [],
+      "related": [],
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "websocket",
+      "sources": [
+        {
+          "label": "RFC 6455",
+          "url": "https://www.rfc-editor.org/rfc/rfc6455"
+        }
+      ],
+      "status": "learning",
+      "summary": "WebSocket turns an HTTP connection into a lasting two-way channel, so that the server can send without being asked.",
+      "syllabus": [
+        "net:network-engineering/application-protocols"
+      ],
+      "tags": [
+        "networks"
+      ],
+      "title": "WebSocket and other ways to push data",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/topics/websocket.md",
+      "xrefs": []
+    },
+    "wifi": {
+      "confidence": 1,
+      "created": "2026-12-27",
+      "extra": {},
+      "kind": "topic",
+      "links": {
+        "prerequisites": [
+          "medium-access-control"
+        ],
+        "questions": [],
+        "related": [],
+        "required_by": []
+      },
+      "papers": [
+        "net"
+      ],
+      "path": "topics/wifi.md",
+      "prerequisites": [
+        "medium-access-control"
+      ],
+      "pyq_years": [],
+      "question_stats": {
+        "accuracy": null,
+        "attempted": 0,
+        "generated": 0,
+        "pyq": 0,
+        "total": 0
+      },
+      "questions": [],
+      "related": [],
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "wifi",
+      "sources": [],
+      "status": "learning",
+      "summary": "Wi-Fi shares a radio channel between all stations; the band, the channel width and the encryption decide speed and safety.",
+      "syllabus": [
+        "net:network-engineering/switching-and-wireless"
+      ],
+      "tags": [
+        "networks"
+      ],
+      "title": "Wi-Fi: standards, connection and security",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/topics/wifi.md",
+      "xrefs": []
+    },
     "zero-trust": {
       "confidence": 1,
       "created": "2026-12-27",
@@ -3385,35 +4747,53 @@
       "system-of-linear-equations"
     ],
     "networks": [
+      "arp",
+      "bgp",
       "cryptography-basics",
       "denial-of-service",
+      "dhcp",
       "distance-vector-routing",
       "dns",
+      "email-protocols",
       "error-detection",
       "ethernet",
       "firewalls",
       "hamming-code",
       "http",
+      "http2-and-http3",
+      "icmp",
       "intrusion-detection",
+      "io-multiplexing",
       "ip-forwarding",
       "ip-fragmentation",
       "ipv4-subnetting",
+      "ipv6",
       "link-state-routing",
       "medium-access-control",
       "network-address-translation",
       "network-authentication",
+      "network-devices",
       "network-layering",
       "network-performance-metrics",
       "network-scanning",
+      "packet-capture",
+      "physical-layer",
+      "proxies-and-load-balancing",
+      "quic",
+      "rest-and-grpc",
       "sliding-window-protocols",
       "socket-programming",
       "spoofing-and-mitm",
+      "ssh-and-ftp",
       "switching-techniques",
+      "switching-vlan-stp",
       "tcp-congestion-control",
       "tcp-connections",
       "tls-and-certificates",
       "udp",
       "vpn",
+      "websocket",
+      "wifi",
       "zero-trust"
     ]
   }

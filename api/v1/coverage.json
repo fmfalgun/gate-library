@@ -2388,115 +2388,167 @@
     },
     "net": {
       "all": {
-        "covered": 4,
+        "covered": 12,
         "exam_ready": 0,
         "items": 12,
-        "percent_covered": 33.3,
+        "percent_covered": 100.0,
         "percent_exam_ready": 0.0
       },
-      "covered": 4,
+      "covered": 12,
       "exam_ready": 0,
       "exam_year": 2027,
       "items": 12,
       "name": "Networking beyond the GATE syllabus (industry and security)",
-      "percent_covered": 33.3,
+      "percent_covered": 100.0,
       "percent_exam_ready": 0.0,
       "retrieved": "2026-12-27",
       "source_url": "https://www.rfc-editor.org/",
       "subjects": [
         {
           "all": {
-            "covered": 0,
+            "covered": 8,
             "exam_ready": 0,
             "items": 8,
-            "percent_covered": 0.0,
+            "percent_covered": 100.0,
             "percent_exam_ready": 0.0
           },
-          "covered": 0,
+          "covered": 8,
           "exam_ready": 0,
           "id": "network-engineering",
           "items": 8,
           "name": "Network engineering",
-          "percent_covered": 0.0,
+          "percent_covered": 100.0,
           "percent_exam_ready": 0.0,
           "syllabus_items": [
             {
               "all": {
-                "best_status": "none",
-                "covered_by": []
+                "best_status": "learning",
+                "covered_by": [
+                  "network-devices",
+                  "physical-layer"
+                ]
               },
-              "best_status": "none",
-              "covered_by": [],
+              "best_status": "learning",
+              "covered_by": [
+                "network-devices",
+                "physical-layer"
+              ],
               "id": "physical-media-and-devices",
               "text": "Physical media, encoding and network devices"
             },
             {
               "all": {
-                "best_status": "none",
-                "covered_by": []
+                "best_status": "learning",
+                "covered_by": [
+                  "packet-capture"
+                ]
               },
-              "best_status": "none",
-              "covered_by": [],
+              "best_status": "learning",
+              "covered_by": [
+                "packet-capture"
+              ],
               "id": "packet-capture",
               "text": "Packet capture and troubleshooting"
             },
             {
               "all": {
-                "best_status": "none",
-                "covered_by": []
+                "best_status": "learning",
+                "covered_by": [
+                  "arp",
+                  "switching-vlan-stp",
+                  "wifi"
+                ]
               },
-              "best_status": "none",
-              "covered_by": [],
+              "best_status": "learning",
+              "covered_by": [
+                "arp",
+                "switching-vlan-stp",
+                "wifi"
+              ],
               "id": "switching-and-wireless",
               "text": "Switches, VLANs, spanning tree, ARP and Wi-Fi"
             },
             {
               "all": {
-                "best_status": "none",
-                "covered_by": []
+                "best_status": "learning",
+                "covered_by": [
+                  "dhcp",
+                  "icmp",
+                  "ipv6"
+                ]
               },
-              "best_status": "none",
-              "covered_by": [],
+              "best_status": "learning",
+              "covered_by": [
+                "dhcp",
+                "icmp",
+                "ipv6"
+              ],
               "id": "ip-services",
               "text": "ICMP, DHCP and IPv6"
             },
             {
               "all": {
-                "best_status": "none",
-                "covered_by": []
+                "best_status": "learning",
+                "covered_by": [
+                  "bgp"
+                ]
               },
-              "best_status": "none",
-              "covered_by": [],
+              "best_status": "learning",
+              "covered_by": [
+                "bgp"
+              ],
               "id": "internet-routing",
               "text": "Routing between networks: BGP"
             },
             {
               "all": {
-                "best_status": "none",
-                "covered_by": []
+                "best_status": "learning",
+                "covered_by": [
+                  "io-multiplexing",
+                  "quic"
+                ]
               },
-              "best_status": "none",
-              "covered_by": [],
+              "best_status": "learning",
+              "covered_by": [
+                "io-multiplexing",
+                "quic"
+              ],
               "id": "modern-transport",
               "text": "QUIC and serving many connections"
             },
             {
               "all": {
-                "best_status": "none",
-                "covered_by": []
+                "best_status": "learning",
+                "covered_by": [
+                  "email-protocols",
+                  "http2-and-http3",
+                  "rest-and-grpc",
+                  "ssh-and-ftp",
+                  "websocket"
+                ]
               },
-              "best_status": "none",
-              "covered_by": [],
+              "best_status": "learning",
+              "covered_by": [
+                "email-protocols",
+                "http2-and-http3",
+                "rest-and-grpc",
+                "ssh-and-ftp",
+                "websocket"
+              ],
               "id": "application-protocols",
               "text": "HTTP/2, HTTP/3, WebSocket, REST, gRPC, email, SSH and FTP"
             },
             {
               "all": {
-                "best_status": "none",
-                "covered_by": []
+                "best_status": "learning",
+                "covered_by": [
+                  "proxies-and-load-balancing"
+                ]
               },
-              "best_status": "none",
-              "covered_by": [],
+              "best_status": "learning",
+              "covered_by": [
+                "proxies-and-load-balancing"
+              ],
               "id": "delivery-infrastructure",
               "text": "Proxies, load balancers and content delivery networks"
             }

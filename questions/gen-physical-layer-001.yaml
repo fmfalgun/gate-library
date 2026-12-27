@@ -1,0 +1,23 @@
+slug: gen-physical-layer-001
+kind: question
+origin: generated
+type: nat
+marks: 1
+difficulty: medium
+topics:
+- physical-layer
+stem: |
+  A channel has a bandwidth of 4 kHz and a signal-to-noise ratio of 255 (as a factor, not in dB). What is its Shannon capacity in kbps?
+answer:
+  min: 32
+  max: 32
+solution: |
+  C = 4000 × log2(1 + 255) = 4000 × 8 = 32,000 bit/s = 32 kbps.
+fastest_method: |
+  256 = 2^8, so each hertz carries 8 bits.
+trap: |
+  If the value were given in dB, it would have to be converted first.
+show_on:
+- portfolio
+created: 2026-12-27
+updated: 2026-12-27

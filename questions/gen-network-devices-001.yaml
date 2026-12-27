@@ -1,0 +1,24 @@
+slug: gen-network-devices-001
+kind: question
+origin: generated
+type: nat
+marks: 1
+difficulty: easy
+topics:
+- network-devices
+stem: |
+  A router with two interfaces connects two networks. The first has a switch with 6 hosts, the second a switch with 8 hosts.
+  No VLANs are used. How many collision domains are there in total, counting every cable as its own segment?
+answer:
+  min: 16
+  max: 16
+solution: |
+  First side: 6 hosts + 1 link to the router = 7. Second side: 8 + 1 = 9. Together 16.
+fastest_method: |
+  Count the cables: 14 hosts + 2 links to the router.
+trap: |
+  The number of broadcast domains is 2.
+show_on:
+- portfolio
+created: 2026-12-27
+updated: 2026-12-27

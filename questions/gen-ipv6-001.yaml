@@ -1,0 +1,23 @@
+slug: gen-ipv6-001
+kind: question
+origin: generated
+type: nat
+marks: 1
+difficulty: easy
+topics:
+- ipv6
+stem: |
+  A company gets the IPv6 prefix 2001:db8:40::/56. How many subnets of the size /64 can it create?
+answer:
+  min: 256
+  max: 256
+solution: |
+  64 - 56 = 8 bits are free for subnets, so 2^8 = 256.
+fastest_method: |
+  Two hexadecimal digits = 256 values.
+trap: |
+  Nothing is subtracted, unlike with IPv4 host addresses.
+show_on:
+- portfolio
+created: 2026-12-27
+updated: 2026-12-27
