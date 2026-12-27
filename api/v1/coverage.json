@@ -2,18 +2,18 @@
   "papers": {
     "cs": {
       "all": {
-        "covered": 9,
+        "covered": 11,
         "exam_ready": 0,
         "items": 79,
-        "percent_covered": 11.4,
+        "percent_covered": 13.9,
         "percent_exam_ready": 0.0
       },
-      "covered": 9,
+      "covered": 11,
       "exam_ready": 0,
       "exam_year": 2027,
       "items": 79,
       "name": "Computer Science and Information Technology",
-      "percent_covered": 11.4,
+      "percent_covered": 13.9,
       "percent_exam_ready": 0.0,
       "retrieved": "2026-11-24",
       "source_url": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/CS_GATE2027_Syllabus.pdf",
@@ -922,18 +922,18 @@
         },
         {
           "all": {
-            "covered": 4,
+            "covered": 6,
             "exam_ready": 0,
             "items": 7,
-            "percent_covered": 57.1,
+            "percent_covered": 85.7,
             "percent_exam_ready": 0.0
           },
-          "covered": 4,
+          "covered": 6,
           "exam_ready": 0,
           "id": "computer-networks",
           "items": 7,
           "name": "Computer Networks",
-          "percent_covered": 57.1,
+          "percent_covered": 85.7,
           "percent_exam_ready": 0.0,
           "syllabus_items": [
             {
@@ -971,12 +971,14 @@
                 "best_status": "learning",
                 "covered_by": [
                   "error-detection",
+                  "ethernet",
                   "medium-access-control"
                 ]
               },
               "best_status": "learning",
               "covered_by": [
                 "error-detection",
+                "ethernet",
                 "medium-access-control"
               ],
               "id": "data-link-layer-error-detection-medium-access-control-ethernet",
@@ -984,21 +986,37 @@
             },
             {
               "all": {
-                "best_status": "none",
-                "covered_by": []
+                "best_status": "learning",
+                "covered_by": [
+                  "distance-vector-routing",
+                  "link-state-routing"
+                ]
               },
-              "best_status": "none",
-              "covered_by": [],
+              "best_status": "learning",
+              "covered_by": [
+                "distance-vector-routing",
+                "link-state-routing"
+              ],
               "id": "distance-vector-and-link-state-routing",
               "text": "Distance vector and link state routing"
             },
             {
               "all": {
-                "best_status": "none",
-                "covered_by": []
+                "best_status": "learning",
+                "covered_by": [
+                  "ip-forwarding",
+                  "ip-fragmentation",
+                  "ipv4-subnetting",
+                  "network-address-translation"
+                ]
               },
-              "best_status": "none",
-              "covered_by": [],
+              "best_status": "learning",
+              "covered_by": [
+                "ip-forwarding",
+                "ip-fragmentation",
+                "ipv4-subnetting",
+                "network-address-translation"
+              ],
               "id": "ipv4-fragmentation-cidr-notation-network-address-translation",
               "text": "IPv4: Fragmentation, CIDR Notation, Network Address Translation"
             },

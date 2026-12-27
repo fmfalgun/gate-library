@@ -1,0 +1,29 @@
+slug: gen-link-state-routing-001
+kind: question
+origin: generated
+type: msq
+marks: 1
+difficulty: medium
+topics:
+- link-state-routing
+stem: |
+  Which statements about link state routing are correct?
+options:
+  A: Every router computes the shortest paths by itself.
+  B: Every router sends its whole routing table to all routers.
+  C: Advertisements are flooded to all routers of the area.
+  D: It suffers from the count-to-infinity problem.
+answer:
+- A
+- C
+solution: |
+  Each router floods only a description of its own links and then runs Dijkstra's algorithm on the common map.
+  Whole tables are sent in distance vector routing, which also has the count-to-infinity problem.
+fastest_method: |
+  Link state: tell everybody about your neighbours. Distance vector: tell your neighbours about everybody.
+trap: |
+  B mixes up the receivers of link state with the content of distance vector messages.
+show_on:
+- portfolio
+created: 2026-12-27
+updated: 2026-12-27

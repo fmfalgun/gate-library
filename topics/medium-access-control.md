@@ -53,7 +53,7 @@ It is a conversation in a dark room. ALOHA: talk whenever you like. CSMA: wait u
 With `G` attempts per frame time on average:
 
 ```text
-S_pure = G e^(-2G) ≤ 1 / 2e = 18.4%
+S_pure = G e^(-2G) ≤ 1 / (2e) = 18.4%
 S_slotted = G e^(-G) ≤ 1 / e = 36.8%
 ```
 

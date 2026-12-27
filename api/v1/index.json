@@ -1,17 +1,89 @@
 {
-  "content_hash": "ddf8fd62df7e48e26b75cf34ed79ef26539e8f51dee38e27c32cd01d016eaa82",
+  "content_hash": "8ab490139e83b0978c513a6ec4107eb4f87ad7b68c3842b75e3cc0eaf99001ae",
   "counts": {
-    "questions": 9,
-    "topics": 10
+    "questions": 16,
+    "topics": 17
   },
   "diagnostics": {
     "warnings": [
+      {
+        "message": "'cs:computer-networks/distance-vector-and-link-state-routing' is also listed by 'distance-vector-routing': possible duplicate topic",
+        "rule": "G14",
+        "slugs": [
+          "distance-vector-routing",
+          "link-state-routing"
+        ]
+      },
+      {
+        "message": "'cs:computer-networks/data-link-layer-error-detection-medium-access-control-ethernet' is also listed by 'error-detection': possible duplicate topic",
+        "rule": "G14",
+        "slugs": [
+          "error-detection",
+          "ethernet"
+        ]
+      },
       {
         "message": "'cs:computer-networks/data-link-layer-error-detection-medium-access-control-ethernet' is also listed by 'error-detection': possible duplicate topic",
         "rule": "G14",
         "slugs": [
           "error-detection",
           "medium-access-control"
+        ]
+      },
+      {
+        "message": "'cs:computer-networks/data-link-layer-error-detection-medium-access-control-ethernet' is also listed by 'ethernet': possible duplicate topic",
+        "rule": "G14",
+        "slugs": [
+          "ethernet",
+          "medium-access-control"
+        ]
+      },
+      {
+        "message": "'cs:computer-networks/ipv4-fragmentation-cidr-notation-network-address-translation' is also listed by 'ip-forwarding': possible duplicate topic",
+        "rule": "G14",
+        "slugs": [
+          "ip-forwarding",
+          "ip-fragmentation"
+        ]
+      },
+      {
+        "message": "'cs:computer-networks/ipv4-fragmentation-cidr-notation-network-address-translation' is also listed by 'ip-forwarding': possible duplicate topic",
+        "rule": "G14",
+        "slugs": [
+          "ip-forwarding",
+          "ipv4-subnetting"
+        ]
+      },
+      {
+        "message": "'cs:computer-networks/ipv4-fragmentation-cidr-notation-network-address-translation' is also listed by 'ip-forwarding': possible duplicate topic",
+        "rule": "G14",
+        "slugs": [
+          "ip-forwarding",
+          "network-address-translation"
+        ]
+      },
+      {
+        "message": "'cs:computer-networks/ipv4-fragmentation-cidr-notation-network-address-translation' is also listed by 'ip-fragmentation': possible duplicate topic",
+        "rule": "G14",
+        "slugs": [
+          "ip-fragmentation",
+          "ipv4-subnetting"
+        ]
+      },
+      {
+        "message": "'cs:computer-networks/ipv4-fragmentation-cidr-notation-network-address-translation' is also listed by 'ip-fragmentation': possible duplicate topic",
+        "rule": "G14",
+        "slugs": [
+          "ip-fragmentation",
+          "network-address-translation"
+        ]
+      },
+      {
+        "message": "'cs:computer-networks/ipv4-fragmentation-cidr-notation-network-address-translation' is also listed by 'ipv4-subnetting': possible duplicate topic",
+        "rule": "G14",
+        "slugs": [
+          "ipv4-subnetting",
+          "network-address-translation"
         ]
       },
       {
@@ -25,6 +97,63 @@
     ]
   },
   "items": {
+    "distance-vector-routing": {
+      "confidence": 1,
+      "created": "2026-12-27",
+      "extra": {},
+      "kind": "topic",
+      "links": {
+        "prerequisites": [
+          "ip-forwarding"
+        ],
+        "questions": [
+          "gen-distance-vector-routing-001"
+        ],
+        "related": [],
+        "required_by": []
+      },
+      "papers": [
+        "cs"
+      ],
+      "path": "topics/distance-vector-routing.md",
+      "prerequisites": [
+        "ip-forwarding"
+      ],
+      "pyq_years": [],
+      "question_stats": {
+        "accuracy": null,
+        "attempted": 0,
+        "generated": 1,
+        "pyq": 0,
+        "total": 1
+      },
+      "questions": [
+        "gen-distance-vector-routing-001"
+      ],
+      "related": [],
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "distance-vector-routing",
+      "sources": [
+        {
+          "label": "RFC 2453",
+          "url": "https://www.rfc-editor.org/rfc/rfc2453"
+        }
+      ],
+      "status": "learning",
+      "summary": "Every router tells its neighbours its distances to all networks, and each one takes the best offer (Bellman-Ford).",
+      "syllabus": [
+        "cs:computer-networks/distance-vector-and-link-state-routing"
+      ],
+      "tags": [
+        "networks"
+      ],
+      "title": "Distance vector routing and RIP",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/topics/distance-vector-routing.md",
+      "xrefs": []
+    },
     "error-detection": {
       "confidence": 1,
       "created": "2026-12-27",
@@ -39,6 +168,7 @@
         ],
         "related": [],
         "required_by": [
+          "ethernet",
           "sliding-window-protocols"
         ]
       },
@@ -82,6 +212,60 @@
       "title": "Error detection: parity, checksum and CRC",
       "updated": "2026-12-27",
       "url": "https://fmfalgun.github.io/gate-library/topics/error-detection.md",
+      "xrefs": []
+    },
+    "ethernet": {
+      "confidence": 1,
+      "created": "2026-12-27",
+      "extra": {},
+      "kind": "topic",
+      "links": {
+        "prerequisites": [
+          "error-detection",
+          "medium-access-control"
+        ],
+        "questions": [
+          "gen-ethernet-001"
+        ],
+        "related": [],
+        "required_by": []
+      },
+      "papers": [
+        "cs"
+      ],
+      "path": "topics/ethernet.md",
+      "prerequisites": [
+        "error-detection",
+        "medium-access-control"
+      ],
+      "pyq_years": [],
+      "question_stats": {
+        "accuracy": null,
+        "attempted": 0,
+        "generated": 1,
+        "pyq": 0,
+        "total": 1
+      },
+      "questions": [
+        "gen-ethernet-001"
+      ],
+      "related": [],
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "ethernet",
+      "sources": [],
+      "status": "learning",
+      "summary": "Ethernet carries packets over a local network in frames of 64 to 1518 bytes, addressed with 48-bit MAC addresses.",
+      "syllabus": [
+        "cs:computer-networks/data-link-layer-error-detection-medium-access-control-ethernet"
+      ],
+      "tags": [
+        "networks"
+      ],
+      "title": "Ethernet frames and MAC addresses",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/topics/ethernet.md",
       "xrefs": []
     },
     "gaussian-elimination": {
@@ -149,6 +333,42 @@
       "url": "https://fmfalgun.github.io/gate-library/topics/gaussian-elimination.md",
       "xrefs": []
     },
+    "gen-distance-vector-routing-001": {
+      "answer": {
+        "max": 10,
+        "min": 10
+      },
+      "attempts": [],
+      "created": "2026-12-27",
+      "difficulty": "easy",
+      "exam": null,
+      "extra": {},
+      "fastest_method": "Add in pairs and take the minimum.\n",
+      "kind": "question",
+      "links": {
+        "topics": [
+          "distance-vector-routing"
+        ]
+      },
+      "marks": 1,
+      "options": null,
+      "origin": "generated",
+      "path": "questions/gen-distance-vector-routing-001.yaml",
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "gen-distance-vector-routing-001",
+      "solution": "Via P: 4 + 7 = 11. Via Q: 2 + 10 = 12. Via R: 6 + 4 = 10. The minimum is 10, with R as the next hop.\n",
+      "source_url": null,
+      "stem": "Router X has the neighbours P (cost 4), Q (cost 2) and R (cost 6). They report the distances 7, 10 and 4 to the network N.\nWhich distance to N does X compute?\n",
+      "topics": [
+        "distance-vector-routing"
+      ],
+      "trap": "The nearest neighbour (Q) is not automatically the best next hop.\n",
+      "type": "nat",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/questions/gen-distance-vector-routing-001.yaml"
+    },
     "gen-error-detection-001": {
       "answer": "A",
       "attempts": [],
@@ -186,6 +406,42 @@
       "type": "mcq",
       "updated": "2026-12-27",
       "url": "https://fmfalgun.github.io/gate-library/questions/gen-error-detection-001.yaml"
+    },
+    "gen-ethernet-001": {
+      "answer": {
+        "max": 18,
+        "min": 18
+      },
+      "attempts": [],
+      "created": "2026-12-27",
+      "difficulty": "easy",
+      "exam": null,
+      "extra": {},
+      "fastest_method": "46 minus the packet size.\n",
+      "kind": "question",
+      "links": {
+        "topics": [
+          "ethernet"
+        ]
+      },
+      "marks": 1,
+      "options": null,
+      "origin": "generated",
+      "path": "questions/gen-ethernet-001.yaml",
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "gen-ethernet-001",
+      "solution": "The data field must have at least 46 bytes, so 46 - 28 = 18 bytes are added. The frame then has 46 + 18 = 64 bytes.\n",
+      "source_url": null,
+      "stem": "An IP packet of 28 bytes is sent in an Ethernet frame. How many padding bytes are added?\n",
+      "topics": [
+        "ethernet"
+      ],
+      "trap": "Computing 64 - 28 = 36 forgets the 18 bytes of header and trailer.\n",
+      "type": "nat",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/questions/gen-ethernet-001.yaml"
     },
     "gen-gaussian-elimination-001": {
       "answer": "A",
@@ -262,6 +518,197 @@
       "type": "nat",
       "updated": "2026-11-24",
       "url": "https://fmfalgun.github.io/gate-library/questions/gen-gaussian-elimination-002.yaml"
+    },
+    "gen-ip-forwarding-001": {
+      "answer": "B",
+      "attempts": [],
+      "created": "2026-12-27",
+      "difficulty": "medium",
+      "exam": null,
+      "extra": {},
+      "fastest_method": "/12 means steps of 16 in the second byte: 96 to 111. 113 is outside, so take the next longest prefix.\n",
+      "kind": "question",
+      "links": {
+        "topics": [
+          "ip-forwarding"
+        ]
+      },
+      "marks": 1,
+      "options": {
+        "A": "P",
+        "B": "Q",
+        "C": "R",
+        "D": "S"
+      },
+      "origin": "generated",
+      "path": "questions/gen-ip-forwarding-001.yaml",
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "gen-ip-forwarding-001",
+      "solution": "The /12 covers 10.96.0.0 to 10.111.255.255, so it does not match 113. The /10 covers 10.64.0.0 to 10.127.255.255 and matches.\nIt is longer than the /8 and the default route.\n",
+      "source_url": null,
+      "stem": "A router has the routes 10.0.0.0/8 to P, 10.64.0.0/10 to Q, 10.96.0.0/12 to R and 0.0.0.0/0 to S.\nWhere is a packet for 10.113.5.9 sent?\n",
+      "topics": [
+        "ip-forwarding"
+      ],
+      "trap": "R looks close, but its range ends at 111.\n",
+      "type": "mcq",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/questions/gen-ip-forwarding-001.yaml"
+    },
+    "gen-ip-fragmentation-001": {
+      "answer": {
+        "max": 555,
+        "min": 555
+      },
+      "attempts": [],
+      "created": "2026-12-27",
+      "difficulty": "medium",
+      "exam": null,
+      "extra": {},
+      "fastest_method": "1480 / 8 = 185 per fragment. The fourth fragment has 3 × 185 = 555.\n",
+      "kind": "question",
+      "links": {
+        "topics": [
+          "ip-fragmentation"
+        ]
+      },
+      "marks": 2,
+      "options": null,
+      "origin": "generated",
+      "path": "questions/gen-ip-fragmentation-001.yaml",
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "gen-ip-fragmentation-001",
+      "solution": "The data has 4980 bytes. Each fragment carries 1480 bytes, so four fragments start at 0, 1480, 2960 and 4440.\nThe last offset field is 4440 / 8 = 555.\n",
+      "source_url": null,
+      "stem": "An IPv4 packet with a total length of 5000 bytes, including a 20-byte header, is sent over a link with an MTU of 1500 bytes.\nWhat is the value of the fragment offset field in the last fragment?\n",
+      "topics": [
+        "ip-fragmentation"
+      ],
+      "trap": "4440 is the position in bytes. The field counts in units of 8 bytes.\n",
+      "type": "nat",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/questions/gen-ip-fragmentation-001.yaml"
+    },
+    "gen-ipv4-subnetting-001": {
+      "answer": "A",
+      "attempts": [],
+      "created": "2026-12-27",
+      "difficulty": "easy",
+      "exam": null,
+      "extra": {},
+      "fastest_method": "Next multiple of 32 above 150 is 160. One less is 159.\n",
+      "kind": "question",
+      "links": {
+        "topics": [
+          "ipv4-subnetting"
+        ]
+      },
+      "marks": 1,
+      "options": {
+        "A": "172.20.100.159",
+        "B": "172.20.100.191",
+        "C": "172.20.100.255",
+        "D": "172.20.100.158"
+      },
+      "origin": "generated",
+      "path": "questions/gen-ipv4-subnetting-001.yaml",
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "gen-ipv4-subnetting-001",
+      "solution": "/27 has the mask byte 224 and blocks of 32. The address 150 lies in the block from 128 to 159, so the broadcast address ends in 159.\n",
+      "source_url": null,
+      "stem": "What is the broadcast address of the subnet that contains the host 172.20.100.150/27?\n",
+      "topics": [
+        "ipv4-subnetting"
+      ],
+      "trap": "D is the last usable host, not the broadcast address.\n",
+      "type": "mcq",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/questions/gen-ipv4-subnetting-001.yaml"
+    },
+    "gen-ipv4-subnetting-002": {
+      "answer": "B",
+      "attempts": [],
+      "created": "2026-12-27",
+      "difficulty": "medium",
+      "exam": null,
+      "extra": {},
+      "fastest_method": "8 = 2³ networks means /24 - 3 = /21.\n",
+      "kind": "question",
+      "links": {
+        "topics": [
+          "ipv4-subnetting"
+        ]
+      },
+      "marks": 2,
+      "options": {
+        "A": "198.51.8.0/20",
+        "B": "198.51.8.0/21",
+        "C": "198.51.0.0/20",
+        "D": "198.51.8.0/22"
+      },
+      "origin": "generated",
+      "path": "questions/gen-ipv4-subnetting-002.yaml",
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "gen-ipv4-subnetting-002",
+      "solution": "There are 8 networks, so the prefix becomes 3 bits shorter: 24 - 3 = 21. The start 8 is a multiple of 8, so the block is aligned.\n",
+      "source_url": null,
+      "stem": "Which single prefix covers exactly the networks 198.51.8.0/24 to 198.51.15.0/24?\n",
+      "topics": [
+        "ipv4-subnetting"
+      ],
+      "trap": "C also covers 198.51.0.0 to 198.51.7.255, so it is not exact.\n",
+      "type": "mcq",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/questions/gen-ipv4-subnetting-002.yaml"
+    },
+    "gen-link-state-routing-001": {
+      "answer": [
+        "A",
+        "C"
+      ],
+      "attempts": [],
+      "created": "2026-12-27",
+      "difficulty": "medium",
+      "exam": null,
+      "extra": {},
+      "fastest_method": "Link state: tell everybody about your neighbours. Distance vector: tell your neighbours about everybody.\n",
+      "kind": "question",
+      "links": {
+        "topics": [
+          "link-state-routing"
+        ]
+      },
+      "marks": 1,
+      "options": {
+        "A": "Every router computes the shortest paths by itself.",
+        "B": "Every router sends its whole routing table to all routers.",
+        "C": "Advertisements are flooded to all routers of the area.",
+        "D": "It suffers from the count-to-infinity problem."
+      },
+      "origin": "generated",
+      "path": "questions/gen-link-state-routing-001.yaml",
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "gen-link-state-routing-001",
+      "solution": "Each router floods only a description of its own links and then runs Dijkstra's algorithm on the common map.\nWhole tables are sent in distance vector routing, which also has the count-to-infinity problem.\n",
+      "source_url": null,
+      "stem": "Which statements about link state routing are correct?\n",
+      "topics": [
+        "link-state-routing"
+      ],
+      "trap": "B mixes up the receivers of link state with the content of distance vector messages.\n",
+      "type": "msq",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/questions/gen-link-state-routing-001.yaml"
     },
     "gen-medium-access-control-001": {
       "answer": {
@@ -484,6 +931,197 @@
       "updated": "2026-12-27",
       "url": "https://fmfalgun.github.io/gate-library/questions/gen-switching-techniques-001.yaml"
     },
+    "ip-forwarding": {
+      "confidence": 1,
+      "created": "2026-12-27",
+      "extra": {},
+      "kind": "topic",
+      "links": {
+        "prerequisites": [
+          "ipv4-subnetting"
+        ],
+        "questions": [
+          "gen-ip-forwarding-001"
+        ],
+        "related": [],
+        "required_by": [
+          "distance-vector-routing",
+          "link-state-routing"
+        ]
+      },
+      "papers": [
+        "cs"
+      ],
+      "path": "topics/ip-forwarding.md",
+      "prerequisites": [
+        "ipv4-subnetting"
+      ],
+      "pyq_years": [],
+      "question_stats": {
+        "accuracy": null,
+        "attempted": 0,
+        "generated": 1,
+        "pyq": 0,
+        "total": 1
+      },
+      "questions": [
+        "gen-ip-forwarding-001"
+      ],
+      "related": [],
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "ip-forwarding",
+      "sources": [
+        {
+          "label": "RFC 1812",
+          "url": "https://www.rfc-editor.org/rfc/rfc1812"
+        }
+      ],
+      "status": "learning",
+      "summary": "A router looks up the destination address and uses the matching route with the longest prefix.",
+      "syllabus": [
+        "cs:computer-networks/ipv4-fragmentation-cidr-notation-network-address-translation"
+      ],
+      "tags": [
+        "networks"
+      ],
+      "title": "IP forwarding and longest prefix match",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/topics/ip-forwarding.md",
+      "xrefs": []
+    },
+    "ip-fragmentation": {
+      "confidence": 1,
+      "created": "2026-12-27",
+      "extra": {},
+      "kind": "topic",
+      "links": {
+        "prerequisites": [
+          "network-layering"
+        ],
+        "questions": [
+          "gen-ip-fragmentation-001"
+        ],
+        "related": [],
+        "required_by": []
+      },
+      "papers": [
+        "cs"
+      ],
+      "path": "topics/ip-fragmentation.md",
+      "prerequisites": [
+        "network-layering"
+      ],
+      "pyq_years": [],
+      "question_stats": {
+        "accuracy": null,
+        "attempted": 0,
+        "generated": 1,
+        "pyq": 0,
+        "total": 1
+      },
+      "questions": [
+        "gen-ip-fragmentation-001"
+      ],
+      "related": [],
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "ip-fragmentation",
+      "sources": [
+        {
+          "label": "RFC 791",
+          "url": "https://www.rfc-editor.org/rfc/rfc791"
+        },
+        {
+          "label": "RFC 1191",
+          "url": "https://www.rfc-editor.org/rfc/rfc1191"
+        }
+      ],
+      "status": "learning",
+      "summary": "A router splits an IPv4 packet that is too large for the next link; the final host puts the pieces together with identification, offset and the more-fragments flag.",
+      "syllabus": [
+        "cs:computer-networks/ipv4-fragmentation-cidr-notation-network-address-translation"
+      ],
+      "tags": [
+        "networks"
+      ],
+      "title": "IPv4 header and fragmentation",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/topics/ip-fragmentation.md",
+      "xrefs": []
+    },
+    "ipv4-subnetting": {
+      "confidence": 1,
+      "created": "2026-12-27",
+      "extra": {},
+      "kind": "topic",
+      "links": {
+        "prerequisites": [
+          "network-layering"
+        ],
+        "questions": [
+          "gen-ipv4-subnetting-001",
+          "gen-ipv4-subnetting-002"
+        ],
+        "related": [],
+        "required_by": [
+          "ip-forwarding",
+          "network-address-translation"
+        ]
+      },
+      "papers": [
+        "cs"
+      ],
+      "path": "topics/ipv4-subnetting.md",
+      "prerequisites": [
+        "network-layering"
+      ],
+      "pyq_years": [],
+      "question_stats": {
+        "accuracy": null,
+        "attempted": 0,
+        "generated": 2,
+        "pyq": 0,
+        "total": 2
+      },
+      "questions": [
+        "gen-ipv4-subnetting-001",
+        "gen-ipv4-subnetting-002"
+      ],
+      "related": [],
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "ipv4-subnetting",
+      "sources": [
+        {
+          "label": "RFC 791",
+          "url": "https://www.rfc-editor.org/rfc/rfc791"
+        },
+        {
+          "label": "RFC 1918",
+          "url": "https://www.rfc-editor.org/rfc/rfc1918"
+        },
+        {
+          "label": "RFC 4632",
+          "url": "https://www.rfc-editor.org/rfc/rfc4632"
+        }
+      ],
+      "status": "learning",
+      "summary": "An IPv4 address has 32 bits; the prefix length says how many of them name the network and how many the host.",
+      "syllabus": [
+        "cs:computer-networks/ipv4-fragmentation-cidr-notation-network-address-translation"
+      ],
+      "tags": [
+        "networks"
+      ],
+      "title": "IPv4 addresses, subnetting and CIDR",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/topics/ipv4-subnetting.md",
+      "xrefs": []
+    },
     "linear-algebra": {
       "confidence": 1,
       "created": "2026-11-24",
@@ -561,6 +1199,63 @@
       "url": "https://fmfalgun.github.io/gate-library/topics/linear-algebra.md",
       "xrefs": []
     },
+    "link-state-routing": {
+      "confidence": 1,
+      "created": "2026-12-27",
+      "extra": {},
+      "kind": "topic",
+      "links": {
+        "prerequisites": [
+          "ip-forwarding"
+        ],
+        "questions": [
+          "gen-link-state-routing-001"
+        ],
+        "related": [],
+        "required_by": []
+      },
+      "papers": [
+        "cs"
+      ],
+      "path": "topics/link-state-routing.md",
+      "prerequisites": [
+        "ip-forwarding"
+      ],
+      "pyq_years": [],
+      "question_stats": {
+        "accuracy": null,
+        "attempted": 0,
+        "generated": 1,
+        "pyq": 0,
+        "total": 1
+      },
+      "questions": [
+        "gen-link-state-routing-001"
+      ],
+      "related": [],
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "link-state-routing",
+      "sources": [
+        {
+          "label": "RFC 2328",
+          "url": "https://www.rfc-editor.org/rfc/rfc2328"
+        }
+      ],
+      "status": "learning",
+      "summary": "Every router learns the whole map by flooding and computes the shortest paths itself with Dijkstra's algorithm.",
+      "syllabus": [
+        "cs:computer-networks/distance-vector-and-link-state-routing"
+      ],
+      "tags": [
+        "networks"
+      ],
+      "title": "Link state routing and OSPF",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/topics/link-state-routing.md",
+      "xrefs": []
+    },
     "matrix-rank": {
       "confidence": 1,
       "created": "2026-11-24",
@@ -624,7 +1319,9 @@
           "gen-medium-access-control-001"
         ],
         "related": [],
-        "required_by": []
+        "required_by": [
+          "ethernet"
+        ]
       },
       "papers": [
         "cs"
@@ -663,6 +1360,63 @@
       "url": "https://fmfalgun.github.io/gate-library/topics/medium-access-control.md",
       "xrefs": []
     },
+    "network-address-translation": {
+      "confidence": 1,
+      "created": "2026-12-27",
+      "extra": {},
+      "kind": "topic",
+      "links": {
+        "prerequisites": [
+          "ipv4-subnetting"
+        ],
+        "questions": [],
+        "related": [],
+        "required_by": []
+      },
+      "papers": [
+        "cs"
+      ],
+      "path": "topics/network-address-translation.md",
+      "prerequisites": [
+        "ipv4-subnetting"
+      ],
+      "pyq_years": [],
+      "question_stats": {
+        "accuracy": null,
+        "attempted": 0,
+        "generated": 0,
+        "pyq": 0,
+        "total": 0
+      },
+      "questions": [],
+      "related": [],
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "network-address-translation",
+      "sources": [
+        {
+          "label": "RFC 1918",
+          "url": "https://www.rfc-editor.org/rfc/rfc1918"
+        },
+        {
+          "label": "RFC 3022",
+          "url": "https://www.rfc-editor.org/rfc/rfc3022"
+        }
+      ],
+      "status": "learning",
+      "summary": "A NAT router replaces private addresses and ports by its public address, so that many hosts share one public IPv4 address.",
+      "syllabus": [
+        "cs:computer-networks/ipv4-fragmentation-cidr-notation-network-address-translation"
+      ],
+      "tags": [
+        "networks"
+      ],
+      "title": "Network address translation (NAT)",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/topics/network-address-translation.md",
+      "xrefs": []
+    },
     "network-layering": {
       "confidence": 1,
       "created": "2026-12-27",
@@ -677,6 +1431,8 @@
         "related": [],
         "required_by": [
           "error-detection",
+          "ip-fragmentation",
+          "ipv4-subnetting",
           "network-performance-metrics",
           "switching-techniques"
         ]
@@ -948,8 +1704,15 @@
       "system-of-linear-equations"
     ],
     "networks": [
+      "distance-vector-routing",
       "error-detection",
+      "ethernet",
+      "ip-forwarding",
+      "ip-fragmentation",
+      "ipv4-subnetting",
+      "link-state-routing",
       "medium-access-control",
+      "network-address-translation",
       "network-layering",
       "network-performance-metrics",
       "sliding-window-protocols",

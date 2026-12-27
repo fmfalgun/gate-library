@@ -1,0 +1,24 @@
+slug: gen-distance-vector-routing-001
+kind: question
+origin: generated
+type: nat
+marks: 1
+difficulty: easy
+topics:
+- distance-vector-routing
+stem: |
+  Router X has the neighbours P (cost 4), Q (cost 2) and R (cost 6). They report the distances 7, 10 and 4 to the network N.
+  Which distance to N does X compute?
+answer:
+  min: 10
+  max: 10
+solution: |
+  Via P: 4 + 7 = 11. Via Q: 2 + 10 = 12. Via R: 6 + 4 = 10. The minimum is 10, with R as the next hop.
+fastest_method: |
+  Add in pairs and take the minimum.
+trap: |
+  The nearest neighbour (Q) is not automatically the best next hop.
+show_on:
+- portfolio
+created: 2026-12-27
+updated: 2026-12-27

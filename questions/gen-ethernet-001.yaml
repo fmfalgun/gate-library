@@ -1,0 +1,23 @@
+slug: gen-ethernet-001
+kind: question
+origin: generated
+type: nat
+marks: 1
+difficulty: easy
+topics:
+- ethernet
+stem: |
+  An IP packet of 28 bytes is sent in an Ethernet frame. How many padding bytes are added?
+answer:
+  min: 18
+  max: 18
+solution: |
+  The data field must have at least 46 bytes, so 46 - 28 = 18 bytes are added. The frame then has 46 + 18 = 64 bytes.
+fastest_method: |
+  46 minus the packet size.
+trap: |
+  Computing 64 - 28 = 36 forgets the 18 bytes of header and trailer.
+show_on:
+- portfolio
+created: 2026-12-27
+updated: 2026-12-27

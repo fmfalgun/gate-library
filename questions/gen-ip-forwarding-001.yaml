@@ -1,0 +1,28 @@
+slug: gen-ip-forwarding-001
+kind: question
+origin: generated
+type: mcq
+marks: 1
+difficulty: medium
+topics:
+- ip-forwarding
+stem: |
+  A router has the routes 10.0.0.0/8 to P, 10.64.0.0/10 to Q, 10.96.0.0/12 to R and 0.0.0.0/0 to S.
+  Where is a packet for 10.113.5.9 sent?
+options:
+  A: P
+  B: Q
+  C: R
+  D: S
+answer: B
+solution: |
+  The /12 covers 10.96.0.0 to 10.111.255.255, so it does not match 113. The /10 covers 10.64.0.0 to 10.127.255.255 and matches.
+  It is longer than the /8 and the default route.
+fastest_method: |
+  /12 means steps of 16 in the second byte: 96 to 111. 113 is outside, so take the next longest prefix.
+trap: |
+  R looks close, but its range ends at 111.
+show_on:
+- portfolio
+created: 2026-12-27
+updated: 2026-12-27

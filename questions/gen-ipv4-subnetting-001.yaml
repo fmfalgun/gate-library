@@ -1,0 +1,26 @@
+slug: gen-ipv4-subnetting-001
+kind: question
+origin: generated
+type: mcq
+marks: 1
+difficulty: easy
+topics:
+- ipv4-subnetting
+stem: |
+  What is the broadcast address of the subnet that contains the host 172.20.100.150/27?
+options:
+  A: 172.20.100.159
+  B: 172.20.100.191
+  C: 172.20.100.255
+  D: 172.20.100.158
+answer: A
+solution: |
+  /27 has the mask byte 224 and blocks of 32. The address 150 lies in the block from 128 to 159, so the broadcast address ends in 159.
+fastest_method: |
+  Next multiple of 32 above 150 is 160. One less is 159.
+trap: |
+  D is the last usable host, not the broadcast address.
+show_on:
+- portfolio
+created: 2026-12-27
+updated: 2026-12-27

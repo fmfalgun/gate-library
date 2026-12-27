@@ -1,0 +1,25 @@
+slug: gen-ip-fragmentation-001
+kind: question
+origin: generated
+type: nat
+marks: 2
+difficulty: medium
+topics:
+- ip-fragmentation
+stem: |
+  An IPv4 packet with a total length of 5000 bytes, including a 20-byte header, is sent over a link with an MTU of 1500 bytes.
+  What is the value of the fragment offset field in the last fragment?
+answer:
+  min: 555
+  max: 555
+solution: |
+  The data has 4980 bytes. Each fragment carries 1480 bytes, so four fragments start at 0, 1480, 2960 and 4440.
+  The last offset field is 4440 / 8 = 555.
+fastest_method: |
+  1480 / 8 = 185 per fragment. The fourth fragment has 3 × 185 = 555.
+trap: |
+  4440 is the position in bytes. The field counts in units of 8 bytes.
+show_on:
+- portfolio
+created: 2026-12-27
+updated: 2026-12-27

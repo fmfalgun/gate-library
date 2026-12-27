@@ -1,0 +1,26 @@
+slug: gen-ipv4-subnetting-002
+kind: question
+origin: generated
+type: mcq
+marks: 2
+difficulty: medium
+topics:
+- ipv4-subnetting
+stem: |
+  Which single prefix covers exactly the networks 198.51.8.0/24 to 198.51.15.0/24?
+options:
+  A: 198.51.8.0/20
+  B: 198.51.8.0/21
+  C: 198.51.0.0/20
+  D: 198.51.8.0/22
+answer: B
+solution: |
+  There are 8 networks, so the prefix becomes 3 bits shorter: 24 - 3 = 21. The start 8 is a multiple of 8, so the block is aligned.
+fastest_method: |
+  8 = 2³ networks means /24 - 3 = /21.
+trap: |
+  C also covers 198.51.0.0 to 198.51.7.255, so it is not exact.
+show_on:
+- portfolio
+created: 2026-12-27
+updated: 2026-12-27

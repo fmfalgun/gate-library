@@ -4,6 +4,19 @@
     "papers": [
       "cs"
     ],
+    "slug": "distance-vector-routing",
+    "status": "learning",
+    "summary": "Every router tells its neighbours its distances to all networks, and each one takes the best offer (Bellman-Ford).",
+    "tags": [
+      "networks"
+    ],
+    "title": "Distance vector routing and RIP"
+  },
+  {
+    "kind": "topic",
+    "papers": [
+      "cs"
+    ],
     "slug": "error-detection",
     "status": "learning",
     "summary": "Extra bits let the receiver notice damaged data; CRC is the strongest of the common methods, but none of them stops an attacker.",
@@ -11,6 +24,19 @@
       "networks"
     ],
     "title": "Error detection: parity, checksum and CRC"
+  },
+  {
+    "kind": "topic",
+    "papers": [
+      "cs"
+    ],
+    "slug": "ethernet",
+    "status": "learning",
+    "summary": "Ethernet carries packets over a local network in frames of 64 to 1518 bytes, addressed with 48-bit MAC addresses.",
+    "tags": [
+      "networks"
+    ],
+    "title": "Ethernet frames and MAC addresses"
   },
   {
     "kind": "topic",
@@ -31,11 +57,33 @@
     "papers": [
       "cs"
     ],
+    "slug": "gen-distance-vector-routing-001",
+    "status": null,
+    "summary": "Router X has the neighbours P (cost 4), Q (cost 2) and R (cost 6). They report the distances 7, 10 and 4 to the network N. Which distance to N does X compute?",
+    "tags": [],
+    "title": "gen-distance-vector-routing-001"
+  },
+  {
+    "kind": "question",
+    "papers": [
+      "cs"
+    ],
     "slug": "gen-error-detection-001",
     "status": null,
     "summary": "The data 1101011011 is protected with a CRC that uses the generator polynomial `x⁴ + x + 1`. Which bits are appended to the data?",
     "tags": [],
     "title": "gen-error-detection-001"
+  },
+  {
+    "kind": "question",
+    "papers": [
+      "cs"
+    ],
+    "slug": "gen-ethernet-001",
+    "status": null,
+    "summary": "An IP packet of 28 bytes is sent in an Ethernet frame. How many padding bytes are added?",
+    "tags": [],
+    "title": "gen-ethernet-001"
   },
   {
     "kind": "question",
@@ -60,6 +108,61 @@
     "summary": "Solve the system $x + y + z = 6$, $2x + 3y + z = 11$, $2x + y + 2z = 10$ by Gaussian elimination. What is the value of $z$?",
     "tags": [],
     "title": "gen-gaussian-elimination-002"
+  },
+  {
+    "kind": "question",
+    "papers": [
+      "cs"
+    ],
+    "slug": "gen-ip-forwarding-001",
+    "status": null,
+    "summary": "A router has the routes 10.0.0.0/8 to P, 10.64.0.0/10 to Q, 10.96.0.0/12 to R and 0.0.0.0/0 to S. Where is a packet for 10.113.5.9 sent?",
+    "tags": [],
+    "title": "gen-ip-forwarding-001"
+  },
+  {
+    "kind": "question",
+    "papers": [
+      "cs"
+    ],
+    "slug": "gen-ip-fragmentation-001",
+    "status": null,
+    "summary": "An IPv4 packet with a total length of 5000 bytes, including a 20-byte header, is sent over a link with an MTU of 1500 bytes. What is the value of the fragment o",
+    "tags": [],
+    "title": "gen-ip-fragmentation-001"
+  },
+  {
+    "kind": "question",
+    "papers": [
+      "cs"
+    ],
+    "slug": "gen-ipv4-subnetting-001",
+    "status": null,
+    "summary": "What is the broadcast address of the subnet that contains the host 172.20.100.150/27?",
+    "tags": [],
+    "title": "gen-ipv4-subnetting-001"
+  },
+  {
+    "kind": "question",
+    "papers": [
+      "cs"
+    ],
+    "slug": "gen-ipv4-subnetting-002",
+    "status": null,
+    "summary": "Which single prefix covers exactly the networks 198.51.8.0/24 to 198.51.15.0/24?",
+    "tags": [],
+    "title": "gen-ipv4-subnetting-002"
+  },
+  {
+    "kind": "question",
+    "papers": [
+      "cs"
+    ],
+    "slug": "gen-link-state-routing-001",
+    "status": null,
+    "summary": "Which statements about link state routing are correct?",
+    "tags": [],
+    "title": "gen-link-state-routing-001"
   },
   {
     "kind": "question",
@@ -130,6 +233,45 @@
   {
     "kind": "topic",
     "papers": [
+      "cs"
+    ],
+    "slug": "ip-forwarding",
+    "status": "learning",
+    "summary": "A router looks up the destination address and uses the matching route with the longest prefix.",
+    "tags": [
+      "networks"
+    ],
+    "title": "IP forwarding and longest prefix match"
+  },
+  {
+    "kind": "topic",
+    "papers": [
+      "cs"
+    ],
+    "slug": "ip-fragmentation",
+    "status": "learning",
+    "summary": "A router splits an IPv4 packet that is too large for the next link; the final host puts the pieces together with identification, offset and the more-fragments flag.",
+    "tags": [
+      "networks"
+    ],
+    "title": "IPv4 header and fragmentation"
+  },
+  {
+    "kind": "topic",
+    "papers": [
+      "cs"
+    ],
+    "slug": "ipv4-subnetting",
+    "status": "learning",
+    "summary": "An IPv4 address has 32 bits; the prefix length says how many of them name the network and how many the host.",
+    "tags": [
+      "networks"
+    ],
+    "title": "IPv4 addresses, subnetting and CIDR"
+  },
+  {
+    "kind": "topic",
+    "papers": [
       "cs",
       "da"
     ],
@@ -140,6 +282,19 @@
       "linear-algebra"
     ],
     "title": "Linear algebra (overview)"
+  },
+  {
+    "kind": "topic",
+    "papers": [
+      "cs"
+    ],
+    "slug": "link-state-routing",
+    "status": "learning",
+    "summary": "Every router learns the whole map by flooding and computes the shortest paths itself with Dijkstra's algorithm.",
+    "tags": [
+      "networks"
+    ],
+    "title": "Link state routing and OSPF"
   },
   {
     "kind": "topic",
@@ -166,6 +321,19 @@
       "networks"
     ],
     "title": "Medium access control: ALOHA, CSMA/CD and CSMA/CA"
+  },
+  {
+    "kind": "topic",
+    "papers": [
+      "cs"
+    ],
+    "slug": "network-address-translation",
+    "status": "learning",
+    "summary": "A NAT router replaces private addresses and ports by its public address, so that many hosts share one public IPv4 address.",
+    "tags": [
+      "networks"
+    ],
+    "title": "Network address translation (NAT)"
   },
   {
     "kind": "topic",
