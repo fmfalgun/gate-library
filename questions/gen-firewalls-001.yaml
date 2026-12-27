@@ -1,0 +1,27 @@
+slug: gen-firewalls-001
+kind: question
+origin: generated
+type: mcq
+marks: 1
+difficulty: easy
+topics:
+- firewalls
+stem: |
+  A firewall uses the first matching rule: (1) deny 10.0.0.0/8 to every port, (2) allow 10.1.0.0/16 to port 443, (3) allow any source to port 443.
+  What happens to a packet from 10.1.2.3 to port 443?
+options:
+  A: It is allowed by rule 2.
+  B: It is allowed by rule 3.
+  C: It is denied by rule 1.
+  D: It is denied by the default rule.
+answer: C
+solution: |
+  10.1.2.3 lies in 10.0.0.0/8, so rule 1 matches first. Later rules are not looked at.
+fastest_method: |
+  Go from top to bottom and stop at the first match.
+trap: |
+  In routing the most specific entry wins, but in a firewall the first one does.
+show_on:
+- portfolio
+created: 2026-12-27
+updated: 2026-12-27

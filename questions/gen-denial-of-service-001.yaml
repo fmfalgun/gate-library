@@ -1,0 +1,24 @@
+slug: gen-denial-of-service-001
+kind: question
+origin: generated
+type: nat
+marks: 1
+difficulty: easy
+topics:
+- denial-of-service
+stem: |
+  A token bucket has a capacity of 20 tokens, is full at the start and is refilled with 5 tokens per second. Each request costs one token.
+  What is the largest number of requests that can pass within the first 10 seconds?
+answer:
+  min: 70
+  max: 70
+solution: |
+  20 tokens at the start plus 5 × 10 = 50 new ones make 70 requests.
+fastest_method: |
+  Capacity + rate × time.
+trap: |
+  Without the full bucket at the start, the answer would be 50.
+show_on:
+- portfolio
+created: 2026-12-27
+updated: 2026-12-27

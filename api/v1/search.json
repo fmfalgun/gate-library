@@ -2,6 +2,32 @@
   {
     "kind": "topic",
     "papers": [
+      "net"
+    ],
+    "slug": "cryptography-basics",
+    "status": "learning",
+    "summary": "Symmetric encryption hides data, message codes protect it from changes, and public-key methods solve the exchange of keys and prove identity.",
+    "tags": [
+      "networks"
+    ],
+    "title": "Cryptography basics for networks"
+  },
+  {
+    "kind": "topic",
+    "papers": [
+      "net"
+    ],
+    "slug": "denial-of-service",
+    "status": "learning",
+    "summary": "Denial of service uses up a limited resource, such as bandwidth, connections or computing time, until real users get no answer.",
+    "tags": [
+      "networks"
+    ],
+    "title": "Denial of service and how to survive it"
+  },
+  {
+    "kind": "topic",
+    "papers": [
       "cs"
     ],
     "slug": "distance-vector-routing",
@@ -54,6 +80,19 @@
   {
     "kind": "topic",
     "papers": [
+      "net"
+    ],
+    "slug": "firewalls",
+    "status": "learning",
+    "summary": "A firewall compares traffic with an ordered list of rules; good rule sets allow only what is needed and drop the rest.",
+    "tags": [
+      "networks"
+    ],
+    "title": "Firewalls and packet filtering"
+  },
+  {
+    "kind": "topic",
+    "papers": [
       "cs",
       "da"
     ],
@@ -64,6 +103,39 @@
       "linear-algebra"
     ],
     "title": "Gaussian elimination"
+  },
+  {
+    "kind": "question",
+    "papers": [
+      "net"
+    ],
+    "slug": "gen-cryptography-basics-001",
+    "status": null,
+    "summary": "In a group of 12 people, every pair wants to communicate secretly with its own symmetric key. How many keys are needed?",
+    "tags": [],
+    "title": "gen-cryptography-basics-001"
+  },
+  {
+    "kind": "question",
+    "papers": [
+      "net"
+    ],
+    "slug": "gen-cryptography-basics-002",
+    "status": null,
+    "summary": "An RSA system uses p = 5, q = 11 and the public exponent e = 3. What is the smallest positive private exponent d, computed with φ(n) = (p - 1)(q - 1)?",
+    "tags": [],
+    "title": "gen-cryptography-basics-002"
+  },
+  {
+    "kind": "question",
+    "papers": [
+      "net"
+    ],
+    "slug": "gen-denial-of-service-001",
+    "status": null,
+    "summary": "A token bucket has a capacity of 20 tokens, is full at the start and is refilled with 5 tokens per second. Each request costs one token. What is the largest num",
+    "tags": [],
+    "title": "gen-denial-of-service-001"
   },
   {
     "kind": "question",
@@ -112,6 +184,17 @@
   {
     "kind": "question",
     "papers": [
+      "net"
+    ],
+    "slug": "gen-firewalls-001",
+    "status": null,
+    "summary": "A firewall uses the first matching rule: (1) deny 10.0.0.0/8 to every port, (2) allow 10.1.0.0/16 to port 443, (3) allow any source to port 443. What happens to",
+    "tags": [],
+    "title": "gen-firewalls-001"
+  },
+  {
+    "kind": "question",
+    "papers": [
       "cs",
       "da"
     ],
@@ -154,6 +237,17 @@
     "summary": "A web page consists of an HTML file and 8 small images on the same server. The round-trip time is 40 ms. Transmission times and the DNS lookup are negligible. T",
     "tags": [],
     "title": "gen-http-001"
+  },
+  {
+    "kind": "question",
+    "papers": [
+      "net"
+    ],
+    "slug": "gen-intrusion-detection-001",
+    "status": null,
+    "summary": "Of 100,000 connections, 200 are attacks. A detection system reports 95% of the attacks and 0.5% of the harmless connections. What percentage of its alarms are r",
+    "tags": [],
+    "title": "gen-intrusion-detection-001"
   },
   {
     "kind": "question",
@@ -360,6 +454,19 @@
   {
     "kind": "topic",
     "papers": [
+      "net"
+    ],
+    "slug": "intrusion-detection",
+    "status": "learning",
+    "summary": "Detection systems search traffic and logs for known attack patterns and for unusual behaviour; the main problem is false alarms.",
+    "tags": [
+      "networks"
+    ],
+    "title": "Intrusion detection and network monitoring"
+  },
+  {
+    "kind": "topic",
+    "papers": [
       "cs"
     ],
     "slug": "ip-forwarding",
@@ -465,6 +572,19 @@
   {
     "kind": "topic",
     "papers": [
+      "net"
+    ],
+    "slug": "network-authentication",
+    "status": "learning",
+    "summary": "Before a device or user gets access, a central server checks who they are, what they may do, and records it (AAA).",
+    "tags": [
+      "networks"
+    ],
+    "title": "Network authentication: 802.1X, RADIUS, Kerberos and second factors"
+  },
+  {
+    "kind": "topic",
+    "papers": [
       "cs"
     ],
     "slug": "network-layering",
@@ -491,6 +611,19 @@
   {
     "kind": "topic",
     "papers": [
+      "net"
+    ],
+    "slug": "network-scanning",
+    "status": "learning",
+    "summary": "Scanning finds hosts, open ports and services by sending packets and reading the answers; defenders use it to know their own network.",
+    "tags": [
+      "networks"
+    ],
+    "title": "Network scanning and how to defend against it"
+  },
+  {
+    "kind": "topic",
+    "papers": [
       "cs"
     ],
     "slug": "sliding-window-protocols",
@@ -513,6 +646,19 @@
       "networks"
     ],
     "title": "Socket programming for TCP and UDP"
+  },
+  {
+    "kind": "topic",
+    "papers": [
+      "net"
+    ],
+    "slug": "spoofing-and-mitm",
+    "status": "learning",
+    "summary": "Many old protocols believe every sender; an attacker who fakes an identity can move into the middle of a conversation.",
+    "tags": [
+      "networks"
+    ],
+    "title": "Spoofing and man-in-the-middle attacks"
   },
   {
     "kind": "topic",
@@ -569,6 +715,19 @@
   {
     "kind": "topic",
     "papers": [
+      "net"
+    ],
+    "slug": "tls-and-certificates",
+    "status": "learning",
+    "summary": "TLS gives a connection a proven server identity, secret content and protection against changes; certificates connect a name with a public key.",
+    "tags": [
+      "networks"
+    ],
+    "title": "TLS and certificates"
+  },
+  {
+    "kind": "topic",
+    "papers": [
       "cs"
     ],
     "slug": "udp",
@@ -578,5 +737,31 @@
       "networks"
     ],
     "title": "UDP and the difference from TCP"
+  },
+  {
+    "kind": "topic",
+    "papers": [
+      "net"
+    ],
+    "slug": "vpn",
+    "status": "learning",
+    "summary": "A virtual private network carries packets inside encrypted packets, so that a public network can be used like a private cable.",
+    "tags": [
+      "networks"
+    ],
+    "title": "VPNs: IPsec, WireGuard and TLS tunnels"
+  },
+  {
+    "kind": "topic",
+    "papers": [
+      "net"
+    ],
+    "slug": "zero-trust",
+    "status": "learning",
+    "summary": "Being inside the network gives no rights: each access is checked by identity, device and purpose, and limited to the minimum.",
+    "tags": [
+      "networks"
+    ],
+    "title": "Zero trust and network segmentation"
   }
 ]

@@ -1,0 +1,24 @@
+slug: gen-intrusion-detection-001
+kind: question
+origin: generated
+type: nat
+marks: 2
+difficulty: medium
+topics:
+- intrusion-detection
+stem: |
+  Of 100,000 connections, 200 are attacks. A detection system reports 95% of the attacks and 0.5% of the harmless connections.
+  What percentage of its alarms are real attacks? (Round to one decimal place.)
+answer:
+  min: 27.4
+  max: 27.7
+solution: |
+  True alarms: 0.95 × 200 = 190. False alarms: 0.005 × 99,800 = 499. Precision: 190 / 689 = 27.6%.
+fastest_method: |
+  190 out of 190 + 499.
+trap: |
+  95% is the detection rate, not the precision.
+show_on:
+- portfolio
+created: 2026-12-27
+updated: 2026-12-27

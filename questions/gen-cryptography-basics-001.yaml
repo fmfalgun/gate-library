@@ -1,0 +1,23 @@
+slug: gen-cryptography-basics-001
+kind: question
+origin: generated
+type: nat
+marks: 1
+difficulty: easy
+topics:
+- cryptography-basics
+stem: |
+  In a group of 12 people, every pair wants to communicate secretly with its own symmetric key. How many keys are needed?
+answer:
+  min: 66
+  max: 66
+solution: |
+  12 × 11 / 2 = 66 keys.
+fastest_method: |
+  Number of pairs: n(n - 1)/2.
+trap: |
+  With public-key methods it would be 2 × 12 = 24 keys.
+show_on:
+- portfolio
+created: 2026-12-27
+updated: 2026-12-27

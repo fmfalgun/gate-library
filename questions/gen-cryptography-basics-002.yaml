@@ -1,0 +1,24 @@
+slug: gen-cryptography-basics-002
+kind: question
+origin: generated
+type: nat
+marks: 2
+difficulty: medium
+topics:
+- cryptography-basics
+stem: |
+  An RSA system uses p = 5, q = 11 and the public exponent e = 3. What is the smallest positive private exponent d,
+  computed with φ(n) = (p - 1)(q - 1)?
+answer:
+  min: 27
+  max: 27
+solution: |
+  φ(n) = 4 × 10 = 40. We need 3 × d mod 40 = 1. 3 × 27 = 81 = 2 × 40 + 1, so d = 27.
+fastest_method: |
+  Try (40k + 1) / 3: for k = 1, 41/3 is not whole. For k = 2, 81/3 = 27.
+trap: |
+  Using n = 55 instead of φ(n) = 40 gives a wrong result.
+show_on:
+- portfolio
+created: 2026-12-27
+updated: 2026-12-27

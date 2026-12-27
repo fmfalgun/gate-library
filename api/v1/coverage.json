@@ -2388,18 +2388,18 @@
     },
     "net": {
       "all": {
-        "covered": 0,
+        "covered": 4,
         "exam_ready": 0,
         "items": 12,
-        "percent_covered": 0.0,
+        "percent_covered": 33.3,
         "percent_exam_ready": 0.0
       },
-      "covered": 0,
+      "covered": 4,
       "exam_ready": 0,
       "exam_year": 2027,
       "items": 12,
       "name": "Networking beyond the GATE syllabus (industry and security)",
-      "percent_covered": 0.0,
+      "percent_covered": 33.3,
       "percent_exam_ready": 0.0,
       "retrieved": "2026-12-27",
       "source_url": "https://www.rfc-editor.org/",
@@ -2504,57 +2504,85 @@
         },
         {
           "all": {
-            "covered": 0,
+            "covered": 4,
             "exam_ready": 0,
             "items": 4,
-            "percent_covered": 0.0,
+            "percent_covered": 100.0,
             "percent_exam_ready": 0.0
           },
-          "covered": 0,
+          "covered": 4,
           "exam_ready": 0,
           "id": "network-security",
           "items": 4,
           "name": "Network security",
-          "percent_covered": 0.0,
+          "percent_covered": 100.0,
           "percent_exam_ready": 0.0,
           "syllabus_items": [
             {
               "all": {
-                "best_status": "none",
-                "covered_by": []
+                "best_status": "learning",
+                "covered_by": [
+                  "cryptography-basics",
+                  "tls-and-certificates"
+                ]
               },
-              "best_status": "none",
-              "covered_by": [],
+              "best_status": "learning",
+              "covered_by": [
+                "cryptography-basics",
+                "tls-and-certificates"
+              ],
               "id": "cryptography-and-tls",
               "text": "Cryptography basics, TLS and certificates"
             },
             {
               "all": {
-                "best_status": "none",
-                "covered_by": []
+                "best_status": "learning",
+                "covered_by": [
+                  "firewalls",
+                  "intrusion-detection"
+                ]
               },
-              "best_status": "none",
-              "covered_by": [],
+              "best_status": "learning",
+              "covered_by": [
+                "firewalls",
+                "intrusion-detection"
+              ],
               "id": "filtering-and-detection",
               "text": "Firewalls and intrusion detection"
             },
             {
               "all": {
-                "best_status": "none",
-                "covered_by": []
+                "best_status": "learning",
+                "covered_by": [
+                  "network-authentication",
+                  "vpn",
+                  "zero-trust"
+                ]
               },
-              "best_status": "none",
-              "covered_by": [],
+              "best_status": "learning",
+              "covered_by": [
+                "network-authentication",
+                "vpn",
+                "zero-trust"
+              ],
               "id": "secure-access",
               "text": "VPNs, network authentication and zero trust"
             },
             {
               "all": {
-                "best_status": "none",
-                "covered_by": []
+                "best_status": "learning",
+                "covered_by": [
+                  "denial-of-service",
+                  "network-scanning",
+                  "spoofing-and-mitm"
+                ]
               },
-              "best_status": "none",
-              "covered_by": [],
+              "best_status": "learning",
+              "covered_by": [
+                "denial-of-service",
+                "network-scanning",
+                "spoofing-and-mitm"
+              ],
               "id": "attacks-and-defences",
               "text": "Scanning, spoofing, man-in-the-middle and denial of service"
             }

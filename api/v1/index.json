@@ -1,11 +1,35 @@
 {
-  "content_hash": "f1234d178af5ba9c963a2d91cc3c05c4e4c4b501eca144412be7a46b00dfe6f9",
+  "content_hash": "a15ff53d4ecf357739372b93db7d6ade0a21c0d923bbc1588e3adac18ffd480e",
   "counts": {
-    "questions": 24,
-    "topics": 24
+    "questions": 29,
+    "topics": 34
   },
   "diagnostics": {
     "warnings": [
+      {
+        "message": "'net:network-security/cryptography-and-tls' is also listed by 'cryptography-basics': possible duplicate topic",
+        "rule": "G14",
+        "slugs": [
+          "cryptography-basics",
+          "tls-and-certificates"
+        ]
+      },
+      {
+        "message": "'net:network-security/attacks-and-defences' is also listed by 'denial-of-service': possible duplicate topic",
+        "rule": "G14",
+        "slugs": [
+          "denial-of-service",
+          "network-scanning"
+        ]
+      },
+      {
+        "message": "'net:network-security/attacks-and-defences' is also listed by 'denial-of-service': possible duplicate topic",
+        "rule": "G14",
+        "slugs": [
+          "denial-of-service",
+          "spoofing-and-mitm"
+        ]
+      },
       {
         "message": "'cs:computer-networks/distance-vector-and-link-state-routing' is also listed by 'distance-vector-routing': possible duplicate topic",
         "rule": "G14",
@@ -60,6 +84,14 @@
         "slugs": [
           "ethernet",
           "medium-access-control"
+        ]
+      },
+      {
+        "message": "'net:network-security/filtering-and-detection' is also listed by 'firewalls': possible duplicate topic",
+        "rule": "G14",
+        "slugs": [
+          "firewalls",
+          "intrusion-detection"
         ]
       },
       {
@@ -119,11 +151,35 @@
         ]
       },
       {
+        "message": "'net:network-security/secure-access' is also listed by 'network-authentication': possible duplicate topic",
+        "rule": "G14",
+        "slugs": [
+          "network-authentication",
+          "vpn"
+        ]
+      },
+      {
+        "message": "'net:network-security/secure-access' is also listed by 'network-authentication': possible duplicate topic",
+        "rule": "G14",
+        "slugs": [
+          "network-authentication",
+          "zero-trust"
+        ]
+      },
+      {
         "message": "'cs:computer-networks/basics-of-switching-circuit-packet-and-virtual-circuit-and-performance-metrics' is also listed by 'network-performance-metrics': possible duplicate topic",
         "rule": "G14",
         "slugs": [
           "network-performance-metrics",
           "switching-techniques"
+        ]
+      },
+      {
+        "message": "'net:network-security/attacks-and-defences' is also listed by 'network-scanning': possible duplicate topic",
+        "rule": "G14",
+        "slugs": [
+          "network-scanning",
+          "spoofing-and-mitm"
         ]
       },
       {
@@ -205,10 +261,144 @@
           "tcp-connections",
           "udp"
         ]
+      },
+      {
+        "message": "'net:network-security/secure-access' is also listed by 'vpn': possible duplicate topic",
+        "rule": "G14",
+        "slugs": [
+          "vpn",
+          "zero-trust"
+        ]
       }
     ]
   },
   "items": {
+    "cryptography-basics": {
+      "confidence": 1,
+      "created": "2026-12-27",
+      "extra": {},
+      "kind": "topic",
+      "links": {
+        "prerequisites": [
+          "network-layering"
+        ],
+        "questions": [
+          "gen-cryptography-basics-001",
+          "gen-cryptography-basics-002"
+        ],
+        "related": [],
+        "required_by": [
+          "network-authentication",
+          "tls-and-certificates",
+          "vpn"
+        ]
+      },
+      "papers": [
+        "net"
+      ],
+      "path": "topics/cryptography-basics.md",
+      "prerequisites": [
+        "network-layering"
+      ],
+      "pyq_years": [],
+      "question_stats": {
+        "accuracy": null,
+        "attempted": 0,
+        "generated": 2,
+        "pyq": 0,
+        "total": 2
+      },
+      "questions": [
+        "gen-cryptography-basics-001",
+        "gen-cryptography-basics-002"
+      ],
+      "related": [],
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "cryptography-basics",
+      "sources": [
+        {
+          "label": "RFC 2104",
+          "url": "https://www.rfc-editor.org/rfc/rfc2104"
+        },
+        {
+          "label": "RFC 4231",
+          "url": "https://www.rfc-editor.org/rfc/rfc4231"
+        }
+      ],
+      "status": "learning",
+      "summary": "Symmetric encryption hides data, message codes protect it from changes, and public-key methods solve the exchange of keys and prove identity.",
+      "syllabus": [
+        "net:network-security/cryptography-and-tls"
+      ],
+      "tags": [
+        "networks"
+      ],
+      "title": "Cryptography basics for networks",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/topics/cryptography-basics.md",
+      "xrefs": []
+    },
+    "denial-of-service": {
+      "confidence": 1,
+      "created": "2026-12-27",
+      "extra": {},
+      "kind": "topic",
+      "links": {
+        "prerequisites": [
+          "tcp-congestion-control",
+          "udp"
+        ],
+        "questions": [
+          "gen-denial-of-service-001"
+        ],
+        "related": [],
+        "required_by": []
+      },
+      "papers": [
+        "net"
+      ],
+      "path": "topics/denial-of-service.md",
+      "prerequisites": [
+        "tcp-congestion-control",
+        "udp"
+      ],
+      "pyq_years": [],
+      "question_stats": {
+        "accuracy": null,
+        "attempted": 0,
+        "generated": 1,
+        "pyq": 0,
+        "total": 1
+      },
+      "questions": [
+        "gen-denial-of-service-001"
+      ],
+      "related": [],
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "denial-of-service",
+      "sources": [
+        {
+          "label": "RFC 4732",
+          "url": "https://www.rfc-editor.org/rfc/rfc4732"
+        }
+      ],
+      "status": "learning",
+      "summary": "Denial of service uses up a limited resource, such as bandwidth, connections or computing time, until real users get no answer.",
+      "syllabus": [
+        "net:network-security/attacks-and-defences"
+      ],
+      "tags": [
+        "networks"
+      ],
+      "title": "Denial of service and how to survive it",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/topics/denial-of-service.md",
+      "xrefs": []
+    },
     "distance-vector-routing": {
       "confidence": 1,
       "created": "2026-12-27",
@@ -408,7 +598,9 @@
           "gen-ethernet-001"
         ],
         "related": [],
-        "required_by": []
+        "required_by": [
+          "spoofing-and-mitm"
+        ]
       },
       "papers": [
         "cs"
@@ -446,6 +638,63 @@
       "title": "Ethernet frames and MAC addresses",
       "updated": "2026-12-27",
       "url": "https://fmfalgun.github.io/gate-library/topics/ethernet.md",
+      "xrefs": []
+    },
+    "firewalls": {
+      "confidence": 1,
+      "created": "2026-12-27",
+      "extra": {},
+      "kind": "topic",
+      "links": {
+        "prerequisites": [
+          "ip-forwarding",
+          "tcp-connections"
+        ],
+        "questions": [
+          "gen-firewalls-001"
+        ],
+        "related": [],
+        "required_by": [
+          "intrusion-detection",
+          "zero-trust"
+        ]
+      },
+      "papers": [
+        "net"
+      ],
+      "path": "topics/firewalls.md",
+      "prerequisites": [
+        "ip-forwarding",
+        "tcp-connections"
+      ],
+      "pyq_years": [],
+      "question_stats": {
+        "accuracy": null,
+        "attempted": 0,
+        "generated": 1,
+        "pyq": 0,
+        "total": 1
+      },
+      "questions": [
+        "gen-firewalls-001"
+      ],
+      "related": [],
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "firewalls",
+      "sources": [],
+      "status": "learning",
+      "summary": "A firewall compares traffic with an ordered list of rules; good rule sets allow only what is needed and drop the rest.",
+      "syllabus": [
+        "net:network-security/filtering-and-detection"
+      ],
+      "tags": [
+        "networks"
+      ],
+      "title": "Firewalls and packet filtering",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/topics/firewalls.md",
       "xrefs": []
     },
     "gaussian-elimination": {
@@ -512,6 +761,114 @@
       "updated": "2026-11-24",
       "url": "https://fmfalgun.github.io/gate-library/topics/gaussian-elimination.md",
       "xrefs": []
+    },
+    "gen-cryptography-basics-001": {
+      "answer": {
+        "max": 66,
+        "min": 66
+      },
+      "attempts": [],
+      "created": "2026-12-27",
+      "difficulty": "easy",
+      "exam": null,
+      "extra": {},
+      "fastest_method": "Number of pairs: n(n - 1)/2.\n",
+      "kind": "question",
+      "links": {
+        "topics": [
+          "cryptography-basics"
+        ]
+      },
+      "marks": 1,
+      "options": null,
+      "origin": "generated",
+      "path": "questions/gen-cryptography-basics-001.yaml",
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "gen-cryptography-basics-001",
+      "solution": "12 × 11 / 2 = 66 keys.\n",
+      "source_url": null,
+      "stem": "In a group of 12 people, every pair wants to communicate secretly with its own symmetric key. How many keys are needed?\n",
+      "topics": [
+        "cryptography-basics"
+      ],
+      "trap": "With public-key methods it would be 2 × 12 = 24 keys.\n",
+      "type": "nat",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/questions/gen-cryptography-basics-001.yaml"
+    },
+    "gen-cryptography-basics-002": {
+      "answer": {
+        "max": 27,
+        "min": 27
+      },
+      "attempts": [],
+      "created": "2026-12-27",
+      "difficulty": "medium",
+      "exam": null,
+      "extra": {},
+      "fastest_method": "Try (40k + 1) / 3: for k = 1, 41/3 is not whole. For k = 2, 81/3 = 27.\n",
+      "kind": "question",
+      "links": {
+        "topics": [
+          "cryptography-basics"
+        ]
+      },
+      "marks": 2,
+      "options": null,
+      "origin": "generated",
+      "path": "questions/gen-cryptography-basics-002.yaml",
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "gen-cryptography-basics-002",
+      "solution": "φ(n) = 4 × 10 = 40. We need 3 × d mod 40 = 1. 3 × 27 = 81 = 2 × 40 + 1, so d = 27.\n",
+      "source_url": null,
+      "stem": "An RSA system uses p = 5, q = 11 and the public exponent e = 3. What is the smallest positive private exponent d,\ncomputed with φ(n) = (p - 1)(q - 1)?\n",
+      "topics": [
+        "cryptography-basics"
+      ],
+      "trap": "Using n = 55 instead of φ(n) = 40 gives a wrong result.\n",
+      "type": "nat",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/questions/gen-cryptography-basics-002.yaml"
+    },
+    "gen-denial-of-service-001": {
+      "answer": {
+        "max": 70,
+        "min": 70
+      },
+      "attempts": [],
+      "created": "2026-12-27",
+      "difficulty": "easy",
+      "exam": null,
+      "extra": {},
+      "fastest_method": "Capacity + rate × time.\n",
+      "kind": "question",
+      "links": {
+        "topics": [
+          "denial-of-service"
+        ]
+      },
+      "marks": 1,
+      "options": null,
+      "origin": "generated",
+      "path": "questions/gen-denial-of-service-001.yaml",
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "gen-denial-of-service-001",
+      "solution": "20 tokens at the start plus 5 × 10 = 50 new ones make 70 requests.\n",
+      "source_url": null,
+      "stem": "A token bucket has a capacity of 20 tokens, is full at the start and is refilled with 5 tokens per second. Each request costs one token.\nWhat is the largest number of requests that can pass within the first 10 seconds?\n",
+      "topics": [
+        "denial-of-service"
+      ],
+      "trap": "Without the full bucket at the start, the answer would be 50.\n",
+      "type": "nat",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/questions/gen-denial-of-service-001.yaml"
     },
     "gen-distance-vector-routing-001": {
       "answer": {
@@ -658,6 +1015,44 @@
       "type": "nat",
       "updated": "2026-12-27",
       "url": "https://fmfalgun.github.io/gate-library/questions/gen-ethernet-001.yaml"
+    },
+    "gen-firewalls-001": {
+      "answer": "C",
+      "attempts": [],
+      "created": "2026-12-27",
+      "difficulty": "easy",
+      "exam": null,
+      "extra": {},
+      "fastest_method": "Go from top to bottom and stop at the first match.\n",
+      "kind": "question",
+      "links": {
+        "topics": [
+          "firewalls"
+        ]
+      },
+      "marks": 1,
+      "options": {
+        "A": "It is allowed by rule 2.",
+        "B": "It is allowed by rule 3.",
+        "C": "It is denied by rule 1.",
+        "D": "It is denied by the default rule."
+      },
+      "origin": "generated",
+      "path": "questions/gen-firewalls-001.yaml",
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "gen-firewalls-001",
+      "solution": "10.1.2.3 lies in 10.0.0.0/8, so rule 1 matches first. Later rules are not looked at.\n",
+      "source_url": null,
+      "stem": "A firewall uses the first matching rule: (1) deny 10.0.0.0/8 to every port, (2) allow 10.1.0.0/16 to port 443, (3) allow any source to port 443.\nWhat happens to a packet from 10.1.2.3 to port 443?\n",
+      "topics": [
+        "firewalls"
+      ],
+      "trap": "In routing the most specific entry wins, but in a firewall the first one does.\n",
+      "type": "mcq",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/questions/gen-firewalls-001.yaml"
     },
     "gen-gaussian-elimination-001": {
       "answer": "A",
@@ -806,6 +1201,42 @@
       "type": "nat",
       "updated": "2026-12-27",
       "url": "https://fmfalgun.github.io/gate-library/questions/gen-http-001.yaml"
+    },
+    "gen-intrusion-detection-001": {
+      "answer": {
+        "max": 27.7,
+        "min": 27.4
+      },
+      "attempts": [],
+      "created": "2026-12-27",
+      "difficulty": "medium",
+      "exam": null,
+      "extra": {},
+      "fastest_method": "190 out of 190 + 499.\n",
+      "kind": "question",
+      "links": {
+        "topics": [
+          "intrusion-detection"
+        ]
+      },
+      "marks": 2,
+      "options": null,
+      "origin": "generated",
+      "path": "questions/gen-intrusion-detection-001.yaml",
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "gen-intrusion-detection-001",
+      "solution": "True alarms: 0.95 × 200 = 190. False alarms: 0.005 × 99,800 = 499. Precision: 190 / 689 = 27.6%.\n",
+      "source_url": null,
+      "stem": "Of 100,000 connections, 200 are attacks. A detection system reports 95% of the attacks and 0.5% of the harmless connections.\nWhat percentage of its alarms are real attacks? (Round to one decimal place.)\n",
+      "topics": [
+        "intrusion-detection"
+      ],
+      "trap": "95% is the detection rate, not the precision.\n",
+      "type": "nat",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/questions/gen-intrusion-detection-001.yaml"
     },
     "gen-ip-forwarding-001": {
       "answer": "B",
@@ -1520,6 +1951,58 @@
       "url": "https://fmfalgun.github.io/gate-library/topics/http.md",
       "xrefs": []
     },
+    "intrusion-detection": {
+      "confidence": 1,
+      "created": "2026-12-27",
+      "extra": {},
+      "kind": "topic",
+      "links": {
+        "prerequisites": [
+          "firewalls"
+        ],
+        "questions": [
+          "gen-intrusion-detection-001"
+        ],
+        "related": [],
+        "required_by": []
+      },
+      "papers": [
+        "net"
+      ],
+      "path": "topics/intrusion-detection.md",
+      "prerequisites": [
+        "firewalls"
+      ],
+      "pyq_years": [],
+      "question_stats": {
+        "accuracy": null,
+        "attempted": 0,
+        "generated": 1,
+        "pyq": 0,
+        "total": 1
+      },
+      "questions": [
+        "gen-intrusion-detection-001"
+      ],
+      "related": [],
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "intrusion-detection",
+      "sources": [],
+      "status": "learning",
+      "summary": "Detection systems search traffic and logs for known attack patterns and for unusual behaviour; the main problem is false alarms.",
+      "syllabus": [
+        "net:network-security/filtering-and-detection"
+      ],
+      "tags": [
+        "networks"
+      ],
+      "title": "Intrusion detection and network monitoring",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/topics/intrusion-detection.md",
+      "xrefs": []
+    },
     "ip-forwarding": {
       "confidence": 1,
       "created": "2026-12-27",
@@ -1535,7 +2018,9 @@
         "related": [],
         "required_by": [
           "distance-vector-routing",
-          "link-state-routing"
+          "firewalls",
+          "link-state-routing",
+          "vpn"
         ]
       },
       "papers": [
@@ -2006,6 +2491,69 @@
       "url": "https://fmfalgun.github.io/gate-library/topics/network-address-translation.md",
       "xrefs": []
     },
+    "network-authentication": {
+      "confidence": 1,
+      "created": "2026-12-27",
+      "extra": {},
+      "kind": "topic",
+      "links": {
+        "prerequisites": [
+          "cryptography-basics"
+        ],
+        "questions": [],
+        "related": [],
+        "required_by": [
+          "zero-trust"
+        ]
+      },
+      "papers": [
+        "net"
+      ],
+      "path": "topics/network-authentication.md",
+      "prerequisites": [
+        "cryptography-basics"
+      ],
+      "pyq_years": [],
+      "question_stats": {
+        "accuracy": null,
+        "attempted": 0,
+        "generated": 0,
+        "pyq": 0,
+        "total": 0
+      },
+      "questions": [],
+      "related": [],
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "network-authentication",
+      "sources": [
+        {
+          "label": "RFC 2865",
+          "url": "https://www.rfc-editor.org/rfc/rfc2865"
+        },
+        {
+          "label": "RFC 4120",
+          "url": "https://www.rfc-editor.org/rfc/rfc4120"
+        },
+        {
+          "label": "RFC 6238",
+          "url": "https://www.rfc-editor.org/rfc/rfc6238"
+        }
+      ],
+      "status": "learning",
+      "summary": "Before a device or user gets access, a central server checks who they are, what they may do, and records it (AAA).",
+      "syllabus": [
+        "net:network-security/secure-access"
+      ],
+      "tags": [
+        "networks"
+      ],
+      "title": "Network authentication: 802.1X, RADIUS, Kerberos and second factors",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/topics/network-authentication.md",
+      "xrefs": []
+    },
     "network-layering": {
       "confidence": 1,
       "created": "2026-12-27",
@@ -2019,6 +2567,7 @@
         ],
         "related": [],
         "required_by": [
+          "cryptography-basics",
           "error-detection",
           "ip-fragmentation",
           "ipv4-subnetting",
@@ -2117,6 +2666,61 @@
       "title": "Delay, throughput and bandwidth-delay product",
       "updated": "2026-12-27",
       "url": "https://fmfalgun.github.io/gate-library/topics/network-performance-metrics.md",
+      "xrefs": []
+    },
+    "network-scanning": {
+      "confidence": 1,
+      "created": "2026-12-27",
+      "extra": {},
+      "kind": "topic",
+      "links": {
+        "prerequisites": [
+          "tcp-connections",
+          "udp"
+        ],
+        "questions": [],
+        "related": [],
+        "required_by": []
+      },
+      "papers": [
+        "net"
+      ],
+      "path": "topics/network-scanning.md",
+      "prerequisites": [
+        "tcp-connections",
+        "udp"
+      ],
+      "pyq_years": [],
+      "question_stats": {
+        "accuracy": null,
+        "attempted": 0,
+        "generated": 0,
+        "pyq": 0,
+        "total": 0
+      },
+      "questions": [],
+      "related": [],
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "network-scanning",
+      "sources": [
+        {
+          "label": "RFC 9293",
+          "url": "https://www.rfc-editor.org/rfc/rfc9293"
+        }
+      ],
+      "status": "learning",
+      "summary": "Scanning finds hosts, open ports and services by sending packets and reading the answers; defenders use it to know their own network.",
+      "syllabus": [
+        "net:network-security/attacks-and-defences"
+      ],
+      "tags": [
+        "networks"
+      ],
+      "title": "Network scanning and how to defend against it",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/topics/network-scanning.md",
       "xrefs": []
     },
     "sliding-window-protocols": {
@@ -2229,6 +2833,65 @@
       "title": "Socket programming for TCP and UDP",
       "updated": "2026-12-27",
       "url": "https://fmfalgun.github.io/gate-library/topics/socket-programming.md",
+      "xrefs": []
+    },
+    "spoofing-and-mitm": {
+      "confidence": 1,
+      "created": "2026-12-27",
+      "extra": {},
+      "kind": "topic",
+      "links": {
+        "prerequisites": [
+          "ethernet",
+          "tls-and-certificates"
+        ],
+        "questions": [],
+        "related": [],
+        "required_by": []
+      },
+      "papers": [
+        "net"
+      ],
+      "path": "topics/spoofing-and-mitm.md",
+      "prerequisites": [
+        "ethernet",
+        "tls-and-certificates"
+      ],
+      "pyq_years": [],
+      "question_stats": {
+        "accuracy": null,
+        "attempted": 0,
+        "generated": 0,
+        "pyq": 0,
+        "total": 0
+      },
+      "questions": [],
+      "related": [],
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "spoofing-and-mitm",
+      "sources": [
+        {
+          "label": "RFC 826",
+          "url": "https://www.rfc-editor.org/rfc/rfc826"
+        },
+        {
+          "label": "RFC 2827",
+          "url": "https://www.rfc-editor.org/rfc/rfc2827"
+        }
+      ],
+      "status": "learning",
+      "summary": "Many old protocols believe every sender; an attacker who fakes an identity can move into the middle of a conversation.",
+      "syllabus": [
+        "net:network-security/attacks-and-defences"
+      ],
+      "tags": [
+        "networks"
+      ],
+      "title": "Spoofing and man-in-the-middle attacks",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/topics/spoofing-and-mitm.md",
       "xrefs": []
     },
     "switching-techniques": {
@@ -2352,7 +3015,9 @@
           "gen-tcp-congestion-control-001"
         ],
         "related": [],
-        "required_by": []
+        "required_by": [
+          "denial-of-service"
+        ]
       },
       "papers": [
         "cs"
@@ -2416,9 +3081,12 @@
         ],
         "related": [],
         "required_by": [
+          "firewalls",
           "http",
+          "network-scanning",
           "socket-programming",
-          "tcp-congestion-control"
+          "tcp-congestion-control",
+          "tls-and-certificates"
         ]
       },
       "papers": [
@@ -2469,6 +3137,67 @@
       "url": "https://fmfalgun.github.io/gate-library/topics/tcp-connections.md",
       "xrefs": []
     },
+    "tls-and-certificates": {
+      "confidence": 1,
+      "created": "2026-12-27",
+      "extra": {},
+      "kind": "topic",
+      "links": {
+        "prerequisites": [
+          "cryptography-basics",
+          "tcp-connections"
+        ],
+        "questions": [],
+        "related": [],
+        "required_by": [
+          "spoofing-and-mitm"
+        ]
+      },
+      "papers": [
+        "net"
+      ],
+      "path": "topics/tls-and-certificates.md",
+      "prerequisites": [
+        "cryptography-basics",
+        "tcp-connections"
+      ],
+      "pyq_years": [],
+      "question_stats": {
+        "accuracy": null,
+        "attempted": 0,
+        "generated": 0,
+        "pyq": 0,
+        "total": 0
+      },
+      "questions": [],
+      "related": [],
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "tls-and-certificates",
+      "sources": [
+        {
+          "label": "RFC 9846",
+          "url": "https://www.rfc-editor.org/rfc/rfc9846"
+        },
+        {
+          "label": "RFC 5280",
+          "url": "https://www.rfc-editor.org/rfc/rfc5280"
+        }
+      ],
+      "status": "learning",
+      "summary": "TLS gives a connection a proven server identity, secret content and protection against changes; certificates connect a name with a public key.",
+      "syllabus": [
+        "net:network-security/cryptography-and-tls"
+      ],
+      "tags": [
+        "networks"
+      ],
+      "title": "TLS and certificates",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/topics/tls-and-certificates.md",
+      "xrefs": []
+    },
     "udp": {
       "confidence": 1,
       "created": "2026-12-27",
@@ -2483,7 +3212,9 @@
         ],
         "related": [],
         "required_by": [
+          "denial-of-service",
           "dns",
+          "network-scanning",
           "socket-programming",
           "tcp-connections"
         ]
@@ -2533,6 +3264,115 @@
       "updated": "2026-12-27",
       "url": "https://fmfalgun.github.io/gate-library/topics/udp.md",
       "xrefs": []
+    },
+    "vpn": {
+      "confidence": 1,
+      "created": "2026-12-27",
+      "extra": {},
+      "kind": "topic",
+      "links": {
+        "prerequisites": [
+          "cryptography-basics",
+          "ip-forwarding"
+        ],
+        "questions": [],
+        "related": [],
+        "required_by": []
+      },
+      "papers": [
+        "net"
+      ],
+      "path": "topics/vpn.md",
+      "prerequisites": [
+        "cryptography-basics",
+        "ip-forwarding"
+      ],
+      "pyq_years": [],
+      "question_stats": {
+        "accuracy": null,
+        "attempted": 0,
+        "generated": 0,
+        "pyq": 0,
+        "total": 0
+      },
+      "questions": [],
+      "related": [],
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "vpn",
+      "sources": [
+        {
+          "label": "RFC 4301",
+          "url": "https://www.rfc-editor.org/rfc/rfc4301"
+        },
+        {
+          "label": "RFC 4303",
+          "url": "https://www.rfc-editor.org/rfc/rfc4303"
+        }
+      ],
+      "status": "learning",
+      "summary": "A virtual private network carries packets inside encrypted packets, so that a public network can be used like a private cable.",
+      "syllabus": [
+        "net:network-security/secure-access"
+      ],
+      "tags": [
+        "networks"
+      ],
+      "title": "VPNs: IPsec, WireGuard and TLS tunnels",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/topics/vpn.md",
+      "xrefs": []
+    },
+    "zero-trust": {
+      "confidence": 1,
+      "created": "2026-12-27",
+      "extra": {},
+      "kind": "topic",
+      "links": {
+        "prerequisites": [
+          "firewalls",
+          "network-authentication"
+        ],
+        "questions": [],
+        "related": [],
+        "required_by": []
+      },
+      "papers": [
+        "net"
+      ],
+      "path": "topics/zero-trust.md",
+      "prerequisites": [
+        "firewalls",
+        "network-authentication"
+      ],
+      "pyq_years": [],
+      "question_stats": {
+        "accuracy": null,
+        "attempted": 0,
+        "generated": 0,
+        "pyq": 0,
+        "total": 0
+      },
+      "questions": [],
+      "related": [],
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "zero-trust",
+      "sources": [],
+      "status": "learning",
+      "summary": "Being inside the network gives no rights: each access is checked by identity, device and purpose, and limited to the minimum.",
+      "syllabus": [
+        "net:network-security/secure-access"
+      ],
+      "tags": [
+        "networks"
+      ],
+      "title": "Zero trust and network segmentation",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/topics/zero-trust.md",
+      "xrefs": []
     }
   },
   "redirects": {},
@@ -2545,26 +3385,36 @@
       "system-of-linear-equations"
     ],
     "networks": [
+      "cryptography-basics",
+      "denial-of-service",
       "distance-vector-routing",
       "dns",
       "error-detection",
       "ethernet",
+      "firewalls",
       "hamming-code",
       "http",
+      "intrusion-detection",
       "ip-forwarding",
       "ip-fragmentation",
       "ipv4-subnetting",
       "link-state-routing",
       "medium-access-control",
       "network-address-translation",
+      "network-authentication",
       "network-layering",
       "network-performance-metrics",
+      "network-scanning",
       "sliding-window-protocols",
       "socket-programming",
+      "spoofing-and-mitm",
       "switching-techniques",
       "tcp-congestion-control",
       "tcp-connections",
-      "udp"
+      "tls-and-certificates",
+      "udp",
+      "vpn",
+      "zero-trust"
     ]
   }
 }
