@@ -1,8 +1,8 @@
 {
-  "content_hash": "8ab490139e83b0978c513a6ec4107eb4f87ad7b68c3842b75e3cc0eaf99001ae",
+  "content_hash": "f1234d178af5ba9c963a2d91cc3c05c4e4c4b501eca144412be7a46b00dfe6f9",
   "counts": {
-    "questions": 16,
-    "topics": 17
+    "questions": 24,
+    "topics": 24
   },
   "diagnostics": {
     "warnings": [
@@ -12,6 +12,14 @@
         "slugs": [
           "distance-vector-routing",
           "link-state-routing"
+        ]
+      },
+      {
+        "message": "'cs:computer-networks/dns-and-http' is also listed by 'dns': possible duplicate topic",
+        "rule": "G14",
+        "slugs": [
+          "dns",
+          "http"
         ]
       },
       {
@@ -27,6 +35,14 @@
         "rule": "G14",
         "slugs": [
           "error-detection",
+          "hamming-code"
+        ]
+      },
+      {
+        "message": "'cs:computer-networks/data-link-layer-error-detection-medium-access-control-ethernet' is also listed by 'error-detection': possible duplicate topic",
+        "rule": "G14",
+        "slugs": [
+          "error-detection",
           "medium-access-control"
         ]
       },
@@ -35,6 +51,22 @@
         "rule": "G14",
         "slugs": [
           "ethernet",
+          "hamming-code"
+        ]
+      },
+      {
+        "message": "'cs:computer-networks/data-link-layer-error-detection-medium-access-control-ethernet' is also listed by 'ethernet': possible duplicate topic",
+        "rule": "G14",
+        "slugs": [
+          "ethernet",
+          "medium-access-control"
+        ]
+      },
+      {
+        "message": "'cs:computer-networks/data-link-layer-error-detection-medium-access-control-ethernet' is also listed by 'hamming-code': possible duplicate topic",
+        "rule": "G14",
+        "slugs": [
+          "hamming-code",
           "medium-access-control"
         ]
       },
@@ -92,6 +124,86 @@
         "slugs": [
           "network-performance-metrics",
           "switching-techniques"
+        ]
+      },
+      {
+        "message": "'cs:computer-networks/tcp-flow-control-and-congestion-control-socket-api' is also listed by 'sliding-window-protocols': possible duplicate topic",
+        "rule": "G14",
+        "slugs": [
+          "sliding-window-protocols",
+          "socket-programming"
+        ]
+      },
+      {
+        "message": "'cs:computer-networks/tcp-flow-control-and-congestion-control-socket-api' is also listed by 'sliding-window-protocols': possible duplicate topic",
+        "rule": "G14",
+        "slugs": [
+          "sliding-window-protocols",
+          "tcp-congestion-control"
+        ]
+      },
+      {
+        "message": "'cs:computer-networks/tcp-flow-control-and-congestion-control-socket-api' is also listed by 'sliding-window-protocols': possible duplicate topic",
+        "rule": "G14",
+        "slugs": [
+          "sliding-window-protocols",
+          "tcp-connections"
+        ]
+      },
+      {
+        "message": "'cs:computer-networks/tcp-flow-control-and-congestion-control-socket-api' is also listed by 'sliding-window-protocols': possible duplicate topic",
+        "rule": "G14",
+        "slugs": [
+          "sliding-window-protocols",
+          "udp"
+        ]
+      },
+      {
+        "message": "'cs:computer-networks/tcp-flow-control-and-congestion-control-socket-api' is also listed by 'socket-programming': possible duplicate topic",
+        "rule": "G14",
+        "slugs": [
+          "socket-programming",
+          "tcp-congestion-control"
+        ]
+      },
+      {
+        "message": "'cs:computer-networks/tcp-flow-control-and-congestion-control-socket-api' is also listed by 'socket-programming': possible duplicate topic",
+        "rule": "G14",
+        "slugs": [
+          "socket-programming",
+          "tcp-connections"
+        ]
+      },
+      {
+        "message": "'cs:computer-networks/tcp-flow-control-and-congestion-control-socket-api' is also listed by 'socket-programming': possible duplicate topic",
+        "rule": "G14",
+        "slugs": [
+          "socket-programming",
+          "udp"
+        ]
+      },
+      {
+        "message": "'cs:computer-networks/tcp-flow-control-and-congestion-control-socket-api' is also listed by 'tcp-congestion-control': possible duplicate topic",
+        "rule": "G14",
+        "slugs": [
+          "tcp-congestion-control",
+          "tcp-connections"
+        ]
+      },
+      {
+        "message": "'cs:computer-networks/tcp-flow-control-and-congestion-control-socket-api' is also listed by 'tcp-congestion-control': possible duplicate topic",
+        "rule": "G14",
+        "slugs": [
+          "tcp-congestion-control",
+          "udp"
+        ]
+      },
+      {
+        "message": "'cs:computer-networks/tcp-flow-control-and-congestion-control-socket-api' is also listed by 'tcp-connections': possible duplicate topic",
+        "rule": "G14",
+        "slugs": [
+          "tcp-connections",
+          "udp"
         ]
       }
     ]
@@ -154,6 +266,73 @@
       "url": "https://fmfalgun.github.io/gate-library/topics/distance-vector-routing.md",
       "xrefs": []
     },
+    "dns": {
+      "confidence": 1,
+      "created": "2026-12-27",
+      "extra": {},
+      "kind": "topic",
+      "links": {
+        "prerequisites": [
+          "udp"
+        ],
+        "questions": [
+          "gen-dns-001"
+        ],
+        "related": [],
+        "required_by": [
+          "http"
+        ]
+      },
+      "papers": [
+        "cs"
+      ],
+      "path": "topics/dns.md",
+      "prerequisites": [
+        "udp"
+      ],
+      "pyq_years": [],
+      "question_stats": {
+        "accuracy": null,
+        "attempted": 0,
+        "generated": 1,
+        "pyq": 0,
+        "total": 1
+      },
+      "questions": [
+        "gen-dns-001"
+      ],
+      "related": [],
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "dns",
+      "sources": [
+        {
+          "label": "RFC 1034",
+          "url": "https://www.rfc-editor.org/rfc/rfc1034"
+        },
+        {
+          "label": "RFC 1035",
+          "url": "https://www.rfc-editor.org/rfc/rfc1035"
+        },
+        {
+          "label": "RFC 8484",
+          "url": "https://www.rfc-editor.org/rfc/rfc8484"
+        }
+      ],
+      "status": "learning",
+      "summary": "DNS is a distributed, hierarchical database that turns names such as example.com into addresses; caches make it fast.",
+      "syllabus": [
+        "cs:computer-networks/dns-and-http"
+      ],
+      "tags": [
+        "networks"
+      ],
+      "title": "DNS: from names to addresses",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/topics/dns.md",
+      "xrefs": []
+    },
     "error-detection": {
       "confidence": 1,
       "created": "2026-12-27",
@@ -169,6 +348,7 @@
         "related": [],
         "required_by": [
           "ethernet",
+          "hamming-code",
           "sliding-window-protocols"
         ]
       },
@@ -369,6 +549,42 @@
       "updated": "2026-12-27",
       "url": "https://fmfalgun.github.io/gate-library/questions/gen-distance-vector-routing-001.yaml"
     },
+    "gen-dns-001": {
+      "answer": {
+        "max": 64,
+        "min": 64
+      },
+      "attempts": [],
+      "created": "2026-12-27",
+      "difficulty": "medium",
+      "exam": null,
+      "extra": {},
+      "fastest_method": "Count the servers that are really asked: 2 × 30 + 4.\n",
+      "kind": "question",
+      "links": {
+        "topics": [
+          "dns"
+        ]
+      },
+      "marks": 1,
+      "options": null,
+      "origin": "generated",
+      "path": "questions/gen-dns-001.yaml",
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "gen-dns-001",
+      "solution": "The root server is not needed. The time is 4 + 30 (top-level domain server) + 30 (authoritative server) = 64 ms.\n",
+      "source_url": null,
+      "stem": "A client asks a local resolver, 4 ms away (round trip). The resolver works iteratively. Root server, top-level domain server\nand authoritative server each have a round-trip time of 30 ms from the resolver. The resolver has only the address of the\ntop-level domain server in its cache. After how many ms does the client get the answer? Ignore processing times.\n",
+      "topics": [
+        "dns"
+      ],
+      "trap": "Counting the root server as well gives 94 ms.\n",
+      "type": "nat",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/questions/gen-dns-001.yaml"
+    },
     "gen-error-detection-001": {
       "answer": "A",
       "attempts": [],
@@ -518,6 +734,78 @@
       "type": "nat",
       "updated": "2026-11-24",
       "url": "https://fmfalgun.github.io/gate-library/questions/gen-gaussian-elimination-002.yaml"
+    },
+    "gen-hamming-code-001": {
+      "answer": {
+        "max": 5,
+        "min": 5
+      },
+      "attempts": [],
+      "created": "2026-12-27",
+      "difficulty": "easy",
+      "exam": null,
+      "extra": {},
+      "fastest_method": "(15, 11) is too small for 16 data bits, and (31, 26) is the next size, with 5 parity bits.\n",
+      "kind": "question",
+      "links": {
+        "topics": [
+          "hamming-code"
+        ]
+      },
+      "marks": 1,
+      "options": null,
+      "origin": "generated",
+      "path": "questions/gen-hamming-code-001.yaml",
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "gen-hamming-code-001",
+      "solution": "The condition is 2^r ≥ 16 + r + 1. For r = 4: 16 ≥ 21 is false. For r = 5: 32 ≥ 22 is true.\n",
+      "source_url": null,
+      "stem": "How many parity bits does a Hamming code need to correct every single-bit error in 16 data bits?\n",
+      "topics": [
+        "hamming-code"
+      ],
+      "trap": "2^4 = 16 covers the data bits, but not the parity bits and the case \"no error\".\n",
+      "type": "nat",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/questions/gen-hamming-code-001.yaml"
+    },
+    "gen-http-001": {
+      "answer": {
+        "max": 400,
+        "min": 400
+      },
+      "attempts": [],
+      "created": "2026-12-27",
+      "difficulty": "medium",
+      "exam": null,
+      "extra": {},
+      "fastest_method": "(2 + number of objects) × RTT.\n",
+      "kind": "question",
+      "links": {
+        "topics": [
+          "http"
+        ]
+      },
+      "marks": 2,
+      "options": null,
+      "origin": "generated",
+      "path": "questions/gen-http-001.yaml",
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "gen-http-001",
+      "solution": "Connection set-up 1 RTT, HTML file 1 RTT, 8 images with 1 RTT each: 10 RTT = 400 ms.\n",
+      "source_url": null,
+      "stem": "A web page consists of an HTML file and 8 small images on the same server. The round-trip time is 40 ms. Transmission times and\nthe DNS lookup are negligible. The browser uses one persistent HTTP/1.1 connection without pipelining.\nAfter how many ms is the page complete?\n",
+      "topics": [
+        "http"
+      ],
+      "trap": "With non-persistent connections it would be 2 × 9 = 18 RTT = 720 ms.\n",
+      "type": "nat",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/questions/gen-http-001.yaml"
     },
     "gen-ip-forwarding-001": {
       "answer": "B",
@@ -895,6 +1183,44 @@
       "updated": "2026-12-27",
       "url": "https://fmfalgun.github.io/gate-library/questions/gen-sliding-window-protocols-002.yaml"
     },
+    "gen-socket-programming-001": {
+      "answer": "B",
+      "attempts": [],
+      "created": "2026-12-27",
+      "difficulty": "easy",
+      "exam": null,
+      "extra": {},
+      "fastest_method": "Get a phone, get a number, switch it on, pick up.\n",
+      "kind": "question",
+      "links": {
+        "topics": [
+          "socket-programming"
+        ]
+      },
+      "marks": 1,
+      "options": {
+        "A": "socket, listen, bind, accept",
+        "B": "socket, bind, listen, accept",
+        "C": "socket, bind, accept, listen",
+        "D": "bind, socket, listen, accept"
+      },
+      "origin": "generated",
+      "path": "questions/gen-socket-programming-001.yaml",
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "gen-socket-programming-001",
+      "solution": "The socket must exist first. It is then bound to a port, set to listen, and finally accepts connections.\n",
+      "source_url": null,
+      "stem": "Which order of calls is correct for a TCP server?\n",
+      "topics": [
+        "socket-programming"
+      ],
+      "trap": "A client uses only socket and connect.\n",
+      "type": "mcq",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/questions/gen-socket-programming-001.yaml"
+    },
     "gen-switching-techniques-001": {
       "answer": {
         "max": 56,
@@ -930,6 +1256,269 @@
       "type": "nat",
       "updated": "2026-12-27",
       "url": "https://fmfalgun.github.io/gate-library/questions/gen-switching-techniques-001.yaml"
+    },
+    "gen-tcp-congestion-control-001": {
+      "answer": {
+        "max": 66,
+        "min": 66
+      },
+      "attempts": [],
+      "created": "2026-12-27",
+      "difficulty": "medium",
+      "exam": null,
+      "extra": {},
+      "fastest_method": "Slow start: 2^5 - 1 = 31. Then add 17 and 18.\n",
+      "kind": "question",
+      "links": {
+        "topics": [
+          "tcp-congestion-control"
+        ]
+      },
+      "marks": 2,
+      "options": null,
+      "origin": "generated",
+      "path": "questions/gen-tcp-congestion-control-001.yaml",
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "gen-tcp-congestion-control-001",
+      "solution": "The windows are 1, 2, 4, 8, 16, 17, 18, because the window doubles up to the threshold and then grows by 1.\nTheir sum is 31 + 17 + 18 = 66.\n",
+      "source_url": null,
+      "stem": "A TCP Reno connection starts with a congestion window of 1 segment and a threshold of 16 segments. There are no losses,\nand the receive window is large. How many segments have been sent in total at the end of the 7th round trip?\n",
+      "topics": [
+        "tcp-congestion-control"
+      ],
+      "trap": "Doubling beyond the threshold gives 127.\n",
+      "type": "nat",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/questions/gen-tcp-congestion-control-001.yaml"
+    },
+    "gen-tcp-connections-001": {
+      "answer": {
+        "max": 3201,
+        "min": 3201
+      },
+      "attempts": [],
+      "created": "2026-12-27",
+      "difficulty": "easy",
+      "exam": null,
+      "extra": {},
+      "fastest_method": "Initial number + 1 for the SYN + all data bytes.\n",
+      "kind": "question",
+      "links": {
+        "topics": [
+          "tcp-connections"
+        ]
+      },
+      "marks": 1,
+      "options": null,
+      "origin": "generated",
+      "path": "questions/gen-tcp-connections-001.yaml",
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "gen-tcp-connections-001",
+      "solution": "The SYN uses the number 2000, so the data starts at 2001. After 1200 bytes, the next expected byte is 2001 + 1200 = 3201.\n",
+      "source_url": null,
+      "stem": "A client opens a TCP connection with the initial sequence number 2000. After the handshake it sends two segments with 500 and 700 bytes.\nBoth arrive in order. What is the acknowledgement number of the server after the second segment?\n",
+      "topics": [
+        "tcp-connections"
+      ],
+      "trap": "Without counting the SYN the result would be 3200.\n",
+      "type": "nat",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/questions/gen-tcp-connections-001.yaml"
+    },
+    "gen-tcp-connections-002": {
+      "answer": {
+        "max": 140,
+        "min": 140
+      },
+      "attempts": [],
+      "created": "2026-12-27",
+      "difficulty": "medium",
+      "exam": null,
+      "extra": {},
+      "fastest_method": "The sample is 32 above the estimate: estimate + 32/8 = 84, and deviation 6 + 8 = 14.\n",
+      "kind": "question",
+      "links": {
+        "topics": [
+          "tcp-connections"
+        ]
+      },
+      "marks": 2,
+      "options": null,
+      "origin": "generated",
+      "path": "questions/gen-tcp-connections-002.yaml",
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "gen-tcp-connections-002",
+      "solution": "Deviation: 0.75 × 8 + 0.25 × 32 = 14. Estimate: 0.875 × 80 + 0.125 × 112 = 84. Timeout: 84 + 4 × 14 = 140 ms.\n",
+      "source_url": null,
+      "stem": "The estimated round-trip time of a TCP connection is 80 ms and its deviation 8 ms. A new sample of 112 ms arrives.\nWith α = 1/8 and β = 1/4, and the deviation updated first with the old estimate, what is the new timeout in ms?\n",
+      "topics": [
+        "tcp-connections"
+      ],
+      "trap": "Using the new estimate for the deviation gives a different value (136 ms).\n",
+      "type": "nat",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/questions/gen-tcp-connections-002.yaml"
+    },
+    "gen-udp-001": {
+      "answer": {
+        "max": 532,
+        "min": 532
+      },
+      "attempts": [],
+      "created": "2026-12-27",
+      "difficulty": "easy",
+      "exam": null,
+      "extra": {},
+      "fastest_method": "Subtract the 8-byte header.\n",
+      "kind": "question",
+      "links": {
+        "topics": [
+          "udp"
+        ]
+      },
+      "marks": 1,
+      "options": null,
+      "origin": "generated",
+      "path": "questions/gen-udp-001.yaml",
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "gen-udp-001",
+      "solution": "The length counts header and data. 540 - 8 = 532 bytes.\n",
+      "source_url": null,
+      "stem": "The length field of a UDP header has the value 540. How many bytes of application data does the datagram carry?\n",
+      "topics": [
+        "udp"
+      ],
+      "trap": "The IP header is not part of the UDP length.\n",
+      "type": "nat",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/questions/gen-udp-001.yaml"
+    },
+    "hamming-code": {
+      "confidence": 1,
+      "created": "2026-12-27",
+      "extra": {},
+      "kind": "topic",
+      "links": {
+        "prerequisites": [
+          "error-detection"
+        ],
+        "questions": [
+          "gen-hamming-code-001"
+        ],
+        "related": [],
+        "required_by": []
+      },
+      "papers": [
+        "cs"
+      ],
+      "path": "topics/hamming-code.md",
+      "prerequisites": [
+        "error-detection"
+      ],
+      "pyq_years": [],
+      "question_stats": {
+        "accuracy": null,
+        "attempted": 0,
+        "generated": 1,
+        "pyq": 0,
+        "total": 1
+      },
+      "questions": [
+        "gen-hamming-code-001"
+      ],
+      "related": [],
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "hamming-code",
+      "sources": [],
+      "status": "learning",
+      "summary": "Parity bits at the positions 1, 2, 4, 8 and so on let the receiver compute the position of a single wrong bit.",
+      "syllabus": [
+        "cs:computer-networks/data-link-layer-error-detection-medium-access-control-ethernet"
+      ],
+      "tags": [
+        "networks"
+      ],
+      "title": "Hamming code: correcting single-bit errors",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/topics/hamming-code.md",
+      "xrefs": []
+    },
+    "http": {
+      "confidence": 1,
+      "created": "2026-12-27",
+      "extra": {},
+      "kind": "topic",
+      "links": {
+        "prerequisites": [
+          "dns",
+          "tcp-connections"
+        ],
+        "questions": [
+          "gen-http-001"
+        ],
+        "related": [],
+        "required_by": []
+      },
+      "papers": [
+        "cs"
+      ],
+      "path": "topics/http.md",
+      "prerequisites": [
+        "dns",
+        "tcp-connections"
+      ],
+      "pyq_years": [],
+      "question_stats": {
+        "accuracy": null,
+        "attempted": 0,
+        "generated": 1,
+        "pyq": 0,
+        "total": 1
+      },
+      "questions": [
+        "gen-http-001"
+      ],
+      "related": [],
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "http",
+      "sources": [
+        {
+          "label": "RFC 9110",
+          "url": "https://www.rfc-editor.org/rfc/rfc9110"
+        },
+        {
+          "label": "RFC 9112",
+          "url": "https://www.rfc-editor.org/rfc/rfc9112"
+        },
+        {
+          "label": "RFC 6265",
+          "url": "https://www.rfc-editor.org/rfc/rfc6265"
+        }
+      ],
+      "status": "learning",
+      "summary": "HTTP is a stateless request-response protocol; persistent connections save round trips, and cookies add memory.",
+      "syllabus": [
+        "cs:computer-networks/dns-and-http"
+      ],
+      "tags": [
+        "networks"
+      ],
+      "title": "HTTP: requests, responses and connections",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/topics/http.md",
+      "xrefs": []
     },
     "ip-forwarding": {
       "confidence": 1,
@@ -1434,7 +2023,8 @@
           "ip-fragmentation",
           "ipv4-subnetting",
           "network-performance-metrics",
-          "switching-techniques"
+          "switching-techniques",
+          "udp"
         ]
       },
       "papers": [
@@ -1544,7 +2134,9 @@
           "gen-sliding-window-protocols-002"
         ],
         "related": [],
-        "required_by": []
+        "required_by": [
+          "tcp-connections"
+        ]
       },
       "papers": [
         "cs"
@@ -1583,6 +2175,60 @@
       "title": "Stop-and-wait, Go-Back-N and selective repeat",
       "updated": "2026-12-27",
       "url": "https://fmfalgun.github.io/gate-library/topics/sliding-window-protocols.md",
+      "xrefs": []
+    },
+    "socket-programming": {
+      "confidence": 1,
+      "created": "2026-12-27",
+      "extra": {},
+      "kind": "topic",
+      "links": {
+        "prerequisites": [
+          "tcp-connections",
+          "udp"
+        ],
+        "questions": [
+          "gen-socket-programming-001"
+        ],
+        "related": [],
+        "required_by": []
+      },
+      "papers": [
+        "cs"
+      ],
+      "path": "topics/socket-programming.md",
+      "prerequisites": [
+        "tcp-connections",
+        "udp"
+      ],
+      "pyq_years": [],
+      "question_stats": {
+        "accuracy": null,
+        "attempted": 0,
+        "generated": 1,
+        "pyq": 0,
+        "total": 1
+      },
+      "questions": [
+        "gen-socket-programming-001"
+      ],
+      "related": [],
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "socket-programming",
+      "sources": [],
+      "status": "learning",
+      "summary": "A socket is the end point of a connection in a program; servers call bind, listen and accept, and clients call connect.",
+      "syllabus": [
+        "cs:computer-networks/tcp-flow-control-and-congestion-control-socket-api"
+      ],
+      "tags": [
+        "networks"
+      ],
+      "title": "Socket programming for TCP and UDP",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/topics/socket-programming.md",
       "xrefs": []
     },
     "switching-techniques": {
@@ -1692,6 +2338,201 @@
       "updated": "2026-11-24",
       "url": "https://fmfalgun.github.io/gate-library/topics/system-of-linear-equations.md",
       "xrefs": []
+    },
+    "tcp-congestion-control": {
+      "confidence": 1,
+      "created": "2026-12-27",
+      "extra": {},
+      "kind": "topic",
+      "links": {
+        "prerequisites": [
+          "tcp-connections"
+        ],
+        "questions": [
+          "gen-tcp-congestion-control-001"
+        ],
+        "related": [],
+        "required_by": []
+      },
+      "papers": [
+        "cs"
+      ],
+      "path": "topics/tcp-congestion-control.md",
+      "prerequisites": [
+        "tcp-connections"
+      ],
+      "pyq_years": [],
+      "question_stats": {
+        "accuracy": null,
+        "attempted": 0,
+        "generated": 1,
+        "pyq": 0,
+        "total": 1
+      },
+      "questions": [
+        "gen-tcp-congestion-control-001"
+      ],
+      "related": [],
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "tcp-congestion-control",
+      "sources": [
+        {
+          "label": "RFC 5681",
+          "url": "https://www.rfc-editor.org/rfc/rfc5681"
+        },
+        {
+          "label": "RFC 9438",
+          "url": "https://www.rfc-editor.org/rfc/rfc9438"
+        }
+      ],
+      "status": "learning",
+      "summary": "Flow control protects the receiver and congestion control the network; the sender obeys the smaller of the two windows.",
+      "syllabus": [
+        "cs:computer-networks/tcp-flow-control-and-congestion-control-socket-api"
+      ],
+      "tags": [
+        "networks"
+      ],
+      "title": "TCP flow control and congestion control",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/topics/tcp-congestion-control.md",
+      "xrefs": []
+    },
+    "tcp-connections": {
+      "confidence": 1,
+      "created": "2026-12-27",
+      "extra": {},
+      "kind": "topic",
+      "links": {
+        "prerequisites": [
+          "sliding-window-protocols",
+          "udp"
+        ],
+        "questions": [
+          "gen-tcp-connections-001",
+          "gen-tcp-connections-002"
+        ],
+        "related": [],
+        "required_by": [
+          "http",
+          "socket-programming",
+          "tcp-congestion-control"
+        ]
+      },
+      "papers": [
+        "cs"
+      ],
+      "path": "topics/tcp-connections.md",
+      "prerequisites": [
+        "sliding-window-protocols",
+        "udp"
+      ],
+      "pyq_years": [],
+      "question_stats": {
+        "accuracy": null,
+        "attempted": 0,
+        "generated": 2,
+        "pyq": 0,
+        "total": 2
+      },
+      "questions": [
+        "gen-tcp-connections-001",
+        "gen-tcp-connections-002"
+      ],
+      "related": [],
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "tcp-connections",
+      "sources": [
+        {
+          "label": "RFC 9293",
+          "url": "https://www.rfc-editor.org/rfc/rfc9293"
+        },
+        {
+          "label": "RFC 4987",
+          "url": "https://www.rfc-editor.org/rfc/rfc4987"
+        }
+      ],
+      "status": "learning",
+      "summary": "TCP turns unreliable packets into a reliable, ordered stream of bytes, using sequence numbers and a three-way handshake.",
+      "syllabus": [
+        "cs:computer-networks/tcp-flow-control-and-congestion-control-socket-api"
+      ],
+      "tags": [
+        "networks"
+      ],
+      "title": "TCP: header, handshake and closing",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/topics/tcp-connections.md",
+      "xrefs": []
+    },
+    "udp": {
+      "confidence": 1,
+      "created": "2026-12-27",
+      "extra": {},
+      "kind": "topic",
+      "links": {
+        "prerequisites": [
+          "network-layering"
+        ],
+        "questions": [
+          "gen-udp-001"
+        ],
+        "related": [],
+        "required_by": [
+          "dns",
+          "socket-programming",
+          "tcp-connections"
+        ]
+      },
+      "papers": [
+        "cs"
+      ],
+      "path": "topics/udp.md",
+      "prerequisites": [
+        "network-layering"
+      ],
+      "pyq_years": [],
+      "question_stats": {
+        "accuracy": null,
+        "attempted": 0,
+        "generated": 1,
+        "pyq": 0,
+        "total": 1
+      },
+      "questions": [
+        "gen-udp-001"
+      ],
+      "related": [],
+      "show_on": [
+        "portfolio"
+      ],
+      "slug": "udp",
+      "sources": [
+        {
+          "label": "RFC 768",
+          "url": "https://www.rfc-editor.org/rfc/rfc768"
+        },
+        {
+          "label": "RFC 1122",
+          "url": "https://www.rfc-editor.org/rfc/rfc1122"
+        }
+      ],
+      "status": "learning",
+      "summary": "UDP adds only ports and a checksum to IP: no connection, no order and no repetition, but also no waiting.",
+      "syllabus": [
+        "cs:computer-networks/tcp-flow-control-and-congestion-control-socket-api"
+      ],
+      "tags": [
+        "networks"
+      ],
+      "title": "UDP and the difference from TCP",
+      "updated": "2026-12-27",
+      "url": "https://fmfalgun.github.io/gate-library/topics/udp.md",
+      "xrefs": []
     }
   },
   "redirects": {},
@@ -1705,8 +2546,11 @@
     ],
     "networks": [
       "distance-vector-routing",
+      "dns",
       "error-detection",
       "ethernet",
+      "hamming-code",
+      "http",
       "ip-forwarding",
       "ip-fragmentation",
       "ipv4-subnetting",
@@ -1716,7 +2560,11 @@
       "network-layering",
       "network-performance-metrics",
       "sliding-window-protocols",
-      "switching-techniques"
+      "socket-programming",
+      "switching-techniques",
+      "tcp-congestion-control",
+      "tcp-connections",
+      "udp"
     ]
   }
 }

@@ -1,0 +1,25 @@
+slug: gen-dns-001
+kind: question
+origin: generated
+type: nat
+marks: 1
+difficulty: medium
+topics:
+- dns
+stem: |
+  A client asks a local resolver, 4 ms away (round trip). The resolver works iteratively. Root server, top-level domain server
+  and authoritative server each have a round-trip time of 30 ms from the resolver. The resolver has only the address of the
+  top-level domain server in its cache. After how many ms does the client get the answer? Ignore processing times.
+answer:
+  min: 64
+  max: 64
+solution: |
+  The root server is not needed. The time is 4 + 30 (top-level domain server) + 30 (authoritative server) = 64 ms.
+fastest_method: |
+  Count the servers that are really asked: 2 × 30 + 4.
+trap: |
+  Counting the root server as well gives 94 ms.
+show_on:
+- portfolio
+created: 2026-12-27
+updated: 2026-12-27

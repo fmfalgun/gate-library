@@ -1,0 +1,23 @@
+slug: gen-udp-001
+kind: question
+origin: generated
+type: nat
+marks: 1
+difficulty: easy
+topics:
+- udp
+stem: |
+  The length field of a UDP header has the value 540. How many bytes of application data does the datagram carry?
+answer:
+  min: 532
+  max: 532
+solution: |
+  The length counts header and data. 540 - 8 = 532 bytes.
+fastest_method: |
+  Subtract the 8-byte header.
+trap: |
+  The IP header is not part of the UDP length.
+show_on:
+- portfolio
+created: 2026-12-27
+updated: 2026-12-27

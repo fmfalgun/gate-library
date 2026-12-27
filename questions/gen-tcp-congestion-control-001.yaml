@@ -1,0 +1,25 @@
+slug: gen-tcp-congestion-control-001
+kind: question
+origin: generated
+type: nat
+marks: 2
+difficulty: medium
+topics:
+- tcp-congestion-control
+stem: |
+  A TCP Reno connection starts with a congestion window of 1 segment and a threshold of 16 segments. There are no losses,
+  and the receive window is large. How many segments have been sent in total at the end of the 7th round trip?
+answer:
+  min: 66
+  max: 66
+solution: |
+  The windows are 1, 2, 4, 8, 16, 17, 18, because the window doubles up to the threshold and then grows by 1.
+  Their sum is 31 + 17 + 18 = 66.
+fastest_method: |
+  Slow start: 2^5 - 1 = 31. Then add 17 and 18.
+trap: |
+  Doubling beyond the threshold gives 127.
+show_on:
+- portfolio
+created: 2026-12-27
+updated: 2026-12-27

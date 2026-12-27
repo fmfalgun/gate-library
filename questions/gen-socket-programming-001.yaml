@@ -1,0 +1,26 @@
+slug: gen-socket-programming-001
+kind: question
+origin: generated
+type: mcq
+marks: 1
+difficulty: easy
+topics:
+- socket-programming
+stem: |
+  Which order of calls is correct for a TCP server?
+options:
+  A: socket, listen, bind, accept
+  B: socket, bind, listen, accept
+  C: socket, bind, accept, listen
+  D: bind, socket, listen, accept
+answer: B
+solution: |
+  The socket must exist first. It is then bound to a port, set to listen, and finally accepts connections.
+fastest_method: |
+  Get a phone, get a number, switch it on, pick up.
+trap: |
+  A client uses only socket and connect.
+show_on:
+- portfolio
+created: 2026-12-27
+updated: 2026-12-27

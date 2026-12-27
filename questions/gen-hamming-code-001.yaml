@@ -1,0 +1,23 @@
+slug: gen-hamming-code-001
+kind: question
+origin: generated
+type: nat
+marks: 1
+difficulty: easy
+topics:
+- hamming-code
+stem: |
+  How many parity bits does a Hamming code need to correct every single-bit error in 16 data bits?
+answer:
+  min: 5
+  max: 5
+solution: |
+  The condition is 2^r ≥ 16 + r + 1. For r = 4: 16 ≥ 21 is false. For r = 5: 32 ≥ 22 is true.
+fastest_method: |
+  (15, 11) is too small for 16 data bits, and (31, 26) is the next size, with 5 parity bits.
+trap: |
+  2^4 = 16 covers the data bits, but not the parity bits and the case "no error".
+show_on:
+- portfolio
+created: 2026-12-27
+updated: 2026-12-27

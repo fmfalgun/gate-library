@@ -1,0 +1,25 @@
+slug: gen-http-001
+kind: question
+origin: generated
+type: nat
+marks: 2
+difficulty: medium
+topics:
+- http
+stem: |
+  A web page consists of an HTML file and 8 small images on the same server. The round-trip time is 40 ms. Transmission times and
+  the DNS lookup are negligible. The browser uses one persistent HTTP/1.1 connection without pipelining.
+  After how many ms is the page complete?
+answer:
+  min: 400
+  max: 400
+solution: |
+  Connection set-up 1 RTT, HTML file 1 RTT, 8 images with 1 RTT each: 10 RTT = 400 ms.
+fastest_method: |
+  (2 + number of objects) × RTT.
+trap: |
+  With non-persistent connections it would be 2 × 9 = 18 RTT = 720 ms.
+show_on:
+- portfolio
+created: 2026-12-27
+updated: 2026-12-27

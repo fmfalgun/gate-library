@@ -1,0 +1,24 @@
+slug: gen-tcp-connections-002
+kind: question
+origin: generated
+type: nat
+marks: 2
+difficulty: medium
+topics:
+- tcp-connections
+stem: |
+  The estimated round-trip time of a TCP connection is 80 ms and its deviation 8 ms. A new sample of 112 ms arrives.
+  With α = 1/8 and β = 1/4, and the deviation updated first with the old estimate, what is the new timeout in ms?
+answer:
+  min: 140
+  max: 140
+solution: |
+  Deviation: 0.75 × 8 + 0.25 × 32 = 14. Estimate: 0.875 × 80 + 0.125 × 112 = 84. Timeout: 84 + 4 × 14 = 140 ms.
+fastest_method: |
+  The sample is 32 above the estimate: estimate + 32/8 = 84, and deviation 6 + 8 = 14.
+trap: |
+  Using the new estimate for the deviation gives a different value (136 ms).
+show_on:
+- portfolio
+created: 2026-12-27
+updated: 2026-12-27

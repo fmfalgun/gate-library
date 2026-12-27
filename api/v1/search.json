@@ -17,6 +17,19 @@
     "papers": [
       "cs"
     ],
+    "slug": "dns",
+    "status": "learning",
+    "summary": "DNS is a distributed, hierarchical database that turns names such as example.com into addresses; caches make it fast.",
+    "tags": [
+      "networks"
+    ],
+    "title": "DNS: from names to addresses"
+  },
+  {
+    "kind": "topic",
+    "papers": [
+      "cs"
+    ],
     "slug": "error-detection",
     "status": "learning",
     "summary": "Extra bits let the receiver notice damaged data; CRC is the strongest of the common methods, but none of them stops an attacker.",
@@ -68,6 +81,17 @@
     "papers": [
       "cs"
     ],
+    "slug": "gen-dns-001",
+    "status": null,
+    "summary": "A client asks a local resolver, 4 ms away (round trip). The resolver works iteratively. Root server, top-level domain server and authoritative server each have ",
+    "tags": [],
+    "title": "gen-dns-001"
+  },
+  {
+    "kind": "question",
+    "papers": [
+      "cs"
+    ],
     "slug": "gen-error-detection-001",
     "status": null,
     "summary": "The data 1101011011 is protected with a CRC that uses the generator polynomial `x⁴ + x + 1`. Which bits are appended to the data?",
@@ -108,6 +132,28 @@
     "summary": "Solve the system $x + y + z = 6$, $2x + 3y + z = 11$, $2x + y + 2z = 10$ by Gaussian elimination. What is the value of $z$?",
     "tags": [],
     "title": "gen-gaussian-elimination-002"
+  },
+  {
+    "kind": "question",
+    "papers": [
+      "cs"
+    ],
+    "slug": "gen-hamming-code-001",
+    "status": null,
+    "summary": "How many parity bits does a Hamming code need to correct every single-bit error in 16 data bits?",
+    "tags": [],
+    "title": "gen-hamming-code-001"
+  },
+  {
+    "kind": "question",
+    "papers": [
+      "cs"
+    ],
+    "slug": "gen-http-001",
+    "status": null,
+    "summary": "A web page consists of an HTML file and 8 small images on the same server. The round-trip time is 40 ms. Transmission times and the DNS lookup are negligible. T",
+    "tags": [],
+    "title": "gen-http-001"
   },
   {
     "kind": "question",
@@ -224,11 +270,92 @@
     "papers": [
       "cs"
     ],
+    "slug": "gen-socket-programming-001",
+    "status": null,
+    "summary": "Which order of calls is correct for a TCP server?",
+    "tags": [],
+    "title": "gen-socket-programming-001"
+  },
+  {
+    "kind": "question",
+    "papers": [
+      "cs"
+    ],
     "slug": "gen-switching-techniques-001",
     "status": null,
     "summary": "A file of 40,000 bits is split into 5 packets of equal size and sent over a path with two store-and-forward routers between the sender and the receiver. Every l",
     "tags": [],
     "title": "gen-switching-techniques-001"
+  },
+  {
+    "kind": "question",
+    "papers": [
+      "cs"
+    ],
+    "slug": "gen-tcp-congestion-control-001",
+    "status": null,
+    "summary": "A TCP Reno connection starts with a congestion window of 1 segment and a threshold of 16 segments. There are no losses, and the receive window is large. How man",
+    "tags": [],
+    "title": "gen-tcp-congestion-control-001"
+  },
+  {
+    "kind": "question",
+    "papers": [
+      "cs"
+    ],
+    "slug": "gen-tcp-connections-001",
+    "status": null,
+    "summary": "A client opens a TCP connection with the initial sequence number 2000. After the handshake it sends two segments with 500 and 700 bytes. Both arrive in order. W",
+    "tags": [],
+    "title": "gen-tcp-connections-001"
+  },
+  {
+    "kind": "question",
+    "papers": [
+      "cs"
+    ],
+    "slug": "gen-tcp-connections-002",
+    "status": null,
+    "summary": "The estimated round-trip time of a TCP connection is 80 ms and its deviation 8 ms. A new sample of 112 ms arrives. With α = 1/8 and β = 1/4, and the deviation u",
+    "tags": [],
+    "title": "gen-tcp-connections-002"
+  },
+  {
+    "kind": "question",
+    "papers": [
+      "cs"
+    ],
+    "slug": "gen-udp-001",
+    "status": null,
+    "summary": "The length field of a UDP header has the value 540. How many bytes of application data does the datagram carry?",
+    "tags": [],
+    "title": "gen-udp-001"
+  },
+  {
+    "kind": "topic",
+    "papers": [
+      "cs"
+    ],
+    "slug": "hamming-code",
+    "status": "learning",
+    "summary": "Parity bits at the positions 1, 2, 4, 8 and so on let the receiver compute the position of a single wrong bit.",
+    "tags": [
+      "networks"
+    ],
+    "title": "Hamming code: correcting single-bit errors"
+  },
+  {
+    "kind": "topic",
+    "papers": [
+      "cs"
+    ],
+    "slug": "http",
+    "status": "learning",
+    "summary": "HTTP is a stateless request-response protocol; persistent connections save round trips, and cookies add memory.",
+    "tags": [
+      "networks"
+    ],
+    "title": "HTTP: requests, responses and connections"
   },
   {
     "kind": "topic",
@@ -379,6 +506,19 @@
     "papers": [
       "cs"
     ],
+    "slug": "socket-programming",
+    "status": "learning",
+    "summary": "A socket is the end point of a connection in a program; servers call bind, listen and accept, and clients call connect.",
+    "tags": [
+      "networks"
+    ],
+    "title": "Socket programming for TCP and UDP"
+  },
+  {
+    "kind": "topic",
+    "papers": [
+      "cs"
+    ],
     "slug": "switching-techniques",
     "status": "learning",
     "summary": "Circuit switching reserves a path, packet switching shares links packet by packet, and virtual circuits fix the path but usually share the links.",
@@ -399,5 +539,44 @@
       "linear-algebra"
     ],
     "title": "System of linear equations"
+  },
+  {
+    "kind": "topic",
+    "papers": [
+      "cs"
+    ],
+    "slug": "tcp-congestion-control",
+    "status": "learning",
+    "summary": "Flow control protects the receiver and congestion control the network; the sender obeys the smaller of the two windows.",
+    "tags": [
+      "networks"
+    ],
+    "title": "TCP flow control and congestion control"
+  },
+  {
+    "kind": "topic",
+    "papers": [
+      "cs"
+    ],
+    "slug": "tcp-connections",
+    "status": "learning",
+    "summary": "TCP turns unreliable packets into a reliable, ordered stream of bytes, using sequence numbers and a three-way handshake.",
+    "tags": [
+      "networks"
+    ],
+    "title": "TCP: header, handshake and closing"
+  },
+  {
+    "kind": "topic",
+    "papers": [
+      "cs"
+    ],
+    "slug": "udp",
+    "status": "learning",
+    "summary": "UDP adds only ports and a checksum to IP: no connection, no order and no repetition, but also no waiting.",
+    "tags": [
+      "networks"
+    ],
+    "title": "UDP and the difference from TCP"
   }
 ]

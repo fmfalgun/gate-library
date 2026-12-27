@@ -1,0 +1,24 @@
+slug: gen-tcp-connections-001
+kind: question
+origin: generated
+type: nat
+marks: 1
+difficulty: easy
+topics:
+- tcp-connections
+stem: |
+  A client opens a TCP connection with the initial sequence number 2000. After the handshake it sends two segments with 500 and 700 bytes.
+  Both arrive in order. What is the acknowledgement number of the server after the second segment?
+answer:
+  min: 3201
+  max: 3201
+solution: |
+  The SYN uses the number 2000, so the data starts at 2001. After 1200 bytes, the next expected byte is 2001 + 1200 = 3201.
+fastest_method: |
+  Initial number + 1 for the SYN + all data bytes.
+trap: |
+  Without counting the SYN the result would be 3200.
+show_on:
+- portfolio
+created: 2026-12-27
+updated: 2026-12-27

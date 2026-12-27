@@ -2,18 +2,18 @@
   "papers": {
     "cs": {
       "all": {
-        "covered": 11,
+        "covered": 12,
         "exam_ready": 0,
         "items": 79,
-        "percent_covered": 13.9,
+        "percent_covered": 15.2,
         "percent_exam_ready": 0.0
       },
-      "covered": 11,
+      "covered": 12,
       "exam_ready": 0,
       "exam_year": 2027,
       "items": 79,
       "name": "Computer Science and Information Technology",
-      "percent_covered": 13.9,
+      "percent_covered": 15.2,
       "percent_exam_ready": 0.0,
       "retrieved": "2026-11-24",
       "source_url": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/CS_GATE2027_Syllabus.pdf",
@@ -922,18 +922,18 @@
         },
         {
           "all": {
-            "covered": 6,
+            "covered": 7,
             "exam_ready": 0,
             "items": 7,
-            "percent_covered": 85.7,
+            "percent_covered": 100.0,
             "percent_exam_ready": 0.0
           },
-          "covered": 6,
+          "covered": 7,
           "exam_ready": 0,
           "id": "computer-networks",
           "items": 7,
           "name": "Computer Networks",
-          "percent_covered": 85.7,
+          "percent_covered": 100.0,
           "percent_exam_ready": 0.0,
           "syllabus_items": [
             {
@@ -972,6 +972,7 @@
                 "covered_by": [
                   "error-detection",
                   "ethernet",
+                  "hamming-code",
                   "medium-access-control"
                 ]
               },
@@ -979,6 +980,7 @@
               "covered_by": [
                 "error-detection",
                 "ethernet",
+                "hamming-code",
                 "medium-access-control"
               ],
               "id": "data-link-layer-error-detection-medium-access-control-ethernet",
@@ -1024,23 +1026,37 @@
               "all": {
                 "best_status": "learning",
                 "covered_by": [
-                  "sliding-window-protocols"
+                  "sliding-window-protocols",
+                  "socket-programming",
+                  "tcp-congestion-control",
+                  "tcp-connections",
+                  "udp"
                 ]
               },
               "best_status": "learning",
               "covered_by": [
-                "sliding-window-protocols"
+                "sliding-window-protocols",
+                "socket-programming",
+                "tcp-congestion-control",
+                "tcp-connections",
+                "udp"
               ],
               "id": "tcp-flow-control-and-congestion-control-socket-api",
               "text": "TCP: flow control and congestion control, socket API"
             },
             {
               "all": {
-                "best_status": "none",
-                "covered_by": []
+                "best_status": "learning",
+                "covered_by": [
+                  "dns",
+                  "http"
+                ]
               },
-              "best_status": "none",
-              "covered_by": [],
+              "best_status": "learning",
+              "covered_by": [
+                "dns",
+                "http"
+              ],
               "id": "dns-and-http",
               "text": "DNS and HTTP"
             }
